@@ -1,0 +1,44 @@
+name: Build node subscription
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 * * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: node-subscription
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+
+      - name: Generate subscription.json
+        env:
+          # 仓库 Settings -> Secrets and variables -> Actions -> Variables
+          # NODE_SOURCES：每行一个上游订阅地址（https），只接受 ss:// 与 Shadowsocks JSON
+          NODE_SOURCES: ${{ vars.NODE_SOURCES }}
+        run: node scripts/build-subscription.mjs
+
+      - name: Commit subscription if changed
+        run: |
+          if [ -z "$(git status --short subscription.json)" ]; then
+            echo "No node changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add subscription.json
+          git commit -m "Update node subscription"
+          git push
