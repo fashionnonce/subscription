@@ -1,9 +1,10 @@
 // 从 zhuhaiuk/free-nodes 与 Barabama/FreeNodes 抓取全部节点，
-// 在 GitHub Actions 中做 TCP 连通性测试，仅将测试通过的节点发布为 subscription.json。
-// 无第三方依赖，Node 24 运行；输出保留原始分享链接（ss/vless/vmess/trojan/hysteria2/...），
-// 并对 Shadowsocks 节点额外输出兼容字段。
+// 在 GitHub Actions 中先做 TCP 连通性初筛，再用 Xray-core 做真实代理探测，
+// 仅将真正能代理流量的节点按全球大区均衡发布为 subscription.json。
+// Node 24 运行；输出保留原始分享链接，并对 Shadowsocks 节点额外输出兼容字段。
 import { readFile, writeFile } from "node:fs/promises";
 import net from "node:net";
+import { proxyProbe } from "./proxy-probe.mjs";
 
 const OUTPUT = "subscription.json";
 const FETCH_TIMEOUT_MS = 15_000;
@@ -325,13 +326,31 @@ async function main() {
   const latencies = await probeEndpoints(endpoints);
   console.log(`TCP 连通性测试通过 ${latencies.size}/${endpoints.length} 个端点`);
 
-  const alive = candidates
-    .map((node) => ({ node, delay: latencies.get(`${node.server}:${node.server_port}`) }))
-    .filter((item) => item.delay !== undefined)
+  const tcpAlive = candidates
+    .filter((node) => latencies.has(`${node.server}:${node.server_port}`))
+    .map((node) => ({ node, delay: latencies.get(`${node.server}:${node.server_port}`) }));
+
+  if (tcpAlive.length === 0) {
+    console.warn("没有通过 TCP 连通性测试的节点，保留现有 subscription.json");
+    return;
+  }
+
+  let proxyDelays = null;
+  if (process.env.SKIP_PROXY_PROBE !== "1") {
+    try {
+      proxyDelays = await proxyProbe(tcpAlive.map((item) => item.node));
+    } catch (error) {
+      console.warn(`真实代理探测不可用（${error.message}），回退到 TCP 初筛结果`);
+    }
+  }
+
+  const alive = tcpAlive
+    .map((item) => ({ node: item.node, delay: proxyDelays?.get(item.node.uri) ?? item.delay }))
+    .filter((item) => proxyDelays === null || proxyDelays.has(item.node.uri))
     .sort((a, b) => a.delay - b.delay);
 
   if (alive.length === 0) {
-    console.warn("没有通过连通性测试的节点，保留现有 subscription.json");
+    console.warn("没有通过真实代理探测的节点，保留现有 subscription.json");
     return;
   }
 

@@ -28,9 +28,17 @@ jobs:
         with:
           node-version: "24"
 
-      - name: Fetch nodes, probe connectivity and generate subscription.json
+      - name: Install Xray core for real proxy probing
+        run: |
+          curl -fsSL -o /tmp/xray.zip https://github.com/XTLS/Xray-core/releases/latest/download/Xray-linux-64.zip
+          unzip -oq /tmp/xray.zip -d /tmp/xray
+          chmod +x /tmp/xray/xray
+
+      - name: Fetch nodes, probe TCP + real proxy and generate subscription.json
         # 从 zhuhaiuk/free-nodes 与 Barabama/FreeNodes 抓取全部节点，
-        # 在 Actions 中做并发 TCP 连通性测试，仅发布通过测试的节点。
+        # 先做并发 TCP 初筛，再用 Xray-core 实测代理，仅发布真正可用的节点。
+        env:
+          XRAY_BIN: /tmp/xray/xray
         run: node scripts/build-subscription.mjs
 
       - name: Commit subscription if changed

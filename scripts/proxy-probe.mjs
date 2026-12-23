@@ -1,0 +1,133 @@
+// 用 Xray-core 对每个 TCP 可达候选做真实代理探测：
+// 启动单节点 socks 入站 -> curl 经 socks5 请求 generate_204 -> 仅保留真正能代理流量的节点。
+import { execFile, spawn } from "node:child_process";
+import { existsSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
+import net from "node:net";
+import os from "node:os";
+import path from "node:path";
+import { promisify } from "node:util";
+import { uriToOutbound } from "./xray-outbound.mjs";
+
+const execFileAsync = promisify(execFile);
+
+const XRAY_BIN = process.env.XRAY_BIN || "/tmp/xray/xray";
+const TEST_URL = process.env.PROXY_TEST_URL || "https://www.gstatic.com/generate_204";
+const PROBE_CONCURRENCY = Number(process.env.PROXY_PROBE_CONCURRENCY || 16);
+const CURL_TIMEOUT_MS = 6_000;
+const PORT_BASE = 11_000;
+
+function sleep(ms) {
+  return new Promise((resolve) => setTimeout(resolve, ms));
+}
+
+function waitForPort(port, timeoutMs = 1_500) {
+  const deadline = Date.now() + timeoutMs;
+  return new Promise((resolve) => {
+    const attempt = () => {
+      const socket = net.createConnection({ host: "127.0.0.1", port });
+      let done = false;
+      const finish = (ok) => {
+        if (done) return;
+        done = true;
+        socket.destroy();
+        if (ok || Date.now() >= deadline) resolve(ok);
+        else setTimeout(attempt, 50);
+      };
+      socket.setTimeout(200);
+      socket.once("connect", () => finish(true));
+      socket.once("timeout", () => finish(false));
+      socket.once("error", () => finish(false));
+    };
+    attempt();
+  });
+}
+
+async function testOne(outbound, port, configPath) {
+  const config = {
+    log: { loglevel: "none" },
+    inbounds: [{
+      listen: "127.0.0.1",
+      port,
+      protocol: "socks",
+      settings: { udp: false, auth: "noauth" },
+    }],
+    outbounds: [outbound, { protocol: "freedom", tag: "direct" }],
+  };
+  writeFileSync(configPath, JSON.stringify(config));
+
+  const proc = spawn(XRAY_BIN, ["run", "-c", configPath], { stdio: "ignore" });
+  let exited = false;
+  proc.once("exit", () => { exited = true; });
+  try {
+    if (exited || !(await waitForPort(port))) return null;
+    if (exited) return null;
+    const { stdout } = await execFileAsync(
+      "curl",
+      [
+        "-sS",
+        "-o", "/dev/null",
+        "-w", "%{http_code} %{time_total}",
+        "--max-time", String(CURL_TIMEOUT_MS / 1000),
+        "--socks5-hostname", `127.0.0.1:${port}`,
+        TEST_URL,
+      ],
+      { timeout: CURL_TIMEOUT_MS + 1_000 },
+    );
+    const [codeText, timeText] = String(stdout).trim().split(/\s+/);
+    const code = Number(codeText);
+    const seconds = Number(timeText);
+    if (!Number.isFinite(code) || code < 200 || code >= 300 || !Number.isFinite(seconds)) {
+      return null;
+    }
+    return Math.max(1, Math.round(seconds * 1000));
+  } catch {
+    return null;
+  } finally {
+    if (!exited) {
+      proc.kill("SIGKILL");
+      await sleep(30);
+    }
+  }
+}
+
+/**
+ * @param {Array<{uri: string, server: string, server_port: number}>} nodes
+ * @returns {Promise<Map<string, number>>} uri -> measured proxy latency in ms
+ */
+export async function proxyProbe(nodes) {
+  if (!existsSync(XRAY_BIN)) {
+    throw new Error(`Xray binary not found: ${XRAY_BIN}`);
+  }
+  const tempDir = mkdtempSync(path.join(os.tmpdir(), "svpn-proxy-probe-"));
+  const supported = nodes
+    .map((node) => ({ node, outbound: uriToOutbound(node.uri) }))
+    .filter((item) => item.outbound !== null);
+  const results = new Map();
+  let next = 0;
+  let passed = 0;
+
+  try {
+    const workers = Array.from(
+      { length: Math.min(PROBE_CONCURRENCY, supported.length) },
+      async (_, workerIndex) => {
+        const port = PORT_BASE + workerIndex;
+        const configPath = path.join(tempDir, `xray-${workerIndex}.json`);
+        while (true) {
+          const index = next++;
+          if (index >= supported.length) break;
+          const { node, outbound } = supported[index];
+          const delay = await testOne(outbound, port, configPath);
+          if (delay !== null) {
+            results.set(node.uri, delay);
+            passed += 1;
+          }
+        }
+      },
+    );
+    await Promise.all(workers);
+  } finally {
+    rmSync(tempDir, { recursive: true, force: true });
+  }
+  console.log(`真实代理探测通过 ${passed}/${supported.length} 个节点（总计 ${nodes.length} 个 TCP 可达）`);
+  return results;
+}
