@@ -2,6 +2,7 @@
 // 在 GitHub Actions 中先做 TCP 连通性初筛，再用 Xray-core 做真实代理探测，
 // 仅将真正能代理流量的节点按全球大区均衡发布为 subscription.json。
 // Node 24 运行；输出保留原始分享链接，并对 Shadowsocks 节点额外输出兼容字段。
+import { appendFileSync } from "node:fs";
 import { readFile, writeFile } from "node:fs/promises";
 import net from "node:net";
 import { proxyProbe } from "./proxy-probe.mjs";
@@ -31,6 +32,17 @@ function regionOf(country) {
 }
 
 const RAW_BASE = process.env.RAW_BASE || "https://raw.githubusercontent.com";
+
+function report(line) {
+  console.log(line);
+  if (process.env.GITHUB_STEP_SUMMARY) {
+    try {
+      appendFileSync(process.env.GITHUB_STEP_SUMMARY, `${line}\n`);
+    } catch {
+      // ignore
+    }
+  }
+}
 
 const REPO_SOURCES = [
   {
@@ -299,7 +311,7 @@ async function main() {
       console.warn(`跳过源仓库目录 ${source.owner}/${source.repo}: ${error.message}`);
     }
   }
-  console.log(`已发现 ${urls.length} 个节点文件`);
+  report(`已发现 ${urls.length} 个节点文件`);
 
   const rawNodes = [];
   const results = await Promise.allSettled(urls.map((url) => fetchText(url)));
@@ -321,10 +333,10 @@ async function main() {
     host: n.server,
     port: n.server_port,
   }])).values()];
-  console.log(`解析到 ${candidates.length} 个去重节点，${endpoints.length} 个独立端点`);
+  report(`解析到 ${candidates.length} 个去重节点，${endpoints.length} 个独立端点`);
 
   const latencies = await probeEndpoints(endpoints);
-  console.log(`TCP 连通性测试通过 ${latencies.size}/${endpoints.length} 个端点`);
+  report(`TCP 连通性测试通过 ${latencies.size}/${endpoints.length} 个端点`);
 
   const tcpAlive = candidates
     .filter((node) => latencies.has(`${node.server}:${node.server_port}`))
@@ -340,7 +352,7 @@ async function main() {
     try {
       proxyDelays = await proxyProbe(tcpAlive.map((item) => item.node));
     } catch (error) {
-      console.warn(`真实代理探测不可用（${error.message}），回退到 TCP 初筛结果`);
+      report(`真实代理探测不可用（${error.message}），回退到 TCP 初筛结果`);
     }
   }
 
@@ -350,7 +362,7 @@ async function main() {
     .sort((a, b) => a.delay - b.delay);
 
   if (alive.length === 0) {
-    console.warn("没有通过真实代理探测的节点，保留现有 subscription.json");
+    report("没有通过真实代理探测的节点，保留现有 subscription.json");
     return;
   }
 
@@ -394,7 +406,7 @@ async function main() {
     acc[key] = (acc[key] || 0) + 1;
     return acc;
   }, {});
-  console.log(`发布 ${published.length} 个节点: ${JSON.stringify(distribution)}`);
+  report(`发布 ${published.length} 个节点: ${JSON.stringify(distribution)}`);
 
   const next = `${JSON.stringify(published, null, 2)}\n`;
   let previous = "";

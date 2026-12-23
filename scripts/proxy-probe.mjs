@@ -1,7 +1,7 @@
 // 用 Xray-core 对每个 TCP 可达候选做真实代理探测：
 // 启动单节点 socks 入站 -> curl 经 socks5 请求 generate_204 -> 仅保留真正能代理流量的节点。
 import { execFile, spawn } from "node:child_process";
-import { existsSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
+import { appendFileSync, existsSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
 import net from "node:net";
 import os from "node:os";
 import path from "node:path";
@@ -128,6 +128,10 @@ export async function proxyProbe(nodes) {
   } finally {
     rmSync(tempDir, { recursive: true, force: true });
   }
-  console.log(`真实代理探测通过 ${passed}/${supported.length} 个节点（总计 ${nodes.length} 个 TCP 可达）`);
+  const line = `真实代理探测通过 ${passed}/${supported.length} 个节点（总计 ${nodes.length} 个 TCP 可达）`;
+  console.log(line);
+  if (process.env.GITHUB_STEP_SUMMARY) {
+    try { appendFileSync(process.env.GITHUB_STEP_SUMMARY, `${line}\n`); } catch {}
+  }
   return results;
 }
