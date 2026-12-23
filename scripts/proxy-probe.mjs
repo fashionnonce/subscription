@@ -15,7 +15,7 @@ const TEST_URL = process.env.PROXY_TEST_URL || "https://www.gstatic.com/generate
 const PROBE_CONCURRENCY = Number(process.env.PROXY_PROBE_CONCURRENCY || 8);
 const MAX_PROXY_PROBE_NODES = Number(process.env.MAX_PROXY_PROBE_NODES || 300);
 const CURL_TIMEOUT_MS = 4_000;
-const PORT_BASE = 11_000;
+const PORT_BASE = 20_000;
 
 function sleep(ms) {
   return new Promise((resolve) => setTimeout(resolve, ms));
@@ -113,7 +113,7 @@ export async function proxyProbe(nodes) {
     .filter((item) => item.outbound !== null);
 
   // Startup self-test with a plain freedom outbound to verify the Xray binary works.
-  const selfTestPort = PORT_BASE - 1;
+  const selfTestPort = PORT_BASE;
   const selfTestConfig = path.join(tempDir, "self-test.json");
   writeFileSync(selfTestConfig, JSON.stringify({
     log: { loglevel: "warning" },
@@ -183,7 +183,7 @@ export async function proxyProbe(nodes) {
       reasons: Object.fromEntries(reasons),
       samples,
       firstConfig: supported[0]?.outbound,
-      selfTestPort: PORT_BASE - 1,
+      selfTestPort: PORT_BASE,
     }, null, 2) + "\n");
   } catch {}
   return results;
