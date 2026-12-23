@@ -1,36 +1,23 @@
 {
-  "time": "2026-12-23T15:21:26.229Z",
-  "passed": 0,
-  "supported": 296,
-  "totalTcp": 1871,
+  "time": "2026-12-23T15:25:43.069Z",
+  "passed": 89,
+  "supported": 295,
+  "totalTcp": 1868,
   "reasons": {
-    "xray port timeout (out= > infra/conf": 165,
-    "xray port timeout (out= infra/conf": 9,
-    "xray port timeout (out= anti-censorship.\nFailed to start": 1,
-    "xray port timeout (out= detour > infra/conf": 1,
-    "xray port timeout (out=json Format": 1,
-    "xray port timeout (out= failed to build outbound handler for protocol shadowsocks > common/errors": 94,
-    "xray port timeout (out=nfra/conf": 19,
-    "xray port timeout (out=art": 2,
-    "xray port timeout (out=lease update your config(s) according to release note and documentation.\n2026/12/23 15": 2,
-    "xray port timeout (out=s) according to release note and documentation.\n2026/12/23 15": 1,
-    "xray port timeout (out=to build stream settings for outbound detour > infra/conf": 1
+    "Command failed": 43,
+    "xray exited": 163
   },
   "samples": [
-    "xray port timeout (out= > infra/conf: xray port timeout (out= > infra/conf: failed to build outbound handler for protocol http > common/errors: The feature HTTP outbound \"settings.servers\" has been removed and migrated to flat \"settings\" (\"address\", \"port\", ... err= code=23 signal=null)",
-    "xray port timeout (out= > infra/conf: xray port timeout (out= > infra/conf: failed to build outbound handler for protocol http > common/errors: The feature HTTP outbound \"settings.servers\" has been removed and migrated to flat \"settings\" (\"address\", \"port\", ... err= code=23 signal=null)",
-    "xray port timeout (out= > infra/conf: xray port timeout (out= > infra/conf: failed to build outbound handler for protocol vless > common/errors: The feature VLESS outbound \"settings.vnext\" has been removed and migrated to flat \"settings\" (\"address\", \"port\", ... err= code=23 signal=null)"
+    "Command failed: Command failed: curl -sS -o /dev/null -w %{http_code} %{time_total} --max-time 4",
+    "Command failed: Command failed: curl -sS -o /dev/null -w %{http_code} %{time_total} --max-time 4",
+    "Command failed: Command failed: curl -sS -o /dev/null -w %{http_code} %{time_total} --max-time 4"
   ],
   "firstConfig": {
     "protocol": "http",
     "settings": {
-      "servers": [
-        {
-          "address": "14.137.237.91",
-          "port": 443,
-          "users": []
-        }
-      ]
+      "address": "14.137.237.91",
+      "port": 443,
+      "users": []
     },
     "streamSettings": {
       "security": "tls",
@@ -40,10 +27,8 @@
     }
   },
   "sampleRun": {
-    "stdout": "Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64)\nA unified platform for anti-censorship.\n2026/12/23 15:16:28.989970 [Info] infra/conf/serial: Reading config: &{Name:/tmp/svpn-proxy-probe-0CyFle/sample.json Format:json}\nFailed to start: main: failed to load config files: [/",
-    "stderr": "",
-    "killed": false,
-    "code": 23
+    "stdout": "Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64)\nA unified platform for anti-censorship.\n2026/12/23 15:22:39.766138 [Info] infra/conf/serial: Reading config: &{Name:/tmp/svpn-proxy-probe-53vn5m/sample.json Format:json}\n2026/12/23 15:22:39.767766 [Warning] core: Xray 26.12.",
+    "stderr": ""
   },
   "selfTestPort": 20000
 }
