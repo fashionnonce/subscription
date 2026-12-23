@@ -1,11 +1,11 @@
 {
-  "time": "2026-12-23T15:25:43.069Z",
-  "passed": 89,
-  "supported": 295,
-  "totalTcp": 1868,
+  "time": "2026-12-23T15:32:54.648Z",
+  "passed": 262,
+  "supported": 594,
+  "totalTcp": 1874,
   "reasons": {
-    "Command failed": 43,
-    "xray exited": 163
+    "Command failed": 55,
+    "xray exited": 277
   },
   "samples": [
     "Command failed: Command failed: curl -sS -o /dev/null -w %{http_code} %{time_total} --max-time 4",
@@ -27,7 +27,7 @@
     }
   },
   "sampleRun": {
-    "stdout": "Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64)\nA unified platform for anti-censorship.\n2026/12/23 15:22:39.766138 [Info] infra/conf/serial: Reading config: &{Name:/tmp/svpn-proxy-probe-53vn5m/sample.json Format:json}\n2026/12/23 15:22:39.767766 [Warning] core: Xray 26.12.",
+    "stdout": "Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64)\nA unified platform for anti-censorship.\n2026/12/23 15:27:43.630222 [Info] infra/conf/serial: Reading config: &{Name:/tmp/svpn-proxy-probe-x5BnSi/sample.json Format:json}\n2026/12/23 15:27:43.631114 [Warning] core: Xray 26.12.",
     "stderr": ""
   },
   "selfTestPort": 20000
