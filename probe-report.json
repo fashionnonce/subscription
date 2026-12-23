@@ -1,11 +1,11 @@
 {
-  "time": "2026-12-23T17:24:56.132Z",
-  "passed": 246,
+  "time": "2026-12-23T23:03:15.854Z",
+  "passed": 264,
   "supported": 594,
-  "totalTcp": 1886,
+  "totalTcp": 1877,
   "reasons": {
-    "Command failed": 67,
-    "xray exited": 281
+    "Command failed": 60,
+    "xray exited": 270
   },
   "samples": [
     "Command failed: Command failed: curl -sS -o /dev/null -w %{http_code} %{time_total} --max-time 4",
@@ -15,19 +15,24 @@
   "firstConfig": {
     "protocol": "http",
     "settings": {
-      "address": "138.199.35.196",
-      "port": 9002,
-      "users": []
+      "address": "fan.571589.xyz",
+      "port": 443,
+      "users": [
+        {
+          "user": "null",
+          "pass": "null"
+        }
+      ]
     },
     "streamSettings": {
       "security": "tls",
       "tlsSettings": {
-        "serverName": "138.199.35.196"
+        "serverName": "fan.571589.xyz"
       }
     }
   },
   "sampleRun": {
-    "stdout": "Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64)\nA unified platform for anti-censorship.\n2026/12/23 17:19:36.918840 [Info] infra/conf/serial: Reading config: &{Name:/tmp/svpn-proxy-probe-XUFBVl/sample.json Format:json}\n2026/12/23 17:19:36.919746 [Warning] core: Xray 26.12.",
+    "stdout": "Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64)\nA unified platform for anti-censorship.\n2026/12/23 22:58:09.795030 [Info] infra/conf/serial: Reading config: &{Name:/tmp/svpn-proxy-probe-oNDA8U/sample.json Format:json}\n2026/12/23 22:58:09.795994 [Warning] core: Xray 26.12.",
     "stderr": ""
   },
   "selfTestPort": 20000
