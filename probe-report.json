@@ -1,14 +1,33 @@
 {
-  "time": "2026-12-23T15:02:54.541Z",
+  "time": "2026-12-23T15:08:58.994Z",
   "passed": 0,
-  "supported": 295,
-  "totalTcp": 1876,
+  "supported": 296,
+  "totalTcp": 1873,
   "reasons": {
-    "xray port timeout ()": 295
+    "xray port timeout (out= err= code=null signal=null)": 296
   },
   "samples": [
-    "xray port timeout (): xray port timeout ()",
-    "xray port timeout (): xray port timeout ()",
-    "xray port timeout (): xray port timeout ()"
-  ]
+    "xray port timeout (out= err= code=null signal=null): xray port timeout (out= err= code=null signal=null)",
+    "xray port timeout (out= err= code=null signal=null): xray port timeout (out= err= code=null signal=null)",
+    "xray port timeout (out= err= code=null signal=null): xray port timeout (out= err= code=null signal=null)"
+  ],
+  "firstConfig": {
+    "protocol": "http",
+    "settings": {
+      "servers": [
+        {
+          "address": "14.137.237.91",
+          "port": 443,
+          "users": []
+        }
+      ]
+    },
+    "streamSettings": {
+      "security": "tls",
+      "tlsSettings": {
+        "serverName": "14.137.237.91"
+      }
+    }
+  },
+  "selfTestPort": 10999
 }
