@@ -149,5 +149,15 @@ export async function proxyProbe(nodes) {
       try { appendFileSync(process.env.GITHUB_STEP_SUMMARY, `${line}\n`); } catch {}
     }
   }
+  try {
+    writeFileSync("probe-report.json", JSON.stringify({
+      time: new Date().toISOString(),
+      passed,
+      supported: supported.length,
+      totalTcp: nodes.length,
+      reasons: Object.fromEntries(reasons),
+      samples,
+    }, null, 2) + "\n");
+  } catch {}
   return results;
 }
