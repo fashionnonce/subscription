@@ -56,15 +56,18 @@ async function testOne(outbound, port, configPath) {
   };
   writeFileSync(configPath, JSON.stringify(config));
 
-  const proc = spawn(XRAY_BIN, ["run", "-c", configPath], { stdio: ["ignore", "ignore", "pipe"] });
+  const proc = spawn(XRAY_BIN, ["run", "-c", configPath], { stdio: ["ignore", "pipe", "pipe"] });
   let exited = false;
   let stderr = "";
+  let output = "";
+  proc.stdout?.on("data", (chunk) => { output = (output + chunk.toString()).slice(-300); });
   proc.stderr?.on("data", (chunk) => { stderr = (stderr + chunk.toString()).slice(-300); });
   proc.once("exit", () => { exited = true; });
+  const detail = `out=${output.slice(0, 150)} err=${stderr.slice(0, 150)} code=${proc.exitCode} signal=${proc.signalCode}`;
   try {
-    if (exited) return { delay: null, reason: `xray exited: ${stderr.slice(0, 120)}` };
-    if (!(await waitForPort(port))) return { delay: null, reason: `xray port timeout (${stderr.slice(0, 120)})` };
-    if (exited) return { delay: null, reason: `xray exited: ${stderr.slice(0, 120)}` };
+    if (exited) return { delay: null, reason: `xray exited: ${detail}` };
+    if (!(await waitForPort(port))) return { delay: null, reason: `xray port timeout (${detail})` };
+    if (exited) return { delay: null, reason: `xray exited: ${detail}` };
     const { stdout } = await execFileAsync(
       "curl",
       [
@@ -179,6 +182,8 @@ export async function proxyProbe(nodes) {
       totalTcp: nodes.length,
       reasons: Object.fromEntries(reasons),
       samples,
+      firstConfig: supported[0]?.outbound,
+      selfTestPort: PORT_BASE - 1,
     }, null, 2) + "\n");
   } catch {}
   return results;
