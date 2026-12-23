@@ -13,7 +13,7 @@ const execFileAsync = promisify(execFile);
 const XRAY_BIN = process.env.XRAY_BIN || "/tmp/xray/xray";
 const TEST_URL = process.env.PROXY_TEST_URL || "https://www.gstatic.com/generate_204";
 const PROBE_CONCURRENCY = Number(process.env.PROXY_PROBE_CONCURRENCY || 8);
-const MAX_PROXY_PROBE_NODES = Number(process.env.MAX_PROXY_PROBE_NODES || 300);
+const MAX_PROXY_PROBE_NODES = Number(process.env.MAX_PROXY_PROBE_NODES || 600);
 const CURL_TIMEOUT_MS = 4_000;
 const PORT_BASE = 20_000;
 
