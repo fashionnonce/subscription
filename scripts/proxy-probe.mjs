@@ -12,8 +12,8 @@ const execFileAsync = promisify(execFile);
 
 const XRAY_BIN = process.env.XRAY_BIN || "/tmp/xray/xray";
 const TEST_URL = process.env.PROXY_TEST_URL || "https://www.gstatic.com/generate_204";
-const PROBE_CONCURRENCY = Number(process.env.PROXY_PROBE_CONCURRENCY || 8);
-const CURL_TIMEOUT_MS = 6_000;
+const PROBE_CONCURRENCY = Number(process.env.PROXY_PROBE_CONCURRENCY || 16);
+const CURL_TIMEOUT_MS = 4_000;
 const PORT_BASE = 11_000;
 
 function sleep(ms) {

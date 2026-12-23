@@ -347,16 +347,26 @@ async function main() {
     return;
   }
 
+  // 同一 host:port 可能有多个分享链接变体，代理探测只测每个端点一次
+  const seenTcpEndpoints = new Set();
+  const tcpUnique = tcpAlive.filter(({ node }) => {
+    const key = `${node.server}:${node.server_port}`;
+    if (seenTcpEndpoints.has(key)) return false;
+    seenTcpEndpoints.add(key);
+    return true;
+  });
+  report(`TCP 可达端点去重后 ${tcpUnique.length} 个节点`);
+
   let proxyDelays = null;
   if (process.env.SKIP_PROXY_PROBE !== "1") {
     try {
-      proxyDelays = await proxyProbe(tcpAlive.map((item) => item.node));
+      proxyDelays = await proxyProbe(tcpUnique.map((item) => item.node));
     } catch (error) {
       report(`真实代理探测不可用（${error.message}），回退到 TCP 初筛结果`);
     }
   }
 
-  const alive = tcpAlive
+  const alive = tcpUnique
     .map((item) => ({ node: item.node, delay: proxyDelays?.get(item.node.uri) ?? item.delay }))
     .filter((item) => proxyDelays === null || proxyDelays.has(item.node.uri))
     .sort((a, b) => a.delay - b.delay);
