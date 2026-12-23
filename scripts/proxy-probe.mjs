@@ -12,7 +12,7 @@ const execFileAsync = promisify(execFile);
 
 const XRAY_BIN = process.env.XRAY_BIN || "/tmp/xray/xray";
 const TEST_URL = process.env.PROXY_TEST_URL || "https://www.gstatic.com/generate_204";
-const PROBE_CONCURRENCY = Number(process.env.PROXY_PROBE_CONCURRENCY || 16);
+const PROBE_CONCURRENCY = Number(process.env.PROXY_PROBE_CONCURRENCY || 8);
 const CURL_TIMEOUT_MS = 6_000;
 const PORT_BASE = 11_000;
 
@@ -20,7 +20,7 @@ function sleep(ms) {
   return new Promise((resolve) => setTimeout(resolve, ms));
 }
 
-function waitForPort(port, timeoutMs = 1_500) {
+function waitForPort(port, timeoutMs = 3_000) {
   const deadline = Date.now() + timeoutMs;
   return new Promise((resolve) => {
     const attempt = () => {
@@ -55,12 +55,15 @@ async function testOne(outbound, port, configPath) {
   };
   writeFileSync(configPath, JSON.stringify(config));
 
-  const proc = spawn(XRAY_BIN, ["run", "-c", configPath], { stdio: "ignore" });
+  const proc = spawn(XRAY_BIN, ["run", "-c", configPath], { stdio: ["ignore", "ignore", "pipe"] });
   let exited = false;
+  let stderr = "";
+  proc.stderr?.on("data", (chunk) => { stderr = (stderr + chunk.toString()).slice(-300); });
   proc.once("exit", () => { exited = true; });
   try {
-    if (exited || !(await waitForPort(port))) return null;
-    if (exited) return null;
+    if (exited) return { delay: null, reason: `xray exited: ${stderr.slice(0, 120)}` };
+    if (!(await waitForPort(port))) return { delay: null, reason: "xray port timeout" };
+    if (exited) return { delay: null, reason: `xray exited: ${stderr.slice(0, 120)}` };
     const { stdout } = await execFileAsync(
       "curl",
       [
@@ -77,11 +80,12 @@ async function testOne(outbound, port, configPath) {
     const code = Number(codeText);
     const seconds = Number(timeText);
     if (!Number.isFinite(code) || code < 200 || code >= 300 || !Number.isFinite(seconds)) {
-      return null;
+      return { delay: null, reason: `http ${codeText || "?"}` };
     }
-    return Math.max(1, Math.round(seconds * 1000));
-  } catch {
-    return null;
+    return { delay: Math.max(1, Math.round(seconds * 1000)), reason: null };
+  } catch (error) {
+    const reason = error?.killed ? "curl timeout" : String(error?.message || "curl error").slice(0, 80);
+    return { delay: null, reason };
   } finally {
     if (!exited) {
       proc.kill("SIGKILL");
@@ -103,6 +107,8 @@ export async function proxyProbe(nodes) {
     .map((node) => ({ node, outbound: uriToOutbound(node.uri) }))
     .filter((item) => item.outbound !== null);
   const results = new Map();
+  const reasons = new Map();
+  const samples = [];
   let next = 0;
   let passed = 0;
 
@@ -116,10 +122,14 @@ export async function proxyProbe(nodes) {
           const index = next++;
           if (index >= supported.length) break;
           const { node, outbound } = supported[index];
-          const delay = await testOne(outbound, port, configPath);
+          const { delay, reason } = await testOne(outbound, port, configPath);
           if (delay !== null) {
             results.set(node.uri, delay);
             passed += 1;
+          } else if (reason) {
+            const key = reason.split(":")[0];
+            reasons.set(key, (reasons.get(key) || 0) + 1);
+            if (samples.length < 3) samples.push(`${key}: ${reason}`);
           }
         }
       },
@@ -128,10 +138,16 @@ export async function proxyProbe(nodes) {
   } finally {
     rmSync(tempDir, { recursive: true, force: true });
   }
-  const line = `真实代理探测通过 ${passed}/${supported.length} 个节点（总计 ${nodes.length} 个 TCP 可达）`;
-  console.log(line);
-  if (process.env.GITHUB_STEP_SUMMARY) {
-    try { appendFileSync(process.env.GITHUB_STEP_SUMMARY, `${line}\n`); } catch {}
+  const lines = [
+    `真实代理探测通过 ${passed}/${supported.length} 个节点（总计 ${nodes.length} 个 TCP 可达）`,
+    `失败原因统计: ${JSON.stringify(Object.fromEntries(reasons))}`,
+    `失败样例: ${JSON.stringify(samples)}`,
+  ];
+  for (const line of lines) {
+    console.log(line);
+    if (process.env.GITHUB_STEP_SUMMARY) {
+      try { appendFileSync(process.env.GITHUB_STEP_SUMMARY, `${line}\n`); } catch {}
+    }
   }
   return results;
 }
