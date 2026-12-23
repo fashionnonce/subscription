@@ -1,259 +1,443 @@
 [
   {
-    "server": "158.173.18.9",
+    "server": "164.37.216.9",
     "server_port": 19999,
     "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
     "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2182187236",
-    "country": "AU"
-  },
-  {
-    "server": "155.117.215.9",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2174909739",
-    "country": "AU"
-  },
-  {
-    "server": "158.173.18.209",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2169848534",
-    "country": "AU"
-  },
-  {
-    "server": "178.93.212.126",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2185170207",
-    "country": "CA"
-  },
-  {
-    "server": "178.93.212.198",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2207506550",
-    "country": "CA"
-  },
-  {
-    "server": "178.93.212.144",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2176857901",
-    "country": "CA"
-  },
-  {
-    "server": "178.93.212.72",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2183395313",
-    "country": "CA"
-  },
-  {
-    "server": "178.93.212.36",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2175423695",
-    "country": "CA"
-  },
-  {
-    "server": "178.93.212.81",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2178649028",
-    "country": "CA"
-  },
-  {
-    "server": "186.190.215.177",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2176593656",
-    "country": "CH"
-  },
-  {
-    "server": "23.166.88.206",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2178649077",
-    "country": "CH"
-  },
-  {
-    "server": "134.195.199.25",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2207506617",
-    "country": "CH"
-  },
-  {
-    "server": "82.153.233.36",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2186688413",
-    "country": "CH"
-  },
-  {
-    "server": "64.204.147.63",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2181825027",
-    "country": "DE"
-  },
-  {
-    "server": "151.247.44.18",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2179486683",
-    "country": "HK"
-  },
-  {
-    "server": "151.247.44.9",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2170448619",
-    "country": "HK"
-  },
-  {
-    "server": "149.88.103.207",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2205943000",
-    "country": "JP"
-  },
-  {
-    "server": "136.176.200.9",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2169787297",
-    "country": "JP"
-  },
-  {
-    "server": "163.8.44.9",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2170321900",
-    "country": "JP"
-  },
-  {
-    "server": "136.176.200.18",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2174909785",
-    "country": "JP"
-  },
-  {
-    "server": "163.8.44.18",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2178648967",
-    "country": "JP"
-  },
-  {
-    "server": "8.209.196.11",
-    "server_port": 5555,
-    "password": "123456",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2072966359",
-    "country": "JP"
-  },
-  {
-    "server": "158.247.233.85",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2175252771",
-    "country": "KR"
-  },
-  {
-    "server": "141.164.34.105",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2169848524",
-    "country": "KR"
-  },
-  {
-    "server": "141.164.54.56",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2205943007",
-    "country": "KR"
-  },
-  {
-    "server": "151.242.20.9",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2206938446",
-    "country": "MX"
-  },
-  {
-    "server": "151.242.20.18",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2186688403",
-    "country": "MX"
-  },
-  {
-    "server": "178.93.231.18",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2197518736",
-    "country": "MX"
-  },
-  {
-    "server": "151.242.20.36",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2187435784",
-    "country": "MX"
-  },
-  {
-    "server": "147.136.86.9",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2202376708",
+    "remarks": "shadowsocks-2175252705",
     "country": "SG"
   },
   {
-    "server": "217.119.143.20",
+    "server": "216.122.186.36",
     "server_port": 19999,
     "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
     "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2208015655",
+    "remarks": "shadowsocks-2208015658",
+    "country": ""
+  },
+  {
+    "server": "158.173.198.9",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2189565247",
+    "country": ""
+  },
+  {
+    "server": "107.151.182.253",
+    "server_port": 8080,
+    "password": "14fFPrbezE3HDZzsMOr6",
+    "method": "rc4-md5",
+    "remarks": "shadowsocks-1827963043",
+    "country": ""
+  },
+  {
+    "server": "178.92.58.54",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2179486733",
+    "country": ""
+  },
+  {
+    "server": "162.251.60.93",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2179486783",
+    "country": ""
+  },
+  {
+    "server": "178.94.237.9",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2170321902",
+    "country": ""
+  },
+  {
+    "server": "38.83.113.43",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2179486738",
+    "country": ""
+  },
+  {
+    "server": "162.251.60.11",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2179487678",
+    "country": ""
+  },
+  {
+    "server": "149.7.16.240",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2179486665",
+    "country": ""
+  },
+  {
+    "server": "149.40.57.138",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-1959048538",
+    "country": ""
+  },
+  {
+    "server": "162.251.60.117",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2174909751",
+    "country": ""
+  },
+  {
+    "server": "82.102.30.62",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2179486725",
+    "country": ""
+  },
+  {
+    "server": "79.127.141.119",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2174437912",
+    "country": ""
+  },
+  {
+    "server": "217.30.10.44",
+    "server_port": 9076,
+    "password": "S2zDyyPcmZN2h8EC",
+    "method": "aes-256-cfb",
+    "remarks": "shadowsocks-1827968888",
+    "country": ""
+  },
+  {
+    "server": "207.210.125.27",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2174233248",
+    "country": ""
+  },
+  {
+    "server": "173.232.182.126",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2208264285",
+    "country": ""
+  },
+  {
+    "server": "216.106.182.139",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2178649337",
+    "country": ""
+  },
+  {
+    "server": "172.111.38.151",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2179486698",
+    "country": "US"
+  },
+  {
+    "server": "178.93.212.108",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2175422990",
+    "country": ""
+  },
+  {
+    "server": "216.106.178.221",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2174909873",
+    "country": ""
+  },
+  {
+    "server": "45.43.206.36",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2208015673",
+    "country": "US"
+  },
+  {
+    "server": "62.41.37.9",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2206951418",
+    "country": ""
+  },
+  {
+    "server": "82.38.31.215",
+    "server_port": 8080,
+    "password": "k1dBOmOB4oqi7Ump37a1bQ",
+    "method": "chacha20-ietf-poly1305",
+    "remarks": "shadowsocks-1827146535",
+    "country": ""
+  },
+  {
+    "server": "169.197.141.140",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2186688434",
+    "country": ""
+  },
+  {
+    "server": "149.7.16.32",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2178649221",
+    "country": ""
+  },
+  {
+    "server": "5.253.176.70",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2175252797",
+    "country": ""
+  },
+  {
+    "server": "173.232.201.63",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2208015665",
+    "country": "US"
+  },
+  {
+    "server": "142.202.48.118",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2205256190",
+    "country": ""
+  },
+  {
+    "server": "57.129.113.16",
+    "server_port": 8388,
+    "password": "NcAXc0UZI6yQJE1p8QmOv8",
+    "method": "chacha20-ietf-poly1305",
+    "remarks": "shadowsocks-1827146288",
+    "country": ""
+  },
+  {
+    "server": "67.220.74.249",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2175252766",
+    "country": ""
+  },
+  {
+    "server": "79.127.184.117",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2175252783",
+    "country": ""
+  },
+  {
+    "server": "93.177.115.45",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2178649210",
+    "country": ""
+  },
+  {
+    "server": "169.197.141.74",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2170854293",
+    "country": "US"
+  },
+  {
+    "server": "68.67.199.189",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2208264284",
+    "country": "US"
+  },
+  {
+    "server": "67.220.70.102",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2169848522",
+    "country": "US"
+  },
+  {
+    "server": "lists.damnsanket.link",
+    "server_port": 48048,
+    "password": "FDKQkKoUQwkcm4V4ysPLL894ZVevZujsBSw8iTzyRpdngc86FMNbWH18knxqgUJfRCTYMVZSSutTYYKTzjgfxttmLiACttBy",
+    "method": "chacha20-ietf-poly1305",
+    "remarks": "shadowsocks-2108660811",
+    "country": ""
+  },
+  {
+    "server": "109.104.152.98",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2205942982",
+    "country": ""
+  },
+  {
+    "server": "31.56.102.18",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2178649074",
+    "country": ""
+  },
+  {
+    "server": "82.102.31.194",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2178649331",
+    "country": ""
+  },
+  {
+    "server": "139.64.164.73",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2179486743",
+    "country": ""
+  },
+  {
+    "server": "45.89.173.234",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2178649243",
+    "country": "US"
+  },
+  {
+    "server": "66.163.123.120",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2175252792",
+    "country": "US"
+  },
+  {
+    "server": "178.83.150.9",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2189567248",
+    "country": ""
+  },
+  {
+    "server": "82.38.31.186",
+    "server_port": 8080,
+    "password": "k1dBOmOB4oqi7Ump37a1bQ",
+    "method": "chacha20-ietf-poly1305",
+    "remarks": "shadowsocks-1827146314",
+    "country": ""
+  },
+  {
+    "server": "38.64.138.241",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2178649056",
+    "country": ""
+  },
+  {
+    "server": "38.86.135.96",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2174909763",
+    "country": "US"
+  },
+  {
+    "server": "216.106.176.109",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2174909889",
+    "country": ""
+  },
+  {
+    "server": "38.109.228.177",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2178649027",
+    "country": ""
+  },
+  {
+    "server": "107.149.35.18",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2174437879",
+    "country": ""
+  },
+  {
+    "server": "169.197.141.218",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2179486664",
+    "country": "US"
+  },
+  {
+    "server": "38.64.138.59",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2179486696",
+    "country": "US"
+  },
+  {
+    "server": "172.111.38.157",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2185170234",
+    "country": "US"
+  },
+  {
+    "server": "68.183.235.122",
+    "server_port": 8080,
+    "password": "14fFPrbezE3HDZzsMOr6",
+    "method": "rc4-md5",
+    "remarks": "shadowsocks-1828226862",
     "country": "SG"
   },
   {
-    "server": "164.37.216.18",
+    "server": "68.67.199.81",
     "server_port": 19999,
     "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
     "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2208015668",
-    "country": "SG"
+    "remarks": "shadowsocks-2174233186",
+    "country": "US"
   },
   {
     "server": "149.88.107.42",
@@ -264,51 +448,235 @@
     "country": "SG"
   },
   {
-    "server": "68.183.227.180",
+    "server": "139.64.164.103",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2174909870",
+    "country": "US"
+  },
+  {
+    "server": "172.111.38.68",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2185170288",
+    "country": "US"
+  },
+  {
+    "server": "40.27.216.18",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2186688417",
+    "country": "US"
+  },
+  {
+    "server": "38.83.113.52",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2179486824",
+    "country": "US"
+  },
+  {
+    "server": "167.88.62.39",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2174909779",
+    "country": "US"
+  },
+  {
+    "server": "67.220.74.101",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2178649313",
+    "country": "US"
+  },
+  {
+    "server": "38.114.121.5",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2179486803",
+    "country": "US"
+  },
+  {
+    "server": "155.117.215.9",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2174909739",
+    "country": "AU"
+  },
+  {
+    "server": "155.117.141.18",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2175252719",
+    "country": "SG"
+  },
+  {
+    "server": "176.116.34.18",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2170321882",
+    "country": "US"
+  },
+  {
+    "server": "149.88.106.73",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-1959069402",
+    "country": "SG"
+  },
+  {
+    "server": "38.91.101.204",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2177314629",
+    "country": "US"
+  },
+  {
+    "server": "204.12.213.66",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2205942976",
+    "country": "US"
+  },
+  {
+    "server": "67.220.73.184",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2175252703",
+    "country": "US"
+  },
+  {
+    "server": "139.64.165.22",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2174909865",
+    "country": "US"
+  },
+  {
+    "server": "68.183.227.236",
     "server_port": 8080,
     "password": "14fFPrbezE3HDZzsMOr6",
     "method": "rc4-md5",
-    "remarks": "shadowsocks-2188307183",
+    "remarks": "shadowsocks-1828226964",
     "country": "SG"
   },
   {
-    "server": "95.134.118.18",
+    "server": "216.106.178.224",
     "server_port": 19999,
     "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
     "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2206938448",
+    "remarks": "shadowsocks-2174909798",
+    "country": "US"
+  },
+  {
+    "server": "79.110.53.42",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2179486773",
+    "country": "US"
+  },
+  {
+    "server": "87.229.48.9",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2189698477",
     "country": "SG"
   },
   {
-    "server": "158.173.4.209",
+    "server": "38.128.66.19",
     "server_port": 19999,
     "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
     "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2174909769",
+    "remarks": "shadowsocks-2179486806",
     "country": "US"
   },
   {
-    "server": "45.43.206.126",
+    "server": "178.93.212.198",
     "server_port": 19999,
     "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
     "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2208015666",
+    "remarks": "shadowsocks-2207506550",
+    "country": "CA"
+  },
+  {
+    "server": "38.68.135.114",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2200069459",
     "country": "US"
   },
   {
-    "server": "82.102.31.114",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2185170296",
+    "server": "107.151.182.197",
+    "server_port": 8080,
+    "password": "14fFPrbezE3HDZzsMOr6",
+    "method": "rc4-md5",
+    "remarks": "shadowsocks-1827962976",
     "country": "US"
   },
   {
-    "server": "169.197.142.84",
+    "server": "167.17.69.231",
     "server_port": 19999,
     "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
     "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2178649054",
+    "remarks": "shadowsocks-2179487669",
+    "country": "US"
+  },
+  {
+    "server": "66.163.123.20",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2174910235",
+    "country": "US"
+  },
+  {
+    "server": "38.18.231.123",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2205942985",
+    "country": "US"
+  },
+  {
+    "server": "66.185.30.132",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2181825019",
+    "country": "US"
+  },
+  {
+    "server": "38.68.134.94",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2172650389",
+    "country": "US"
+  },
+  {
+    "server": "15.204.106.165",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2174437925",
     "country": "US"
   },
   {
@@ -320,11 +688,427 @@
     "country": "US"
   },
   {
-    "server": "176.116.32.18",
+    "server": "45.43.206.162",
     "server_port": 19999,
     "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
     "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2170321871",
+    "remarks": "shadowsocks-2175423706",
     "country": "US"
+  },
+  {
+    "server": "192.154.254.18",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2178649085",
+    "country": "US"
+  },
+  {
+    "server": "142.214.215.218",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2169787305",
+    "country": "US"
+  },
+  {
+    "server": "155.117.141.9",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2189698443",
+    "country": "SG"
+  },
+  {
+    "server": "163.8.44.9",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2170321900",
+    "country": "JP"
+  },
+  {
+    "server": "178.93.212.81",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2178649028",
+    "country": "CA"
+  },
+  {
+    "server": "151.242.20.36",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2187435784",
+    "country": "MX"
+  },
+  {
+    "server": "151.247.44.18",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2179486683",
+    "country": "HK"
+  },
+  {
+    "server": "158.173.18.209",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2169848534",
+    "country": "AU"
+  },
+  {
+    "server": "158.173.142.209",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2174909885",
+    "country": "SG"
+  },
+  {
+    "server": "141.164.37.134",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2175252826",
+    "country": "KR"
+  },
+  {
+    "server": "178.93.212.144",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2176857901",
+    "country": "CA"
+  },
+  {
+    "server": "178.93.212.126",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2185170207",
+    "country": "CA"
+  },
+  {
+    "server": "151.242.20.18",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2186688403",
+    "country": "MX"
+  },
+  {
+    "server": "149.88.107.47",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-1959021479",
+    "country": "SG"
+  },
+  {
+    "server": "158.247.233.85",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2175252771",
+    "country": "KR"
+  },
+  {
+    "server": "82.153.233.36",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2186688413",
+    "country": "CH"
+  },
+  {
+    "server": "149.88.107.74",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-1959050527",
+    "country": "SG"
+  },
+  {
+    "server": "8.216.11.25",
+    "server_port": 5555,
+    "password": "123456",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2072887520",
+    "country": "JP"
+  },
+  {
+    "server": "147.136.86.9",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2202376708",
+    "country": "SG"
+  },
+  {
+    "server": "149.88.103.207",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2205943000",
+    "country": "JP"
+  },
+  {
+    "server": "leviko-ee6815.shopingggg.ir",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2201563374",
+    "country": "DE"
+  },
+  {
+    "server": "8.209.196.11",
+    "server_port": 5555,
+    "password": "123456",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2072966359",
+    "country": "JP"
+  },
+  {
+    "server": "8.216.9.15",
+    "server_port": 5555,
+    "password": "123456",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2072887495",
+    "country": "JP"
+  },
+  {
+    "server": "136.176.200.18",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2174909785",
+    "country": "JP"
+  },
+  {
+    "server": "178.93.212.72",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2183395313",
+    "country": "CA"
+  },
+  {
+    "server": "216.152.155.210",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2175252711",
+    "country": "JP"
+  },
+  {
+    "server": "158.173.18.9",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2182187236",
+    "country": "AU"
+  },
+  {
+    "server": "155.117.215.18",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2174909742",
+    "country": "AU"
+  },
+  {
+    "server": "134.195.199.25",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2207506617",
+    "country": "CH"
+  },
+  {
+    "server": "149.88.106.74",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-1959048525",
+    "country": "SG"
+  },
+  {
+    "server": "8.209.198.176",
+    "server_port": 5555,
+    "password": "123456",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2072887534",
+    "country": "JP"
+  },
+  {
+    "server": "68.183.227.45",
+    "server_port": 8080,
+    "password": "14fFPrbezE3HDZzsMOr6",
+    "method": "rc4-md5",
+    "remarks": "shadowsocks-1828227303",
+    "country": "SG"
+  },
+  {
+    "server": "23.166.88.206",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2178649077",
+    "country": "CH"
+  },
+  {
+    "server": "8.216.15.55",
+    "server_port": 5555,
+    "password": "123456",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2072887547",
+    "country": "JP"
+  },
+  {
+    "server": "151.242.31.108",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2211064499",
+    "country": "DE"
+  },
+  {
+    "server": "163.8.44.18",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2178648967",
+    "country": "JP"
+  },
+  {
+    "server": "158.173.16.9",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2198289836",
+    "country": "CA"
+  },
+  {
+    "server": "178.93.212.117",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2186688386",
+    "country": "CA"
+  },
+  {
+    "server": "162.251.61.218",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2179487661",
+    "country": "JP"
+  },
+  {
+    "server": "151.247.44.9",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2170448619",
+    "country": "HK"
+  },
+  {
+    "server": "178.93.231.18",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2197518736",
+    "country": "MX"
+  },
+  {
+    "server": "128.199.172.224",
+    "server_port": 8080,
+    "password": "14fFPrbezE3HDZzsMOr6",
+    "method": "rc4-md5",
+    "remarks": "shadowsocks-1827963019",
+    "country": "SG"
+  },
+  {
+    "server": "158.173.142.9",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2174909790",
+    "country": "SG"
+  },
+  {
+    "server": "68.183.235.240",
+    "server_port": 8080,
+    "password": "14fFPrbezE3HDZzsMOr6",
+    "method": "rc4-md5",
+    "remarks": "shadowsocks-1870576189",
+    "country": "SG"
+  },
+  {
+    "server": "178.93.212.99",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2175423688",
+    "country": "CA"
+  },
+  {
+    "server": "136.176.200.9",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2169787297",
+    "country": "JP"
+  },
+  {
+    "server": "151.242.20.9",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2206938446",
+    "country": "MX"
+  },
+  {
+    "server": "186.190.215.177",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2176593656",
+    "country": "CH"
+  },
+  {
+    "server": "178.93.212.36",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2175423695",
+    "country": "CA"
+  },
+  {
+    "server": "95.134.118.18",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2206938448",
+    "country": "SG"
+  },
+  {
+    "server": "141.164.54.56",
+    "server_port": 19999,
+    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+    "method": "aes-256-gcm",
+    "remarks": "shadowsocks-2205943007",
+    "country": "KR"
+  },
+  {
+    "server": "128.1.186.132",
+    "server_port": 8080,
+    "password": "14fFPrbezE3HDZzsMOr6",
+    "method": "rc4-md5",
+    "remarks": "shadowsocks-1870576350",
+    "country": "SG"
   }
 ]
