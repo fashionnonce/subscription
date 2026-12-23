@@ -12,10 +12,11 @@ const TIMEOUT_MS = 8_000;
 const COUNTRY_CODES = [
   "AU", "CA", "CH", "DE", "HK", "IN", "JP", "KR", "MX", "MY", "SG", "TH", "TW", "US",
 ];
-// 每个国家/源最多保留的节点数，避免单一来源霸占整个节点池
-const PER_COUNTRY = 6;
-// 全局节点上限
-const MAX_NODES = 100;
+// 每个国家/源最多保留的节点数。免费节点存活率很低且按批次排列，
+// 必须给每国足够多的候选，App 端才能实测筛出活节点；顺序取前几个会整批踩到失效节点。
+const PER_COUNTRY = 40;
+// 全局节点上限（App 端会再按地区优先 + 实测延迟筛到最终少量）
+const MAX_NODES = 300;
 
 /**
  * 解析 NODE_SOURCES。对 by-country 的 v2ray-base64-CC.txt 行，提取 URL 模板并展开为全部国家；
@@ -141,11 +142,29 @@ function extract(text, country) {
   return nodes;
 }
 
-function normalize(nodes) {
+// 确定性洗牌：同一份输入每次生成结果一致，避免工作流无谓提交；
+// 同时让候选分散到不同批次，而不是整批取到同一批失效节点。
+function shuffleInPlace(array, seed = 0) {
+  let state = seed >>> 0 || 1;
+  const next = () => {
+    state ^= state << 13;
+    state ^= state >>> 17;
+    state ^= state << 5;
+    return (state >>> 0) / 4294967296;
+  };
+  for (let i = array.length - 1; i > 0; i--) {
+    const j = Math.floor(next() * (i + 1));
+    [array[i], array[j]] = [array[j], array[i]];
+  }
+  return array;
+}
+
+function normalize(nodes, seed) {
   const seen = new Set();
   const perCountry = new Map();
   const result = [];
-  for (const node of nodes) {
+  // 先整体打乱，打破"文件前几行同属一批失效节点"的规律性
+  for (const node of shuffleInPlace([...nodes], seed)) {
     const server = String(node.server).trim();
     const port = Number(node.server_port);
     const password = String(node.password);
@@ -178,6 +197,13 @@ if (!sources.length) {
   process.exit(0);
 }
 
+// 通用大池：上游按批次排列，存活率很低但基数大，配合打乱可稳定筛出少量活节点。
+// 与 by-country 文件互补，避免某一批失效时整个节点池全军覆没。
+const GENERAL_SOURCE = "https://cdn.jsdelivr.net/gh/Au1rxx/free-vpn-subscriptions@main/output/protocol/shadowsocks/v2ray-base64-0001.txt";
+if (!sources.some((s) => s.url === GENERAL_SOURCE)) {
+  sources.push({ url: GENERAL_SOURCE, country: "" });
+}
+
 const nodes = [];
 for (const { url, country } of sources) {
   try {
@@ -187,7 +213,9 @@ for (const { url, country } of sources) {
   }
 }
 
-const profiles = normalize(nodes);
+// 以 UTC 日期为种子：同一天内结果稳定（不触发无谓提交），跨天轮换抽样批次。
+const seed = Math.floor(Date.now() / 86400000);
+const profiles = normalize(nodes, seed);
 if (!profiles.length) {
   console.warn("未获取到有效 Shadowsocks 节点，保留现有 subscription.json，避免线上节点池被清空");
   process.exit(0);
