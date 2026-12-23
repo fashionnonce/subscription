@@ -63,11 +63,11 @@ async function testOne(outbound, port, configPath) {
   proc.stdout?.on("data", (chunk) => { output = (output + chunk.toString()).slice(-300); });
   proc.stderr?.on("data", (chunk) => { stderr = (stderr + chunk.toString()).slice(-300); });
   proc.once("exit", () => { exited = true; });
-  const detail = `out=${output.slice(0, 150)} err=${stderr.slice(0, 150)} code=${proc.exitCode} signal=${proc.signalCode}`;
+  const detail = () => `out=${output.slice(0, 200)} err=${stderr.slice(0, 200)} code=${proc.exitCode} signal=${proc.signalCode}`;
   try {
-    if (exited) return { delay: null, reason: `xray exited: ${detail}` };
-    if (!(await waitForPort(port))) return { delay: null, reason: `xray port timeout (${detail})` };
-    if (exited) return { delay: null, reason: `xray exited: ${detail}` };
+    if (exited) return { delay: null, reason: `xray exited: ${detail()}` };
+    if (!(await waitForPort(port))) return { delay: null, reason: `xray port timeout (${detail()})` };
+    if (exited) return { delay: null, reason: `xray exited: ${detail()}` };
     const { stdout } = await execFileAsync(
       "curl",
       [
@@ -131,6 +131,29 @@ export async function proxyProbe(nodes) {
     rmSync(tempDir, { recursive: true, force: true });
     throw new Error(`Xray startup self-test failed (${selfStderr.slice(0, 200) || "port timeout"})`);
   }
+  // 单独前台运行首个节点配置 2.5 秒，捕获 Xray 即时错误输出用于诊断
+  let sampleRun = null;
+  if (supported.length > 0) {
+    const sampleConfig = path.join(tempDir, "sample.json");
+    const { outbound } = supported[0];
+    writeFileSync(sampleConfig, JSON.stringify({
+      log: { loglevel: "warning" },
+      inbounds: [{ listen: "127.0.0.1", port: PORT_BASE, protocol: "socks", settings: { udp: false, auth: "noauth" } }],
+      outbounds: [outbound, { protocol: "freedom", tag: "direct" }],
+    }));
+    try {
+      const { stdout, stderr } = await execFileAsync(XRAY_BIN, ["run", "-c", sampleConfig], { timeout: 2_500 });
+      sampleRun = { stdout: stdout.slice(0, 300), stderr: stderr.slice(0, 300) };
+    } catch (error) {
+      sampleRun = {
+        stdout: String(error?.stdout || "").slice(0, 300),
+        stderr: String(error?.stderr || "").slice(0, 300),
+        killed: Boolean(error?.killed),
+        code: error?.code,
+      };
+    }
+  }
+
   const results = new Map();
   const reasons = new Map();
   const samples = [];
@@ -183,6 +206,7 @@ export async function proxyProbe(nodes) {
       reasons: Object.fromEntries(reasons),
       samples,
       firstConfig: supported[0]?.outbound,
+      sampleRun,
       selfTestPort: PORT_BASE,
     }, null, 2) + "\n");
   } catch {}
