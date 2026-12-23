@@ -1,10 +1,10 @@
 {
-  "time": "2026-12-23T15:08:58.994Z",
+  "time": "2026-12-23T15:15:15.969Z",
   "passed": 0,
-  "supported": 296,
+  "supported": 295,
   "totalTcp": 1873,
   "reasons": {
-    "xray port timeout (out= err= code=null signal=null)": 296
+    "xray port timeout (out= err= code=null signal=null)": 295
   },
   "samples": [
     "xray port timeout (out= err= code=null signal=null): xray port timeout (out= err= code=null signal=null)",
@@ -29,5 +29,5 @@
       }
     }
   },
-  "selfTestPort": 10999
+  "selfTestPort": 20000
 }
