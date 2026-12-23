@@ -6,13 +6,28 @@ import { readFile, writeFile } from "node:fs/promises";
 import net from "node:net";
 
 const OUTPUT = "subscription.json";
-const FETCH_TIMEOUT_MS = 10_000;
+const FETCH_TIMEOUT_MS = 15_000;
 const MAX_SOURCE_CHARS = 2 * 1024 * 1024;
 const CONNECT_TIMEOUT_MS = 3_000;
 const PROBE_CONCURRENCY = 100;
 const MAX_NODES = 500;
-const PER_COUNTRY = 60;
-const PREFERRED_COUNTRIES = ["HK", "TW", "JP", "SG", "KR", "US", "CA", "DE"];
+const PER_COUNTRY = 30;
+// 大区轮询发布，避免 Actions 所在地区的低延迟节点占满名额，保证全球用户都能匹配到本地节点
+const REGION_ORDER = ["APAC", "EUROPE", "AMERICAS", "MEA", "OTHER"];
+const REGION_COUNTRIES = {
+  APAC: new Set(["AU","BD","CN","HK","ID","IN","JP","KH","KR","LA","LK","MM","MN","MO","MY","NP","NZ","PH","PK","SG","TH","TW","VN"]),
+  EUROPE: new Set(["AT","BE","BG","CH","CY","CZ","DE","DK","EE","ES","FI","FR","GB","GR","HR","HU","IE","IS","IT","LT","LU","LV","MT","NL","NO","PL","PT","RO","RS","RU","SE","SI","SK","TR","UA"]),
+  AMERICAS: new Set(["AR","BO","BR","CA","CL","CO","CR","DO","EC","GT","JM","MX","PA","PE","PR","PY","TT","US","UY","VE"]),
+  MEA: new Set(["AE","BH","CI","DZ","EG","ET","GH","IL","JO","KE","KW","LB","MA","NG","OM","QA","SA","SN","TZ","UG","ZA"]),
+};
+
+function regionOf(country) {
+  const code = String(country || "").toUpperCase();
+  for (const region of REGION_ORDER) {
+    if (REGION_COUNTRIES[region]?.has(code)) return region;
+  }
+  return "OTHER";
+}
 
 const RAW_BASE = process.env.RAW_BASE || "https://raw.githubusercontent.com";
 
@@ -257,17 +272,12 @@ async function probeEndpoints(endpoints) {
   return results;
 }
 
-function rank(node, delay) {
-  const index = PREFERRED_COUNTRIES.indexOf(node.country);
-  const penalty = index < 0 ? 80 : index * 15;
-  return delay + penalty;
-}
-
-function toOutput(node, delay) {
+function toOutput(node, delay, region) {
   const out = {
     uri: node.uri,
     remarks: node.remarks,
     country: node.country,
+    region,
     delay,
   };
   if (node.scheme === "ss" && node.method && node.password) {
@@ -318,7 +328,7 @@ async function main() {
   const alive = candidates
     .map((node) => ({ node, delay: latencies.get(`${node.server}:${node.server_port}`) }))
     .filter((item) => item.delay !== undefined)
-    .sort((a, b) => rank(a.node, a.delay) - rank(b.node, b.delay));
+    .sort((a, b) => a.delay - b.delay);
 
   if (alive.length === 0) {
     console.warn("没有通过连通性测试的节点，保留现有 subscription.json");
@@ -334,18 +344,34 @@ async function main() {
     return true;
   });
 
+  const groups = new Map(REGION_ORDER.map((region) => [region, []]));
+  for (const item of uniqueAlive) {
+    groups.get(regionOf(item.node.country)).push(item);
+  }
+  for (const list of groups.values()) list.sort((a, b) => a.delay - b.delay);
+
   const published = [];
   const perCountry = new Map();
-  for (const { node, delay } of uniqueAlive) {
-    const country = node.country || "unknown";
-    if ((perCountry.get(country) || 0) >= PER_COUNTRY) continue;
-    perCountry.set(country, (perCountry.get(country) || 0) + 1);
-    published.push(toOutput(node, delay));
-    if (published.length >= MAX_NODES) break;
+  let hasMore = true;
+  while (published.length < MAX_NODES && hasMore) {
+    hasMore = false;
+    for (const region of REGION_ORDER) {
+      const list = groups.get(region);
+      while (list.length > 0) {
+        const { node, delay } = list.shift();
+        const country = node.country || "unknown";
+        if ((perCountry.get(country) || 0) >= PER_COUNTRY) continue;
+        perCountry.set(country, (perCountry.get(country) || 0) + 1);
+        published.push(toOutput(node, delay, region));
+        hasMore = true;
+        break;
+      }
+      if (published.length >= MAX_NODES) break;
+    }
   }
 
   const distribution = published.reduce((acc, item) => {
-    const key = item.country || "unknown";
+    const key = item.region;
     acc[key] = (acc[key] || 0) + 1;
     return acc;
   }, {});
