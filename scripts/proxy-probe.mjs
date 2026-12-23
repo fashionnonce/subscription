@@ -12,7 +12,8 @@ const execFileAsync = promisify(execFile);
 
 const XRAY_BIN = process.env.XRAY_BIN || "/tmp/xray/xray";
 const TEST_URL = process.env.PROXY_TEST_URL || "https://www.gstatic.com/generate_204";
-const PROBE_CONCURRENCY = Number(process.env.PROXY_PROBE_CONCURRENCY || 16);
+const PROBE_CONCURRENCY = Number(process.env.PROXY_PROBE_CONCURRENCY || 8);
+const MAX_PROXY_PROBE_NODES = Number(process.env.MAX_PROXY_PROBE_NODES || 300);
 const CURL_TIMEOUT_MS = 4_000;
 const PORT_BASE = 11_000;
 
@@ -20,7 +21,7 @@ function sleep(ms) {
   return new Promise((resolve) => setTimeout(resolve, ms));
 }
 
-function waitForPort(port, timeoutMs = 3_000) {
+function waitForPort(port, timeoutMs = 8_000) {
   const deadline = Date.now() + timeoutMs;
   return new Promise((resolve) => {
     const attempt = () => {
@@ -44,7 +45,7 @@ function waitForPort(port, timeoutMs = 3_000) {
 
 async function testOne(outbound, port, configPath) {
   const config = {
-    log: { loglevel: "none" },
+    log: { loglevel: "warning" },
     inbounds: [{
       listen: "127.0.0.1",
       port,
@@ -62,7 +63,7 @@ async function testOne(outbound, port, configPath) {
   proc.once("exit", () => { exited = true; });
   try {
     if (exited) return { delay: null, reason: `xray exited: ${stderr.slice(0, 120)}` };
-    if (!(await waitForPort(port))) return { delay: null, reason: "xray port timeout" };
+    if (!(await waitForPort(port))) return { delay: null, reason: `xray port timeout (${stderr.slice(0, 120)})` };
     if (exited) return { delay: null, reason: `xray exited: ${stderr.slice(0, 120)}` };
     const { stdout } = await execFileAsync(
       "curl",
@@ -104,8 +105,29 @@ export async function proxyProbe(nodes) {
   }
   const tempDir = mkdtempSync(path.join(os.tmpdir(), "svpn-proxy-probe-"));
   const supported = nodes
+    .slice(0, MAX_PROXY_PROBE_NODES)
     .map((node) => ({ node, outbound: uriToOutbound(node.uri) }))
     .filter((item) => item.outbound !== null);
+
+  // Startup self-test with a plain freedom outbound to verify the Xray binary works.
+  const selfTestPort = PORT_BASE - 1;
+  const selfTestConfig = path.join(tempDir, "self-test.json");
+  writeFileSync(selfTestConfig, JSON.stringify({
+    log: { loglevel: "warning" },
+    inbounds: [{ listen: "127.0.0.1", port: selfTestPort, protocol: "socks", settings: { udp: false, auth: "noauth" } }],
+    outbounds: [{ protocol: "freedom", tag: "direct" }],
+  }));
+  const selfProc = spawn(XRAY_BIN, ["run", "-c", selfTestConfig], { stdio: ["ignore", "ignore", "pipe"] });
+  let selfStderr = "";
+  let selfExited = false;
+  selfProc.stderr?.on("data", (chunk) => { selfStderr = (selfStderr + chunk.toString()).slice(-300); });
+  selfProc.once("exit", () => { selfExited = true; });
+  const selfReady = !selfExited && await waitForPort(selfTestPort);
+  selfProc.kill("SIGKILL");
+  if (!selfReady) {
+    rmSync(tempDir, { recursive: true, force: true });
+    throw new Error(`Xray startup self-test failed (${selfStderr.slice(0, 200) || "port timeout"})`);
+  }
   const results = new Map();
   const reasons = new Map();
   const samples = [];
