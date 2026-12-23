@@ -1,238 +1,364 @@
-// 零成本订阅生成器：把若干上游订阅源归一化为 Shadowsocks JSON 数组。
-// 无第三方依赖，由 .github/workflows/node-subscription.yml 每小时调用。
-// 上游地址通过仓库 Variable NODE_SOURCES 配置（每行一个 https 地址）。
-// 若某行是 by-country 的 v2ray-base64-CC.txt，会自动展开为全部 COUNTRY_CODES，
-// 并给每个节点打上 country 标签，供 App 按地区优先 + 实测延迟选点。
-// 注意：本项目的 core 只支持 Shadowsocks，ss:// 与 Shadowsocks JSON 之外的协议会被忽略。
+// 从 zhuhaiuk/free-nodes 与 Barabama/FreeNodes 抓取全部节点，
+// 在 GitHub Actions 中做 TCP 连通性测试，仅将测试通过的节点发布为 subscription.json。
+// 无第三方依赖，Node 24 运行；输出保留原始分享链接（ss/vless/vmess/trojan/hysteria2/...），
+// 并对 Shadowsocks 节点额外输出兼容字段。
 import { readFile, writeFile } from "node:fs/promises";
+import net from "node:net";
 
 const OUTPUT = "subscription.json";
-const TIMEOUT_MS = 8_000;
-// 上游 by-country 提供的国家档位（小写国家码用于文件名）
-const COUNTRY_CODES = [
-  "AU", "CA", "CH", "DE", "HK", "IN", "JP", "KR", "MX", "MY", "SG", "TH", "TW", "US",
+const FETCH_TIMEOUT_MS = 10_000;
+const MAX_SOURCE_CHARS = 2 * 1024 * 1024;
+const CONNECT_TIMEOUT_MS = 3_000;
+const PROBE_CONCURRENCY = 100;
+const MAX_NODES = 500;
+const PER_COUNTRY = 60;
+const PREFERRED_COUNTRIES = ["HK", "TW", "JP", "SG", "KR", "US", "CA", "DE"];
+
+const RAW_BASE = process.env.RAW_BASE || "https://raw.githubusercontent.com";
+
+const REPO_SOURCES = [
+  {
+    owner: "zhuhaiuk",
+    repo: "free-nodes",
+    branch: "main",
+    files: ["nodes.txt", "extra_nodes.txt"],
+  },
+  {
+    owner: "Barabama",
+    repo: "FreeNodes",
+    branch: "main",
+    dir: "nodes",
+  },
 ];
-// 每个国家/源最多保留的节点数。免费节点存活率很低且按批次排列，
-// 必须给每国足够多的候选，App 端才能实测筛出活节点；顺序取前几个会整批踩到失效节点。
-const PER_COUNTRY = 40;
-// 全局节点上限（App 端会再按地区优先 + 实测延迟筛到最终少量）
-const MAX_NODES = 300;
 
-/**
- * 解析 NODE_SOURCES。对 by-country 的 v2ray-base64-CC.txt 行，提取 URL 模板并展开为全部国家；
- * 其它行按原样作为无国家标签的源保留。
- * @returns {{url: string, country: string}[]}
- */
-function parseSources(env) {
-  const lines = (env || "")
-    .split(/\r?\n/)
-    .map((line) => line.trim())
-    .filter((line) => line && !line.startsWith("#") && line.startsWith("https://"));
+const COUNTRY_CODES = new Set([
+  "AE", "AR", "AT", "AU", "BD", "BE", "BR", "CA", "CH", "CL", "CN", "CO", "CZ", "DE",
+  "DK", "EG", "ES", "FI", "FR", "GB", "HK", "ID", "IE", "IL", "IN", "IT", "JP", "KH",
+  "KR", "KZ", "LA", "LK", "MM", "MX", "MY", "NG", "NL", "NO", "NZ", "PH", "PL", "PT",
+  "RO", "RU", "SA", "SE", "SG", "TH", "TR", "TW", "UA", "US", "VN", "ZA",
+]);
 
-  const sources = [];
-  const templates = new Set();
-  for (const line of lines) {
-    const match = line.match(/v2ray-base64-([A-Z]{2})\.txt/i);
-    if (match) {
-      templates.add(line.replace(new RegExp(`v2ray-base64-${match[1]}\\.txt`, "i"), "v2ray-base64-{CC}.txt"));
-    } else {
-      sources.push({ url: line, country: "" });
-    }
-  }
-  for (const template of templates) {
-    for (const cc of COUNTRY_CODES) {
-      sources.push({ url: template.replace("{CC}", cc), country: cc });
-    }
-  }
-
-  const seen = new Set();
-  return sources.filter((source) => {
-    if (seen.has(source.url)) return false;
-    seen.add(source.url);
-    return true;
-  });
-}
-
-async function fetchText(url) {
-  const response = await fetch(url, { signal: AbortSignal.timeout(TIMEOUT_MS) });
+async function fetchText(url, timeoutMs = FETCH_TIMEOUT_MS) {
+  const response = await fetch(url, { signal: AbortSignal.timeout(timeoutMs) });
   if (!response.ok) throw new Error(`HTTP ${response.status}`);
   const text = await response.text();
-  if (text.length > 512 * 1024) throw new Error("response too large");
+  if (text.length > MAX_SOURCE_CHARS) throw new Error("response too large");
   return text.trim();
 }
 
-function decodeLinks(text) {
-  if (text.includes("ss://")) return text;
-  return Buffer.from(text.replace(/\s/g, ""), "base64").toString("utf8");
+function rawUrl(owner, repo, branch, path) {
+  if (RAW_BASE.includes("{owner}")) {
+    return RAW_BASE.replace("{owner}", owner)
+      .replace("{repo}", repo)
+      .replace("{branch}", branch)
+      .replace("{path}", path);
+  }
+  return `${RAW_BASE}/${owner}/${repo}/${branch}/${path}`;
 }
 
-function parseSsUri(uri, country) {
-  const [main, ...fragment] = uri.split("#");
-  const remarks = decodeURIComponent(fragment.join("#") || "").trim();
-  const queryIndex = main.indexOf("?");
-  const body = (queryIndex >= 0 ? main.slice(0, queryIndex) : main).slice(5);
+async function listSourceUrls(source) {
+  if (source.files) {
+    return source.files.map((file) =>
+      rawUrl(source.owner, source.repo, source.branch, file),
+    );
+  }
+  const api = `https://api.github.com/repos/${source.owner}/${source.repo}/contents/${source.dir}?ref=${source.branch}`;
+  const items = JSON.parse(await fetchText(api));
+  if (!Array.isArray(items)) throw new Error(`unexpected directory listing for ${api}`);
+  return items
+    .filter((item) => item.type === "file" && item.name.endsWith(".txt"))
+    .map((item) => rawUrl(source.owner, source.repo, source.branch, `nodes/${item.name}`));
+}
+
+function decodeLinksText(text) {
+  const trimmed = text.trim();
+  if (!trimmed) return "";
+  if (trimmed.includes("://")) return trimmed;
   try {
-    if (body.includes("@")) {
-      const at = body.lastIndexOf("@");
-      const userInfo = Buffer.from(body.slice(0, at), "base64url").toString("utf8");
-      const separator = userInfo.indexOf(":");
-      if (separator < 0) return null;
-      const hostPort = body.slice(at + 1);
-      const colon = hostPort.lastIndexOf(":");
-      return {
-        server: hostPort.slice(0, colon),
-        server_port: Number(hostPort.slice(colon + 1)),
-        password: userInfo.slice(separator + 1),
-        method: userInfo.slice(0, separator),
-        remarks,
-        country,
-      };
-    }
-    const match = Buffer.from(body, "base64url").toString("utf8").match(/^(.+?):(.*)@(.+?):(\d+)$/);
-    if (!match) return null;
-    return {
-      server: match[3],
-      server_port: Number(match[4]),
-      password: match[2],
-      method: match[1],
-      remarks,
-      country,
-    };
+    return Buffer.from(trimmed.replace(/\s/g, ""), "base64").toString("utf8");
   } catch {
+    return "";
+  }
+}
+
+function countryFromFlag(fragment) {
+  const flag = fragment.match(/[\u{1F1E6}-\u{1F1FF}]{2}/u)?.[0];
+  if (!flag) return "";
+  const code = [...flag]
+    .map((ch) => String.fromCharCode(0x41 + ch.codePointAt(0) - 0x1f1e6))
+    .join("");
+  return COUNTRY_CODES.has(code) ? code : "";
+}
+
+function extractCountry(fragment, query = "") {
+  let decoded = "";
+  try {
+    decoded = decodeURIComponent(fragment || "");
+  } catch {
+    decoded = fragment || "";
+  }
+  const flag = countryFromFlag(decoded);
+  if (flag) return flag;
+  const tokens = decoded.toUpperCase().split(/[^A-Z]+/);
+  for (const token of tokens) {
+    if (COUNTRY_CODES.has(token)) return token;
+  }
+  const queryCountry = new URLSearchParams(query).get("country")?.toUpperCase() || "";
+  return COUNTRY_CODES.has(queryCountry) ? queryCountry : "";
+}
+
+function parseSsUserInfo(userInfo) {
+  if (!userInfo) return null;
+  let decoded = userInfo;
+  try {
+    decoded = Buffer.from(userInfo, "base64url").toString("utf8");
+  } catch {
+    // already plain method:password
+  }
+  const sep = decoded.indexOf(":");
+  if (sep <= 0) return null;
+  return { method: decoded.slice(0, sep), password: decoded.slice(sep + 1) };
+}
+
+function makeSsUri(server, port, method, password, remarks, country) {
+  const userInfo = Buffer.from(`${method}:${password}`).toString("base64url");
+  const host = server.includes(":") && !server.startsWith("[") ? `[${server}]` : server;
+  const fragment = encodeURIComponent(remarks || `${server}:${port}`);
+  return `ss://${userInfo}@${host}:${port}#${fragment}`;
+}
+
+function parseUri(uri, fallbackCountry = "") {
+  const match = uri.match(/^([a-z0-9+.-]+):\/\/([^/?#]*)([^?#]*)(?:\?([^#]*))?(?:#(.*))?$/i);
+  if (!match) return null;
+  const scheme = match[1].toLowerCase();
+  const authority = match[2];
+  const query = match[4] || "";
+  const fragment = match[5] || "";
+  const at = authority.lastIndexOf("@");
+  const hostPort = at >= 0 ? authority.slice(at + 1) : authority;
+  let host;
+  let portStr;
+  if (hostPort.startsWith("[")) {
+    const end = hostPort.indexOf("]");
+    if (end < 0) return null;
+    host = hostPort.slice(1, end);
+    portStr = hostPort.slice(end + 2);
+  } else {
+    const colon = hostPort.lastIndexOf(":");
+    if (colon < 0) return null;
+    host = hostPort.slice(0, colon);
+    portStr = hostPort.slice(colon + 1);
+  }
+  const port = Number(portStr);
+  if (!host || host.length > 253 || !Number.isInteger(port) || port < 1 || port > 65535) {
     return null;
   }
+  let remarks = "";
+  try {
+    remarks = decodeURIComponent(fragment).trim();
+  } catch {
+    remarks = fragment.trim();
+  }
+  const node = {
+    uri,
+    scheme,
+    server: host,
+    server_port: port,
+    remarks: remarks.slice(0, 64),
+    country: extractCountry(fragment, query) || fallbackCountry,
+  };
+  if (scheme === "ss") {
+    const ss = parseSsUserInfo(at >= 0 ? authority.slice(0, at) : "");
+    if (ss) Object.assign(node, ss);
+  }
+  return node;
 }
 
 function collectJson(value, out, country) {
   if (Array.isArray(value)) {
     for (const item of value) collectJson(item, out, country);
   } else if (value && typeof value === "object") {
-    if (value.server && value.server_port && value.password && value.method) {
-      out.push({
-        server: value.server,
-        server_port: value.server_port,
-        password: value.password,
-        method: value.method,
-        remarks: value.remarks || "",
-        country: value.country || country,
-      });
+    if (value.uri && typeof value.uri === "string") {
+      const node = parseUri(value.uri.trim(), country);
+      if (node) out.push(node);
+      return;
+    }
+    const server = String(value.server || "").trim();
+    const port = Number(value.server_port);
+    const password = String(value.password || "");
+    const method = String(value.method || "").trim();
+    if (server && Number.isInteger(port) && port >= 1 && port <= 65535 && password && method) {
+      const nodeCountry = String(value.country || country || "").toUpperCase();
+      const remarks = String(value.remarks || `${server}:${port}`).slice(0, 64);
+      const uri = makeSsUri(server, port, method, password, remarks, nodeCountry);
+      const node = parseUri(uri, nodeCountry);
+      if (node) out.push(node);
     } else {
       for (const item of Object.values(value)) collectJson(item, out, country);
     }
   }
 }
 
-function extract(text, country) {
+function extractNodes(text, fallbackCountry = "") {
   const nodes = [];
-  if (text.startsWith("{") || text.startsWith("[")) {
+  const trimmed = text.trim();
+  if (!trimmed) return nodes;
+  if (trimmed.startsWith("{") || trimmed.startsWith("[")) {
     try {
-      collectJson(JSON.parse(text), nodes, country);
+      collectJson(JSON.parse(trimmed), nodes, fallbackCountry);
     } catch {
-      return nodes;
+      // ignore invalid JSON payload
     }
-  } else {
-    for (const line of decodeLinks(text).split(/\r?\n/)) {
-      const trimmed = line.trim();
-      if (trimmed.startsWith("ss://")) {
-        const node = parseSsUri(trimmed, country);
-        if (node) nodes.push(node);
-      }
-    }
+    return nodes;
+  }
+  for (const line of decodeLinksText(trimmed).split(/\r?\n/)) {
+    const uri = line.trim();
+    if (!uri.includes("://")) continue;
+    const node = parseUri(uri, fallbackCountry);
+    if (node) nodes.push(node);
   }
   return nodes;
 }
 
-// 确定性洗牌：同一份输入每次生成结果一致，避免工作流无谓提交；
-// 同时让候选分散到不同批次，而不是整批取到同一批失效节点。
-function shuffleInPlace(array, seed = 0) {
-  let state = seed >>> 0 || 1;
-  const next = () => {
-    state ^= state << 13;
-    state ^= state >>> 17;
-    state ^= state << 5;
-    return (state >>> 0) / 4294967296;
+function probe(host, port) {
+  return new Promise((resolve) => {
+    const start = Date.now();
+    const socket = net.createConnection({ host, port });
+    let done = false;
+    const finish = (delay) => {
+      if (done) return;
+      done = true;
+      socket.destroy();
+      resolve(delay);
+    };
+    socket.setTimeout(CONNECT_TIMEOUT_MS);
+    socket.once("connect", () => finish(Date.now() - start));
+    socket.once("timeout", () => finish(null));
+    socket.once("error", () => finish(null));
+  });
+}
+
+async function probeEndpoints(endpoints) {
+  const results = new Map();
+  let next = 0;
+  const workers = Array.from(
+    { length: Math.min(PROBE_CONCURRENCY, endpoints.length) },
+    async () => {
+      while (true) {
+        const index = next++;
+        if (index >= endpoints.length) break;
+        const endpoint = endpoints[index];
+        const delay = await probe(endpoint.host, endpoint.port);
+        if (delay !== null) results.set(`${endpoint.host}:${endpoint.port}`, delay);
+      }
+    },
+  );
+  await Promise.all(workers);
+  return results;
+}
+
+function rank(node, delay) {
+  const index = PREFERRED_COUNTRIES.indexOf(node.country);
+  const penalty = index < 0 ? 80 : index * 15;
+  return delay + penalty;
+}
+
+function toOutput(node, delay) {
+  const out = {
+    uri: node.uri,
+    remarks: node.remarks,
+    country: node.country,
+    delay,
   };
-  for (let i = array.length - 1; i > 0; i--) {
-    const j = Math.floor(next() * (i + 1));
-    [array[i], array[j]] = [array[j], array[i]];
+  if (node.scheme === "ss" && node.method && node.password) {
+    out.server = node.server;
+    out.server_port = node.server_port;
+    out.method = node.method;
+    out.password = node.password;
   }
-  return array;
+  return out;
 }
 
-function normalize(nodes, seed) {
-  const seen = new Set();
+async function main() {
+  const urls = [];
+  for (const source of REPO_SOURCES) {
+    try {
+      urls.push(...(await listSourceUrls(source)));
+    } catch (error) {
+      console.warn(`跳过源仓库目录 ${source.owner}/${source.repo}: ${error.message}`);
+    }
+  }
+  console.log(`已发现 ${urls.length} 个节点文件`);
+
+  const rawNodes = [];
+  const results = await Promise.allSettled(urls.map((url) => fetchText(url)));
+  results.forEach((result, index) => {
+    if (result.status === "fulfilled") {
+      rawNodes.push(...extractNodes(result.value));
+    } else {
+      console.warn(`跳过节点文件 ${urls[index]}: ${result.reason?.message || result.reason}`);
+    }
+  });
+
+  const seenUris = new Set();
+  const candidates = rawNodes.filter((node) => {
+    if (seenUris.has(node.uri)) return false;
+    seenUris.add(node.uri);
+    return true;
+  });
+  const endpoints = [...new Map(candidates.map((n) => [`${n.server}:${n.server_port}`, {
+    host: n.server,
+    port: n.server_port,
+  }])).values()];
+  console.log(`解析到 ${candidates.length} 个去重节点，${endpoints.length} 个独立端点`);
+
+  const latencies = await probeEndpoints(endpoints);
+  console.log(`TCP 连通性测试通过 ${latencies.size}/${endpoints.length} 个端点`);
+
+  const alive = candidates
+    .map((node) => ({ node, delay: latencies.get(`${node.server}:${node.server_port}`) }))
+    .filter((item) => item.delay !== undefined)
+    .sort((a, b) => rank(a.node, a.delay) - rank(b.node, b.delay));
+
+  if (alive.length === 0) {
+    console.warn("没有通过连通性测试的节点，保留现有 subscription.json");
+    return;
+  }
+
+  // 同一 host:port 可能有多个分享链接变体，只保留延迟最优的一个，避免单一节点刷屏
+  const seenEndpoints = new Set();
+  const uniqueAlive = alive.filter(({ node }) => {
+    const key = `${node.server}:${node.server_port}`;
+    if (seenEndpoints.has(key)) return false;
+    seenEndpoints.add(key);
+    return true;
+  });
+
+  const published = [];
   const perCountry = new Map();
-  const result = [];
-  // 先整体打乱，打破"文件前几行同属一批失效节点"的规律性
-  for (const node of shuffleInPlace([...nodes], seed)) {
-    const server = String(node.server).trim();
-    const port = Number(node.server_port);
-    const password = String(node.password);
-    const method = String(node.method).trim();
-    if (!server || server.length > 253 || !Number.isInteger(port) || port < 1 || port > 65535) continue;
-    if (!password || !method) continue;
-    const key = `${server}:${port}:${password}:${method}`;
-    if (seen.has(key)) continue;
-    const country = String(node.country || "").toUpperCase();
-    const used = perCountry.get(country) || 0;
-    if (used >= PER_COUNTRY) continue;
-    seen.add(key);
-    perCountry.set(country, used + 1);
-    result.push({
-      server,
-      server_port: port,
-      password,
-      method,
-      remarks: String(node.remarks || `${server}:${port}`).slice(0, 64),
-      country,
-    });
-    if (result.length >= MAX_NODES) break;
+  for (const { node, delay } of uniqueAlive) {
+    const country = node.country || "unknown";
+    if ((perCountry.get(country) || 0) >= PER_COUNTRY) continue;
+    perCountry.set(country, (perCountry.get(country) || 0) + 1);
+    published.push(toOutput(node, delay));
+    if (published.length >= MAX_NODES) break;
   }
-  return result;
-}
 
-const sources = parseSources(process.env.NODE_SOURCES);
-if (!sources.length) {
-  console.log("NODE_SOURCES 未配置，保留现有 subscription.json");
-  process.exit(0);
-}
+  const distribution = published.reduce((acc, item) => {
+    const key = item.country || "unknown";
+    acc[key] = (acc[key] || 0) + 1;
+    return acc;
+  }, {});
+  console.log(`发布 ${published.length} 个节点: ${JSON.stringify(distribution)}`);
 
-// 通用大池：上游按批次排列，存活率很低但基数大，配合打乱可稳定筛出少量活节点。
-// 与 by-country 文件互补，避免某一批失效时整个节点池全军覆没。
-const GENERAL_SOURCE = "https://cdn.jsdelivr.net/gh/Au1rxx/free-vpn-subscriptions@main/output/protocol/shadowsocks/v2ray-base64-0001.txt";
-if (!sources.some((s) => s.url === GENERAL_SOURCE)) {
-  sources.push({ url: GENERAL_SOURCE, country: "" });
-}
-
-const nodes = [];
-for (const { url, country } of sources) {
+  const next = `${JSON.stringify(published, null, 2)}\n`;
+  let previous = "";
   try {
-    nodes.push(...extract(await fetchText(url), country));
-  } catch (error) {
-    console.warn(`跳过订阅源 ${url}: ${error.message}`);
+    previous = await readFile(OUTPUT, "utf8");
+  } catch {
+    // first run
   }
+  if (next !== previous) await writeFile(OUTPUT, next);
 }
 
-// 以 UTC 日期为种子：同一天内结果稳定（不触发无谓提交），跨天轮换抽样批次。
-const seed = Math.floor(Date.now() / 86400000);
-const profiles = normalize(nodes, seed);
-if (!profiles.length) {
-  console.warn("未获取到有效 Shadowsocks 节点，保留现有 subscription.json，避免线上节点池被清空");
-  process.exit(0);
-}
-
-const byCountry = profiles.reduce((acc, p) => {
-  const key = p.country || "unknown";
-  acc[key] = (acc[key] || 0) + 1;
-  return acc;
-}, {});
-console.log(`已生成 ${profiles.length} 个节点，分布: ${JSON.stringify(byCountry)}`);
-
-const next = `${JSON.stringify(profiles, null, 2)}\n`;
-let previous = "";
-try {
-  previous = await readFile(OUTPUT, "utf8");
-} catch {
-  // 首次生成
-}
-if (next !== previous) await writeFile(OUTPUT, next);
+await main();

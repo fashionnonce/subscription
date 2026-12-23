@@ -2,6 +2,10 @@ name: Build node subscription
 
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - "scripts/**"
+      - ".github/workflows/node-subscription.yml"
   schedule:
     - cron: "17 * * * *"
 
@@ -24,11 +28,9 @@ jobs:
         with:
           node-version: "24"
 
-      - name: Generate subscription.json
-        env:
-          # 仓库 Settings -> Secrets and variables -> Actions -> Variables
-          # NODE_SOURCES：每行一个上游订阅地址（https），只接受 ss:// 与 Shadowsocks JSON
-          NODE_SOURCES: ${{ vars.NODE_SOURCES }}
+      - name: Fetch nodes, probe connectivity and generate subscription.json
+        # 从 zhuhaiuk/free-nodes 与 Barabama/FreeNodes 抓取全部节点，
+        # 在 Actions 中做并发 TCP 连通性测试，仅发布通过测试的节点。
         run: node scripts/build-subscription.mjs
 
       - name: Commit subscription if changed

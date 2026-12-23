@@ -1,1042 +1,1754 @@
 [
   {
-    "server": "167.17.64.27",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-1959048535",
-    "country": ""
-  },
-  {
-    "server": "81.22.36.18",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2175252720",
-    "country": ""
-  },
-  {
-    "server": "82.38.31.189",
-    "server_port": 8080,
-    "password": "k1dBOmOB4oqi7Ump37a1bQ",
-    "method": "chacha20-ietf-poly1305",
-    "remarks": "shadowsocks-1827146590",
-    "country": ""
-  },
-  {
-    "server": "79.110.53.234",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2179486735",
-    "country": "US"
-  },
-  {
-    "server": "67.220.74.101",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2178649313",
-    "country": ""
-  },
-  {
-    "server": "151.242.31.198",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2203622463",
-    "country": ""
-  },
-  {
-    "server": "67.220.71.124",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2172650402",
-    "country": ""
-  },
-  {
-    "server": "158.173.196.73",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2169787301",
-    "country": ""
-  },
-  {
-    "server": "8.216.9.15",
-    "server_port": 5555,
-    "password": "123456",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2072887495",
-    "country": ""
-  },
-  {
-    "server": "66.163.123.120",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2175252792",
-    "country": ""
-  },
-  {
-    "server": "173.232.182.90",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2174233290",
-    "country": "US"
-  },
-  {
-    "server": "38.64.138.25",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2172650374",
-    "country": ""
-  },
-  {
-    "server": "38.128.66.185",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2178649048",
-    "country": ""
+    "uri": "vless://7b102311-43fd-4e8f-877e-8090623c101d@124.244.55.157:443?security=tls&type=ws&path=%2F&host=vp10.pages.dev&packetEncoding=xudp&sni=vp10.pages.dev&fp=chrome#%F0%9F%87%AD%F0%9F%87%B0HK_91%7C387KB%2Fs%7CM003-260806%20%5Bcd0e835c8669%5D",
+    "remarks": "🇭🇰HK_91|387KB/s|M003-260806 [cd0e835c8669]",
+    "country": "HK",
+    "delay": 80
   },
   {
-    "server": "149.88.107.47",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-1959021479",
-    "country": "SG"
+    "uri": "trojan://847a3355-7d5e-4dc7-a7e4-a0c5ab9b8aa1@pqhinet.lajichang.xyz:2053?sni=bing.com&allowInsecure=1&type=tcp&fp=chrome#%F0%9F%87%B9%F0%9F%87%BCTW_50%7C420KB%2Fs%7CA004-260618%20%5B52e49fe3352c%5D",
+    "remarks": "🇹🇼TW_50|420KB/s|A004-260618 [52e49fe3352c]",
+    "country": "TW",
+    "delay": 74
   },
   {
-    "server": "173.249.164.27",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2176702014",
-    "country": ""
+    "uri": "anytls://2902c46c8493@er8u54dh.df6h451rh.xin:443?insecure=1&security=tls&sni=px.ads.linkedin.com&type=tcp&headerType=none#TW%E5%8F%B0%E6%B9%BE%28mibei77.com%20%E7%B1%B3%E8%B4%9D%E8%8A%82%E7%82%B9%E5%88%86%E4%BA%AB%29",
+    "remarks": "TW台湾(mibei77.com 米贝节点分享)",
+    "country": "TW",
+    "delay": 77
   },
   {
-    "server": "93.177.115.36",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2179486759",
-    "country": ""
+    "uri": "anytls://0324fbc29561@mfjh645drfj1dr6j5.df6h451rh.xin:443/?insecure=1&udp=1#TW%20-%20zhuhai.uk",
+    "remarks": "TW - zhuhai.uk",
+    "country": "TW",
+    "delay": 83
   },
   {
-    "server": "91.134.35.7",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2178649278",
-    "country": ""
+    "uri": "vless://5e610f80-fc6a-479d-8621-b672355b96a1@cf.3666888.xyz:443?encryption=none&security=tls&sni=cf-1rm.pages.dev&type=ws&path=%2F#HK%E9%A6%99%E6%B8%AF%28mibei77.com%20%E7%B1%B3%E8%B4%9D%E8%8A%82%E7%82%B9%E5%88%86%E4%BA%AB%29",
+    "remarks": "HK香港(mibei77.com 米贝节点分享)",
+    "country": "HK",
+    "delay": 100
   },
   {
-    "server": "82.102.31.114",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2185170296",
-    "country": ""
+    "uri": "https://202.85.53.25:443?sni=202.85.53.25&allowInsecure=1#HK%20-%20zhuhai.uk%2003",
+    "remarks": "HK - zhuhai.uk 03",
+    "country": "HK",
+    "delay": 108
   },
   {
-    "server": "8.211.128.146",
-    "server_port": 5555,
-    "password": "123456",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2072887558",
-    "country": ""
+    "uri": "socks://MTIzOjEyMw@47.243.225.10:8888#US%E7%BE%8E%E5%9B%BD%28mibei77.com%20%E7%B1%B3%E8%B4%9D%E8%8A%82%E7%82%B9%E5%88%86%E4%BA%AB%29",
+    "remarks": "US美国(mibei77.com 米贝节点分享)",
+    "country": "US",
+    "delay": 50
   },
   {
-    "server": "79.137.99.183",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-1959071401",
-    "country": ""
+    "uri": "vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.18.37.228:8080?security=none&type=ws&path=%2F&host=free.nadun.store&packetEncoding=xudp&sni=free.nadun.store#%F0%9F%87%B8%F0%9F%87%ACSG_50%7C417KB%2Fs%7CM003-260806%20%5B21b23faea3dd%5D",
+    "remarks": "🇸🇬SG_50|417KB/s|M003-260806 [21b23faea3dd]",
+    "country": "SG",
+    "delay": 83
   },
   {
-    "server": "67.220.85.197",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2178648815",
-    "country": "US"
+    "uri": "vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.18.32.47:8080?security=none&type=ws&path=%2F&host=free.nadun.store&packetEncoding=xudp#%F0%9F%87%B8%F0%9F%87%ACSG_64%7C339KB%2Fs%7CM003-260806%20%5B646b931e33c5%5D",
+    "remarks": "🇸🇬SG_64|339KB/s|M003-260806 [646b931e33c5]",
+    "country": "SG",
+    "delay": 83
   },
   {
-    "server": "38.128.66.242",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2178649357",
-    "country": ""
+    "uri": "vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@172.64.155.209:8080?security=none&type=ws&path=%2F&host=free.nadun.store&packetEncoding=xudp#%F0%9F%87%B8%F0%9F%87%ACSG_56%7C402KB%2Fs%7CM003-260806%20%5Bd95f0c4c29bd%5D",
+    "remarks": "🇸🇬SG_56|402KB/s|M003-260806 [d95f0c4c29bd]",
+    "country": "SG",
+    "delay": 85
   },
   {
-    "server": "109.104.152.164",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2176858626",
-    "country": ""
+    "uri": "vless://5d7b401c-78fa-4254-872e-6d42bf7e75ec@saas.sin.fan:2087?security=tls&type=ws&path=%2Fnew%2Fcomics&host=vp3.1145678.xyz&packetEncoding=xudp&sni=vp3.1145678.xyz&fp=firefox#%F0%9F%87%BA%F0%9F%87%B8US_1783%7C3.5MB%2Fs%7CM003-260806%20%5Bc42a894186e7%5D",
+    "remarks": "🇺🇸US_1783|3.5MB/s|M003-260806 [c42a894186e7]",
+    "country": "US",
+    "delay": 63
   },
   {
-    "server": "68.183.227.236",
-    "server_port": 8080,
-    "password": "14fFPrbezE3HDZzsMOr6",
-    "method": "rc4-md5",
-    "remarks": "shadowsocks-1828226964",
-    "country": "SG"
+    "uri": "vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@172.64.146.66:8080?security=none&type=ws&path=%2F&host=free.nadun.store&packetEncoding=xudp#%F0%9F%87%B8%F0%9F%87%ACSG_55%7C376KB%2Fs%7CM003-260806%20%5B8a9a7684d2ce%5D",
+    "remarks": "🇸🇬SG_55|376KB/s|M003-260806 [8a9a7684d2ce]",
+    "country": "SG",
+    "delay": 98
   },
   {
-    "server": "82.102.31.178",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2178649302",
-    "country": "US"
+    "uri": "vless://5d7b401c-78fa-4254-872e-6d42bf7e75ec@saas.sin.fan:8443?security=tls&type=ws&path=%2Fclass%2Ftoolfp%3Dchrome&host=vp17.1145678.xyz&packetEncoding=xudp&sni=vp17.1145678.xyz&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8US_782%7C2.1MB%2Fs%7CM003-260806%20%5B6ff892ee718c%5D",
+    "remarks": "🇺🇸US_782|2.1MB/s|M003-260806 [6ff892ee718c]",
+    "country": "US",
+    "delay": 72
   },
   {
-    "server": "142.202.48.64",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2178649091",
-    "country": ""
+    "uri": "vless://47fcef29-ab4e-4aa6-932b-d95a18f28a4e@108.162.198.178:80?encryption=none&security=none&type=ws&host=8nj2r.2k8t.f88.hh.vavava.kdns.fr&path=%2F#%E2%9D%93%E6%9C%AA%E7%9F%A5%E4%B8%A8yoyapai.com",
+    "remarks": "❓未知丨yoyapai.com",
+    "country": "",
+    "delay": 69
   },
   {
-    "server": "82.102.31.122",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2178649154",
-    "country": "US"
+    "uri": "vless://51a0af77-a60c-4d9b-81a4-f50e1b38d90b@104.18.42.53:2083?security=tls&type=ws&path=%2F&host=alireza48596.pages.dev&packetEncoding=xudp&sni=alireza48596.pages.dev&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8US_1163%7C2.4MB%2Fs%7CB004-260618%20%5Bd98bd808c499%5D",
+    "remarks": "🇺🇸US_1163|2.4MB/s|B004-260618 [d98bd808c499]",
+    "country": "US",
+    "delay": 75
   },
   {
-    "server": "107.151.182.197",
-    "server_port": 8080,
-    "password": "14fFPrbezE3HDZzsMOr6",
-    "method": "rc4-md5",
-    "remarks": "shadowsocks-1827962976",
-    "country": "US"
+    "uri": "vless://2500e602-671c-4654-a602-c518b7282167@104.18.37.116:8080?security=none&type=ws&path=%2F&host=2639w-throbbing-band-3840.xphnn6jp.workers.dev&packetEncoding=xudp#%F0%9F%87%BA%F0%9F%87%B8US_1846%7C1.1MB%2Fs%7CM003-260806%20%5B0475a794d179%5D",
+    "remarks": "🇺🇸US_1846|1.1MB/s|M003-260806 [0475a794d179]",
+    "country": "US",
+    "delay": 76
   },
   {
-    "server": "185.242.5.122",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2178649032",
-    "country": ""
+    "uri": "vless://13a35482-25e7-4939-831f-4fb3b70c493a@104.18.35.32:8443?security=tls&type=ws&path=%2Fdetail%2Fplayer%2Fseries%2Fproxyip%3DProxyIP.JP.CMLiussss.net%3Fed%3D2560&host=hhh-73a.pages.dev&packetEncoding=xudp&sni=hhh-73a.pages.dev&fp=chrome&encryption=none#%F0%9F%87%BA%F0%9F%87%B8US_1078%7C2.8MB%2Fs%7CB004-260618%20%5B13efd28f449b%5D",
+    "remarks": "🇺🇸US_1078|2.8MB/s|B004-260618 [13efd28f449b]",
+    "country": "US",
+    "delay": 77
   },
   {
-    "server": "213.176.92.148",
-    "server_port": 40647,
-    "password": "DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2010876599",
-    "country": ""
+    "uri": "trojan://xhl549341@104.18.43.174:443?sni=tro.baiyi.cloudns.org&type=ws&path=%2F&alpn=h3&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8US_1186%7C755KB%2Fs%7CB007-260618%20%5Bc1c946288b38%5D",
+    "remarks": "🇺🇸US_1186|755KB/s|B007-260618 [c1c946288b38]",
+    "country": "US",
+    "delay": 77
   },
   {
-    "server": "23.108.41.68",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2212404480",
-    "country": ""
+    "uri": "vless://7b102311-43fd-4e8f-877e-8090623c101d@188.164.248.123:8443?security=tls&type=ws&path=%2F&host=vp21.cc.cd&packetEncoding=xudp&sni=vp21.cc.cd&fp=edge#%F0%9F%87%BA%F0%9F%87%B8US_1228%7C2.5MB%2Fs%7CM003-260806%20%5Be82d973e17b1%5D",
+    "remarks": "🇺🇸US_1228|2.5MB/s|M003-260806 [e82d973e17b1]",
+    "country": "US",
+    "delay": 77
   },
   {
-    "server": "38.68.134.139",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2174909881",
-    "country": "US"
+    "uri": "vless://5dc15e15-f285-4a9d-959b-0e4fbdd77b63@172.64.145.94:443?security=tls&type=ws&path=%2F&host=powered-by-surena.configfarsi695fd01a94fe7.workers.dev&packetEncoding=xudp&sni=powered-by-surena.configfarsi695fd01a94fe7.workers.dev&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8US_65%7C843KB%2Fs%7CB004-260618%20%5B78ce927b1c12%5D",
+    "remarks": "🇺🇸US_65|843KB/s|B004-260618 [78ce927b1c12]",
+    "country": "US",
+    "delay": 78
   },
   {
-    "server": "3.250.14.174",
-    "server_port": 443,
-    "password": "H/rxcTNN/NSmSg/gp9f/CeimqHPkoux6lbX0ObYDUtA=",
-    "method": "2022-blake3-chacha20-poly1305",
-    "remarks": "shadowsocks-2212113728",
-    "country": ""
+    "uri": "vless://099244b9-2168-4dbd-870e-cbbe9d6eb573@188.164.248.96:8443?security=tls&type=ws&path=%2F&host=whitecreeper.pages.dev&packetEncoding=xudp&sni=whitecreeper.pages.dev&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8US_1193%7C1.9MB%2Fs%7CM003-260806%20%5Ba60d8ddc8763%5D",
+    "remarks": "🇺🇸US_1193|1.9MB/s|M003-260806 [a60d8ddc8763]",
+    "country": "US",
+    "delay": 78
   },
   {
-    "server": "80.174.120.9",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2178649242",
-    "country": ""
+    "uri": "vless://13a35482-25e7-4939-831f-4fb3b70c493a@8.35.211.214:8443?security=tls&type=ws&path=%2F&host=dfdgxdf.pages.dev&packetEncoding=xudp&sni=dfdgxdf.pages.dev&fp=chrome&encryption=none#%F0%9F%87%BA%F0%9F%87%B8US_1142%7C1.2MB%2Fs%7CB004-260618%20%5Baa30e82bf276%5D",
+    "remarks": "🇺🇸US_1142|1.2MB/s|B004-260618 [aa30e82bf276]",
+    "country": "US",
+    "delay": 78
   },
   {
-    "server": "82.47.142.18",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2205942978",
-    "country": ""
+    "uri": "vless://51a0af77-a60c-4d9b-81a4-f50e1b38d90b@172.64.152.9:2096?security=tls&type=ws&path=%2F&host=f2vgbo9r0alvijz562r7q7squz57xutf.pages.dev&packetEncoding=xudp&sni=f2vgbo9r0alvijz562r7q7squz57xutf.pages.dev&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8US_1776%7C2.7MB%2Fs%7CM003-260806%20%5Bb0ae46d0f41d%5D",
+    "remarks": "🇺🇸US_1776|2.7MB/s|M003-260806 [b0ae46d0f41d]",
+    "country": "US",
+    "delay": 78
   },
   {
-    "server": "51.222.12.127",
-    "server_port": 445,
-    "password": "zDNVedRFPQexG9v",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-1827147678",
-    "country": ""
+    "uri": "vless://ef413bb6-c1f1-4eb9-8b1e-d112ac195a1d@104.18.45.240:2083?security=tls&type=ws&path=%2F&host=1-5l3.pages.dev&packetEncoding=xudp&sni=1-5l3.pages.dev&fp=chrome&encryption=none#%F0%9F%87%BA%F0%9F%87%B8US_1146%7C3.3MB%2Fs%7CB004-260618%20%5Bb5d23a2862ff%5D",
+    "remarks": "🇺🇸US_1146|3.3MB/s|B004-260618 [b5d23a2862ff]",
+    "country": "US",
+    "delay": 78
   },
   {
-    "server": "68.67.199.90",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2181578525",
-    "country": ""
+    "uri": "vless://51a0af77-a60c-4d9b-81a4-f50e1b38d90b@8.39.125.207:2053?security=tls&type=ws&path=%2F&host=f2vgbo9r0alvijz562r7q7squz57xutf.pages.dev&packetEncoding=xudp&sni=f2vgbo9r0alvijz562r7q7squz57xutf.pages.dev&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8US_1182%7C1.8MB%2Fs%7CB004-260618%20%5Bfcf67fbb069e%5D",
+    "remarks": "🇺🇸US_1182|1.8MB/s|B004-260618 [fcf67fbb069e]",
+    "country": "US",
+    "delay": 78
   },
   {
-    "server": "67.220.85.149",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2177314635",
-    "country": ""
+    "uri": "vless://13a35482-25e7-4939-831f-4fb3b70c493a@172.64.151.3:2087?security=tls&type=ws&path=%2F&host=dfdgxdf.pages.dev&packetEncoding=xudp&sni=dfdgxdf.pages.dev&fp=chrome&encryption=none#%F0%9F%87%BA%F0%9F%87%B8US_1106%7C2.9MB%2Fs%7CB004-260618%20%5B4eadf75c5ec3%5D",
+    "remarks": "🇺🇸US_1106|2.9MB/s|B004-260618 [4eadf75c5ec3]",
+    "country": "US",
+    "delay": 79
   },
   {
-    "server": "178.83.209.117",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2208904995",
-    "country": ""
+    "uri": "vless://51a0af77-a60c-4d9b-81a4-f50e1b38d90b@172.64.152.209:2053?security=tls&type=ws&path=%2F&host=j4mr-d9oj1at9i-8kuayba9kocwx7uzn.pages.dev&packetEncoding=xudp&sni=j4mr-d9oj1at9i-8kuayba9kocwx7uzn.pages.dev&fp=chrome&encryption=none#%F0%9F%87%BA%F0%9F%87%B8US_1123%7C890KB%2Fs%7CB004-260618%20%5B76e2364b6db9%5D",
+    "remarks": "🇺🇸US_1123|890KB/s|B004-260618 [76e2364b6db9]",
+    "country": "US",
+    "delay": 79
   },
   {
-    "server": "82.38.31.198",
-    "server_port": 8080,
-    "password": "k1dBOmOB4oqi7Ump37a1bQ",
-    "method": "chacha20-ietf-poly1305",
-    "remarks": "shadowsocks-1827146801",
-    "country": ""
+    "uri": "trojan://xhl549341@172.64.152.241:443?sni=tro.baiyi.cloudns.org&type=ws&path=%2F&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8US_1192%7C626KB%2Fs%7CM003-260806%20%5Ba8525edbc1b3%5D",
+    "remarks": "🇺🇸US_1192|626KB/s|M003-260806 [a8525edbc1b3]",
+    "country": "US",
+    "delay": 79
   },
   {
-    "server": "47.91.31.150",
-    "server_port": 5555,
-    "password": "123456",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2072887517",
-    "country": ""
+    "uri": "vless://341832cc-ba98-425b-8225-b3db621a0da3@104.18.47.140:2096?security=tls&type=ws&path=%2F&host=rainfall0705.cc.cd&packetEncoding=xudp&sni=rainfall0705.cc.cd&fp=ios#%F0%9F%87%BA%F0%9F%87%B8US_234%7C3.4MB%2Fs%7CM003-260806%20%5Bd662094dbca5%5D",
+    "remarks": "🇺🇸US_234|3.4MB/s|M003-260806 [d662094dbca5]",
+    "country": "US",
+    "delay": 79
   },
   {
-    "server": "18.202.221.143",
-    "server_port": 443,
-    "password": "k8nJDWKBoneRFXohxyula3BsQtZYtEUfw85e/qoe0FI=",
-    "method": "2022-blake3-chacha20-poly1305",
-    "remarks": "shadowsocks-2211059745",
-    "country": ""
+    "uri": "vless://51a0af77-a60c-4d9b-81a4-f50e1b38d90b@172.64.159.105:2087?security=tls&type=ws&path=%2F&host=ns4t32a2zc38o0on-ghqgwsswrh4mqda.pages.dev&packetEncoding=xudp&sni=ns4t32a2zc38o0on-ghqgwsswrh4mqda.pages.dev&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8US_1165%7C3.4MB%2Fs%7CB004-260618%20%5Bda1760f1af82%5D",
+    "remarks": "🇺🇸US_1165|3.4MB/s|B004-260618 [da1760f1af82]",
+    "country": "US",
+    "delay": 79
   },
   {
-    "server": "192.99.151.230",
-    "server_port": 8388,
-    "password": "itzvpn@321",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2049963431",
-    "country": ""
+    "uri": "vless://13a35482-25e7-4939-831f-4fb3b70c493a@172.64.153.105:2087?security=tls&type=ws&path=%2F%252Flive%252Fproxyip%253DProxyIP.JP.CMLiussss.net%253Fed%253D2560&host=hhh-73a.pages.dev&packetEncoding=xudp&sni=hhh-73a.pages.dev&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8US_1206%7C1.5MB%2Fs%7CM003-260806%20%5Beaaf8ad5f0de%5D",
+    "remarks": "🇺🇸US_1206|1.5MB/s|M003-260806 [eaaf8ad5f0de]",
+    "country": "US",
+    "delay": 79
   },
   {
-    "server": "82.38.31.206",
-    "server_port": 8080,
-    "password": "k1dBOmOB4oqi7Ump37a1bQ",
-    "method": "chacha20-ietf-poly1305",
-    "remarks": "shadowsocks-1827146892",
-    "country": ""
+    "uri": "vless://5dc15e15-f285-4a9d-959b-0e4fbdd77b63@172.64.149.192:443?security=tls&type=ws&path=%2F&host=powered-by-surena.configfarsi695fcfe8a2e58.workers.dev&packetEncoding=xudp&sni=powered-by-surena.configfarsi695fcfe8a2e58.workers.dev&fp=chrome&encryption=none#%F0%9F%87%BA%F0%9F%87%B8US_2031%7C1010KB%2Fs%7CM003-260806%20%5Bcf44b632b8f1%5D",
+    "remarks": "🇺🇸US_2031|1010KB/s|M003-260806 [cf44b632b8f1]",
+    "country": "US",
+    "delay": 79
   },
   {
-    "server": "79.127.169.139",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2178648929",
-    "country": ""
+    "uri": "trojan://ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f@172.64.146.66:8443?sni=jiangjc.pages.dev&type=ws&path=%2F&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8US_1190%7C759KB%2Fs%7CM003-260806%20%5B6b93d1c519a7%5D",
+    "remarks": "🇺🇸US_1190|759KB/s|M003-260806 [6b93d1c519a7]",
+    "country": "US",
+    "delay": 80
   },
   {
-    "server": "66.163.123.121",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2179486752",
-    "country": ""
+    "uri": "vless://51a0af77-a60c-4d9b-81a4-f50e1b38d90b@104.18.42.160:2053?security=tls&type=ws&path=%2F&host=ns4t32a2zc38o0on-ghqgwsswrh4mqda.pages.dev&packetEncoding=xudp&sni=ns4t32a2zc38o0on-ghqgwsswrh4mqda.pages.dev&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8US_1133%7C2.5MB%2Fs%7CB004-260618%20%5B941e1c58ec7d%5D",
+    "remarks": "🇺🇸US_1133|2.5MB/s|B004-260618 [941e1c58ec7d]",
+    "country": "US",
+    "delay": 80
   },
   {
-    "server": "8.211.174.60",
-    "server_port": 5555,
-    "password": "123456",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2072887543",
-    "country": ""
+    "uri": "trojan://273e3ba1-ef63-47c1-88db-c368bf1e8736@172.64.155.112:443?sni=musetest.pages.dev&type=ws&path=%2F&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8US_2018%7C1.8MB%2Fs%7CM003-260806%20%5Bb5ea29bee9fb%5D",
+    "remarks": "🇺🇸US_2018|1.8MB/s|M003-260806 [b5ea29bee9fb]",
+    "country": "US",
+    "delay": 80
   },
   {
-    "server": "76.9.109.54",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2175252713",
-    "country": "US"
+    "uri": "trojan://273e3ba1-ef63-47c1-88db-c368bf1e8736@104.18.40.200:443?sni=musetest.pages.dev&type=ws&path=%2F&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8US_2020%7C3.0MB%2Fs%7CM003-260806%20%5Bc7bfe71fdb1f%5D",
+    "remarks": "🇺🇸US_2020|3.0MB/s|M003-260806 [c7bfe71fdb1f]",
+    "country": "US",
+    "delay": 80
   },
   {
-    "server": "40.27.216.9",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2178649106",
-    "country": ""
+    "uri": "vless://13a35482-25e7-4939-831f-4fb3b70c493a@8.35.211.42:2096?security=tls&type=ws&path=%2F&host=dfdgxdf.pages.dev&packetEncoding=xudp&sni=dfdgxdf.pages.dev&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8US_1209%7C2.7MB%2Fs%7CM003-260806%20%5B2e89f30b9cde%5D",
+    "remarks": "🇺🇸US_1209|2.7MB/s|M003-260806 [2e89f30b9cde]",
+    "country": "US",
+    "delay": 81
   },
   {
-    "server": "172.99.190.209",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2179486671",
-    "country": ""
+    "uri": "vless://13a35482-25e7-4939-831f-4fb3b70c493a@104.18.40.114:2096?security=tls&type=ws&path=%2Ffp%3Dchrome&host=iok990.pages.dev&packetEncoding=xudp&sni=iok990.pages.dev&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8US_1108%7C2.9MB%2Fs%7CB004-260618%20%5B514470921f80%5D",
+    "remarks": "🇺🇸US_1108|2.9MB/s|B004-260618 [514470921f80]",
+    "country": "US",
+    "delay": 81
   },
   {
-    "server": "149.88.103.207",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2205943000",
-    "country": "JP"
+    "uri": "vless://13a35482-25e7-4939-831f-4fb3b70c493a@172.64.146.39:2096?security=tls&type=ws&path=%2F&host=dfdgxdf.pages.dev&packetEncoding=xudp&sni=dfdgxdf.pages.dev&fp=chrome&encryption=none#%F0%9F%87%BA%F0%9F%87%B8US_1139%7C1.6MB%2Fs%7CB004-260618%20%5Ba47436258de3%5D",
+    "remarks": "🇺🇸US_1139|1.6MB/s|B004-260618 [a47436258de3]",
+    "country": "US",
+    "delay": 81
   },
   {
-    "server": "216.122.186.36",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2208015658",
-    "country": "US"
+    "uri": "vless://51a0af77-a60c-4d9b-81a4-f50e1b38d90b@8.35.211.125:2087?security=tls&type=ws&path=%2F&host=mohammadhoseini4532.pages.dev&packetEncoding=xudp&sni=mohammadhoseini4532.pages.dev&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8US_1143%7C1.8MB%2Fs%7CB004-260618%20%5Bb0d5c41b8721%5D",
+    "remarks": "🇺🇸US_1143|1.8MB/s|B004-260618 [b0d5c41b8721]",
+    "country": "US",
+    "delay": 81
   },
   {
-    "server": "38.83.113.52",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2179486824",
-    "country": "US"
+    "uri": "vless://13a35482-25e7-4939-831f-4fb3b70c493a@172.64.159.211:2083?security=tls&type=ws&path=%2Fsort%2Fchannel%2Ftv%2Fproxyip%3DProxyIP.JP.CMLiussss.net%3Fed%3D2560fp%3Dchrome&host=hhh-73a.pages.dev&packetEncoding=xudp&sni=hhh-73a.pages.dev&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8US_1164%7C2.0MB%2Fs%7CB004-260618%20%5Bd98c76f10d89%5D",
+    "remarks": "🇺🇸US_1164|2.0MB/s|B004-260618 [d98c76f10d89]",
+    "country": "US",
+    "delay": 81
   },
   {
-    "server": "216.106.178.238",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2179486779",
-    "country": "US"
+    "uri": "vless://13a35482-25e7-4939-831f-4fb3b70c493a@172.64.146.100:2096?security=tls&type=ws&path=%2Fres%2Fdownloads%2Fimage%2Fproxyip%3DProxyIP.US.CMLiussss.netfp%3Dchrome&host=jghj-4yv.pages.dev&packetEncoding=xudp&sni=jghj-4yv.pages.dev&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8US_2021%7C2.7MB%2Fs%7CM003-260806%20%5B3535bb21a417%5D",
+    "remarks": "🇺🇸US_2021|2.7MB/s|M003-260806 [3535bb21a417]",
+    "country": "US",
+    "delay": 81
   },
   {
-    "server": "68.67.199.36",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2174909822",
-    "country": "US"
+    "uri": "trojan://xhl549341@172.64.145.158:443?sni=tro.baiyi.cloudns.org&type=ws&path=%2F%3Fed%3D2560&alpn=h3&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8US_753%7C998KB%2Fs%7CM003-260806%20%5Be8e65e70bfcc%5D",
+    "remarks": "🇺🇸US_753|998KB/s|M003-260806 [e8e65e70bfcc]",
+    "country": "US",
+    "delay": 81
   },
   {
-    "server": "148.72.132.154",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2205943010",
-    "country": "US"
+    "uri": "vless://9f534ac4-3c58-4a16-8b74-13dff09a0cf1@8.39.125.139:2096?security=tls&type=ws&path=%2Fcategory&host=d39333476.pages.dev&packetEncoding=xudp&sni=d39333476.pages.dev&fp=ios#%F0%9F%87%BA%F0%9F%87%B8US_1232%7C2.7MB%2Fs%7CM003-260806%20%5B03b0db9e3bee%5D",
+    "remarks": "🇺🇸US_1232|2.7MB/s|M003-260806 [03b0db9e3bee]",
+    "country": "US",
+    "delay": 82
   },
   {
-    "server": "169.197.141.139",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2172055631",
-    "country": "US"
+    "uri": "trojan://ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f@www.wto.org:8443?sni=jiangjc.pages.dev&allowInsecure=1&type=ws&path=%2F&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8US_480%7C1.1MB%2Fs%7CA001-260618%20%5B171117848962%5D",
+    "remarks": "🇺🇸US_480|1.1MB/s|A001-260618 [171117848962]",
+    "country": "US",
+    "delay": 82
   },
   {
-    "server": "66.185.30.132",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2181825019",
-    "country": "US"
+    "uri": "vless://51a0af77-a60c-4d9b-81a4-f50e1b38d90b@8.39.125.124:2053?security=tls&type=ws&path=%2F&host=alireza48596.pages.dev&packetEncoding=xudp&sni=alireza48596.pages.dev&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8US_238%7C3.3MB%2Fs%7CM003-260806%20%5B280070d48b1e%5D",
+    "remarks": "🇺🇸US_238|3.3MB/s|M003-260806 [280070d48b1e]",
+    "country": "US",
+    "delay": 82
   },
   {
-    "server": "79.110.53.2",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2181825017",
-    "country": "US"
+    "uri": "vless://7b102311-43fd-4e8f-877e-8090623c101d@www.getlucky.com:443?security=tls&type=ws&path=%2FTelegram%F0%9F%87%A8%F0%9F%87%B3%2B%40WangCai2&host=vp60.cc.cd&packetEncoding=xudp&sni=vp60.cc.cd&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8US_1786%7C2.5MB%2Fs%7CM003-260806%20%5B2e0755d4bbe1%5D",
+    "remarks": "🇺🇸US_1786|2.5MB/s|M003-260806 [2e0755d4bbe1]",
+    "country": "US",
+    "delay": 82
   },
   {
-    "server": "149.40.57.133",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-1959019494",
-    "country": "US"
+    "uri": "vless://4d945644-69ab-47e0-98b3-d43a6313135d@104.18.41.145:443?security=tls&type=ws&path=%2Fvl%2FSaXqikbSPA3ImtmZKAFin%3Fed%3D2560&host=mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV&packetEncoding=xudp&sni=mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8US_1102%7C826KB%2Fs%7CB004-260618%20%5B44fd3d260878%5D",
+    "remarks": "🇺🇸US_1102|826KB/s|B004-260618 [44fd3d260878]",
+    "country": "US",
+    "delay": 82
   },
   {
-    "server": "67.220.71.29",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2172650379",
-    "country": "US"
+    "uri": "vless://4d945644-69ab-47e0-98b3-d43a6313135d@172.64.146.111:443?security=tls&type=ws&path=%2Fvl%2FSaXqikbSPA3ImtmZKAFin%3Fed%3D2560&host=mhox6xz96zge3qv5hisufj9b.pages.dev&packetEncoding=xudp&sni=mhox6xz96zge3qv5hisufj9b.pages.dev&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8US_1135%7C1.1MB%2Fs%7CB004-260618%20%5B96d96ed33bb1%5D",
+    "remarks": "🇺🇸US_1135|1.1MB/s|B004-260618 [96d96ed33bb1]",
+    "country": "US",
+    "delay": 82
   },
   {
-    "server": "169.197.141.74",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2170854293",
-    "country": "US"
+    "uri": "vless://51a0af77-a60c-4d9b-81a4-f50e1b38d90b@104.18.35.41:2053?security=tls&type=ws&path=%2F&host=j4mr-d9oj1at9i-8kuayba9kocwx7uzn.pages.dev&packetEncoding=xudp&sni=j4mr-d9oj1at9i-8kuayba9kocwx7uzn.pages.dev&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8US_1162%7C3.0MB%2Fs%7CB004-260618%20%5Bd4b48148578f%5D",
+    "remarks": "🇺🇸US_1162|3.0MB/s|B004-260618 [d4b48148578f]",
+    "country": "US",
+    "delay": 82
   },
   {
-    "server": "45.43.206.162",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2175423706",
-    "country": "US"
+    "uri": "vless://13a35482-25e7-4939-831f-4fb3b70c493a@8.39.125.101:2087?security=tls&type=ws&path=%2F%252Ftopic%252Fcomics%252Fproxyip%253DProxyIP.JP.CMLiussss.net%253Fed%253D2560&host=hhh-73a.pages.dev&packetEncoding=xudp&sni=hhh-73a.pages.dev&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8US_1210%7C3.0MB%2Fs%7CM003-260806%20%5Bdbf17873d656%5D",
+    "remarks": "🇺🇸US_1210|3.0MB/s|M003-260806 [dbf17873d656]",
+    "country": "US",
+    "delay": 82
   },
   {
-    "server": "38.128.66.83",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2179486740",
-    "country": "US"
+    "uri": "vless://2bcfbfba-b446-4ad5-93ad-72af9e008f61@104.18.32.47:443?security=tls&type=ws&path=%2Ffree%2F1.226.227.169%3A50001&host=nuclear.us.kg&packetEncoding=xudp&sni=nuclear.us.kg&fp=chrome&encryption=none#%F0%9F%87%BA%F0%9F%87%B8US_2024%7C811KB%2Fs%7CM003-260806%20%5B23f855dc25de%5D",
+    "remarks": "🇺🇸US_2024|811KB/s|M003-260806 [23f855dc25de]",
+    "country": "US",
+    "delay": 82
   },
   {
-    "server": "155.117.215.9",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2174909739",
-    "country": "AU"
+    "uri": "vless://9f534ac4-3c58-4a16-8b74-13dff09a0cf1@8.35.211.73:2087?encryption=none&security=tls&sni=d39333476.pages.dev&fp=chrome&ech=cloudflare-ech.com%2Bhttps%3A%2F%2Fdns.alidns.com%2Fdns-query&type=ws&host=d39333476.pages.dev&path=%2Fresource#US%E7%BE%8E%E5%9B%BD%28mibei77.com%20%E7%B1%B3%E8%B4%9D%E8%8A%82%E7%82%B9%E5%88%86%E4%BA%AB%29",
+    "remarks": "US美国(mibei77.com 米贝节点分享)",
+    "country": "US",
+    "delay": 82
   },
   {
-    "server": "162.251.61.162",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2185170248",
-    "country": "US"
+    "uri": "vless://87c467e9-f0af-4b03-8fbd-65fd375d3a26@172.64.144.240:443?security=tls&type=ws&path=%2F%3Fed%3D2048fp%3Dchromefp%3Dchrome&host=pmpmppm.pages.dev&packetEncoding=xudp&sni=pmpmppm.pages.dev&fp=chrome&encryption=none#%F0%9F%87%BA%F0%9F%87%B8US_636%7C2.5MB%2Fs%7CB004-260618%20%5B1dd7f3674231%5D",
+    "remarks": "🇺🇸US_636|2.5MB/s|B004-260618 [1dd7f3674231]",
+    "country": "US",
+    "delay": 83
   },
   {
-    "server": "149.88.107.74",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-1959050527",
-    "country": "SG"
+    "uri": "vless://ef413bb6-c1f1-4eb9-8b1e-d112ac195a1d@172.64.229.245:2053?security=tls&type=ws&path=%2F&host=1-5l3.pages.dev&packetEncoding=xudp&sni=1-5l3.pages.dev&fp=chrome&encryption=none#%F0%9F%87%BA%F0%9F%87%B8US_296%7C2.7MB%2Fs%7CB004-260618%20%5B69e089bda55c%5D",
+    "remarks": "🇺🇸US_296|2.7MB/s|B004-260618 [69e089bda55c]",
+    "country": "US",
+    "delay": 83
   },
   {
-    "server": "38.83.114.97",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2174909852",
-    "country": "US"
+    "uri": "vless://e53eacb6-cd30-4964-a57c-febcb5151b98@epam.com:443?security=tls&type=ws&path=%2F&host=wallweb-4r0.pages.dev&packetEncoding=xudp&sni=wallweb-4r0.pages.dev&fp=chrome&encryption=none#%F0%9F%87%BA%F0%9F%87%B8US_653%7C1.1MB%2Fs%7CB004-260618%20%5B9a7fa488a921%5D",
+    "remarks": "🇺🇸US_653|1.1MB/s|B004-260618 [9a7fa488a921]",
+    "country": "US",
+    "delay": 83
   },
   {
-    "server": "50.3.39.18",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2200849197",
-    "country": "US"
+    "uri": "trojan://123456@104.18.35.86:2096?sni=321dfbc6.uir-9i6.pages.dev&allowInsecure=1&type=ws&path=%2F&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8US_1985%7C658KB%2Fs%7CM003-260806%20%5B6bcba9f644c7%5D",
+    "remarks": "🇺🇸US_1985|658KB/s|M003-260806 [6bcba9f644c7]",
+    "country": "US",
+    "delay": 83
   },
   {
-    "server": "167.88.61.111",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2178648830",
-    "country": "US"
+    "uri": "vless://13a35482-25e7-4939-831f-4fb3b70c493a@104.18.39.135:2096?security=tls&type=ws&path=%2Ffp%3Dchrome&host=iok990.pages.dev&packetEncoding=xudp&sni=iok990.pages.dev&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8US_1081%7C3.2MB%2Fs%7CB004-260618%20%5B17d7068c41ec%5D",
+    "remarks": "🇺🇸US_1081|3.2MB/s|B004-260618 [17d7068c41ec]",
+    "country": "US",
+    "delay": 84
   },
   {
-    "server": "128.1.186.132",
-    "server_port": 8080,
-    "password": "14fFPrbezE3HDZzsMOr6",
-    "method": "rc4-md5",
-    "remarks": "shadowsocks-1870576350",
-    "country": "SG"
+    "uri": "vless://d985d8b3-0000-4000-8000-db8cd8b12dd8@openai.com:443?security=tls&type=ws&path=%2F%25D9%2585%25D8%25B3%25DB%258C%25D8%25B1-%25D8%25A7%25D8%25B4%25D8%25AA%25D8%25B1%25D8%25A7%25DA%25A9%3Fproxyip%3Dproxyip.cmliussss.net&host=turbo-sky-260.boomshakalalalallalalalalala.workers.dev&packetEncoding=xudp&sni=turbo-sky-260.boomshakalalalallalalalalala.workers.dev&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8US_906%7C672KB%2Fs%7CM003-260806%20%5B46e215e7d8ed%5D",
+    "remarks": "🇺🇸US_906|672KB/s|M003-260806 [46e215e7d8ed]",
+    "country": "US",
+    "delay": 84
   },
   {
-    "server": "173.232.182.126",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2208264285",
-    "country": "US"
+    "uri": "vless://bf14dc50-e9f2-49fd-8642-620446edeafb@www.vmware.com:2087?security=tls&type=ws&path=%2F&host=v7-e4v.pages.dev&packetEncoding=xudp&sni=v7-e4v.pages.dev&fp=chrome&encryption=none#%F0%9F%87%BA%F0%9F%87%B8US_649%7C2.3MB%2Fs%7CB004-260618%20%5B921329d43063%5D",
+    "remarks": "🇺🇸US_649|2.3MB/s|B004-260618 [921329d43063]",
+    "country": "US",
+    "delay": 84
   },
   {
-    "server": "38.91.100.35",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2176858611",
-    "country": "US"
+    "uri": "vless://13a35482-25e7-4939-831f-4fb3b70c493a@104.18.41.157:443?security=tls&type=ws&path=%2Fnovels%2Fstars%2Fstar%2Fproxyip%3DProxyIP.US.CMLiussss.net&host=jghj-4yv.pages.dev&packetEncoding=xudp&sni=jghj-4yv.pages.dev&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8US_1151%7C2.6MB%2Fs%7CB004-260618%20%5Bc1d3c56182e0%5D",
+    "remarks": "🇺🇸US_1151|2.6MB/s|B004-260618 [c1d3c56182e0]",
+    "country": "US",
+    "delay": 84
   },
   {
-    "server": "178.93.212.198",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2207506550",
-    "country": "CA"
+    "uri": "vless://ef413bb6-c1f1-4eb9-8b1e-d112ac195a1d@104.18.35.46:2096?security=tls&type=ws&path=%2F&host=1-5l3.pages.dev&packetEncoding=xudp&sni=1-5l3.pages.dev&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8US_1239%7C2.9MB%2Fs%7CM003-260806%20%5B08793eaea963%5D",
+    "remarks": "🇺🇸US_1239|2.9MB/s|M003-260806 [08793eaea963]",
+    "country": "US",
+    "delay": 85
   },
   {
-    "server": "137.184.89.151",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-1959021485",
-    "country": "US"
+    "uri": "vless://51a0af77-a60c-4d9b-81a4-f50e1b38d90b@172.64.148.234:2053?security=tls&type=ws&path=%2F&host=j4mr-d9oj1at9i-8kuayba9kocwx7uzn.pages.dev&packetEncoding=xudp&sni=j4mr-d9oj1at9i-8kuayba9kocwx7uzn.pages.dev&fp=chrome&encryption=none#%F0%9F%87%BA%F0%9F%87%B8US_1075%7C744KB%2Fs%7CB004-260618%20%5B11c2500fe16b%5D",
+    "remarks": "🇺🇸US_1075|744KB/s|B004-260618 [11c2500fe16b]",
+    "country": "US",
+    "delay": 85
   },
   {
-    "server": "173.249.164.45",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2175252804",
-    "country": "US"
+    "uri": "vless://51a0af77-a60c-4d9b-81a4-f50e1b38d90b@8.39.125.64:443?security=tls&type=ws&path=%2Ffp%3Dchrome&host=ahmad99hoseini.pages.dev&packetEncoding=xudp&sni=ahmad99hoseini.pages.dev&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8US_1116%7C3.1MB%2Fs%7CB004-260618%20%5B65c81bee1050%5D",
+    "remarks": "🇺🇸US_1116|3.1MB/s|B004-260618 [65c81bee1050]",
+    "country": "US",
+    "delay": 85
   },
   {
-    "server": "173.232.182.171",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2208015674",
-    "country": "US"
+    "uri": "vless://4d945644-69ab-47e0-98b3-d43a6313135d@www.buydomains.com:443?security=tls&type=ws&path=%2Fvl%2FSaXqikbSPA3ImtmZKAFin%3Fed%3D2560fp%3Dchrome&host=mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV&packetEncoding=xudp&sni=mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8US_223%7C1.0MB%2Fs%7CM003-260806%20%5B7e0ce5c50110%5D",
+    "remarks": "🇺🇸US_223|1.0MB/s|M003-260806 [7e0ce5c50110]",
+    "country": "US",
+    "delay": 86
   },
   {
-    "server": "95.173.217.122",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2205942996",
-    "country": "US"
+    "uri": "vless://5dc15e15-f285-4a9d-959b-0e4fbdd77b63@172.64.156.230:443?security=tls&type=ws&path=%2F&host=powered-by-surena.configfarsi695fcfe8a2e58.workers.dev&packetEncoding=xudp&sni=powered-by-surena.configfarsi695fcfe8a2e58.workers.dev&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8US_70%7C632KB%2Fs%7CM003-260806%20%5B89529e298481%5D",
+    "remarks": "🇺🇸US_70|632KB/s|M003-260806 [89529e298481]",
+    "country": "US",
+    "delay": 87
   },
   {
-    "server": "67.220.73.211",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2175260330",
-    "country": "US"
+    "uri": "vless://13a35482-25e7-4939-831f-4fb3b70c493a@172.64.153.41:2096?security=tls&type=ws&path=%2F&host=iok990.pages.dev&packetEncoding=xudp&sni=iok990.pages.dev&fp=chrome&encryption=none#%F0%9F%87%BA%F0%9F%87%B8US_1177%7C1.3MB%2Fs%7CB004-260618%20%5Bf0a94d083d0e%5D",
+    "remarks": "🇺🇸US_1177|1.3MB/s|B004-260618 [f0a94d083d0e]",
+    "country": "US",
+    "delay": 87
   },
   {
-    "server": "140.150.199.34",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2181825010",
-    "country": "US"
+    "uri": "vless://eeb6823c-b926-4ea2-866a-5542edd26e59@cloudflare-ip.mofashi.ltd:443?encryption=none&security=tls&sni=t1s1.rittbo.kdns.fr&fp=chrome&insecure=0&allowInsecure=0&ech=cloudflare-ech.com%2Bhttps%3A%2F%2Fdns.alidns.com%2Fdns-query&type=ws&host=t1s1.rittbo.kdns.fr&path=%2F#FR%E6%B3%95%E5%9C%8B%E4%B8%A8yoyapai.com",
+    "remarks": "FR法國丨yoyapai.com",
+    "country": "FR",
+    "delay": 83
   },
   {
-    "server": "38.114.121.2",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2174909756",
-    "country": "US"
+    "uri": "vless://51a0af77-a60c-4d9b-81a4-f50e1b38d90b@172.64.154.131:2087?security=tls&type=ws&path=%2F&host=ahmad99hoseini.pages.dev&packetEncoding=xudp&sni=ahmad99hoseini.pages.dev&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8US_1174%7C2.9MB%2Fs%7CB004-260618%20%5Bed247df354fe%5D",
+    "remarks": "🇺🇸US_1174|2.9MB/s|B004-260618 [ed247df354fe]",
+    "country": "US",
+    "delay": 88
   },
   {
-    "server": "169.197.142.21",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2207438922",
-    "country": "US"
+    "uri": "anytls://66a215f0-173b-4d85-9951-fad8140f3c5c@jpat.85s.me:443?security=tls&type=tcp&packetEncoding=none&sni=127.0.0.1&udp=1&username=66a215f0-173b-4d85-9951-fad8140f3c5c&disable_sni=true#%F0%9F%87%AF%F0%9F%87%B5JP_82%7C715KB%2Fs%20%5B5fd3c4f34fce%5D",
+    "remarks": "🇯🇵JP_82|715KB/s [5fd3c4f34fce]",
+    "country": "JP",
+    "delay": 133
   },
   {
-    "server": "66.163.122.95",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2178648895",
-    "country": "US"
+    "uri": "vless://1cb47241-7a0b-4c21-85b6-b4833772487c@104.19.42.239:2087?encryption=none&security=tls&sni=iok.yunn.me&fp=chrome&type=ws&path=%2F#HK%E9%A6%99%E6%B8%AF%28mibei77.com%20%E7%B1%B3%E8%B4%9D%E8%8A%82%E7%82%B9%E5%88%86%E4%BA%AB%29",
+    "remarks": "HK香港(mibei77.com 米贝节点分享)",
+    "country": "HK",
+    "delay": 163
   },
   {
-    "server": "45.89.173.210",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2175334237",
-    "country": "US"
+    "uri": "vless://407ecce0-dc85-465f-89f5-e520e9378baf@162.159.49.145:443?encryption=none&security=tls&sni=ld.223350.xyz&fp=chrome&insecure=0&allowInsecure=0&ech=cloudflare-ech.com%2Bhttps%3A%2F%2Fdns.alidns.com%2Fdns-query&type=ws&host=ld.223350.xyz&path=%2F#FR%E6%B3%95%E5%9C%8B%E4%B8%A8yoyapai.com",
+    "remarks": "FR法國丨yoyapai.com",
+    "country": "FR",
+    "delay": 84
   },
   {
-    "server": "68.67.199.108",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2171698319",
-    "country": "US"
+    "uri": "vless://659a9075-d5ab-4fd2-bf34-b37043fae832@108.162.194.135:443?encryption=none&security=tls&sni=nbhhh.mrcool.kdns.fr&insecure=0&allowInsecure=0&type=ws&host=nbhhh.mrcool.kdns.fr&path=%2F#%F0%9F%87%BA%F0%9F%87%B8US%E7%BE%8E%E5%9C%8B%E4%B8%A8yoyapai.com",
+    "remarks": "🇺🇸US美國丨yoyapai.com",
+    "country": "US",
+    "delay": 89
   },
   {
-    "server": "38.68.134.131",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2174909821",
-    "country": "US"
+    "uri": "vless://bf14dc50-e9f2-49fd-8642-620446edeafb@www.shopify.com:2083?security=tls&type=ws&path=%2F&host=v2-eh2.pages.dev&packetEncoding=xudp&sni=v2-eh2.pages.dev&fp=edge#%F0%9F%87%BA%F0%9F%87%B8US_862%7C1.4MB%2Fs%7CM003-260806%20%5Be55a94872d9b%5D",
+    "remarks": "🇺🇸US_862|1.4MB/s|M003-260806 [e55a94872d9b]",
+    "country": "US",
+    "delay": 89
   },
   {
-    "server": "95.173.217.118",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2178649199",
-    "country": "US"
+    "uri": "vless://eeb6823c-b926-4ea2-866a-5542edd26e59@yx.cloudflare.182682.xyz:443?encryption=none&security=tls&sni=t1s1.rittbo.kdns.fr&fp=chrome&insecure=0&allowInsecure=0&ech=cloudflare-ech.com%2Bhttps%3A%2F%2Fdns.alidns.com%2Fdns-query&type=ws&host=t1s1.rittbo.kdns.fr&path=%2F#FR%E6%B3%95%E5%9C%8B%E4%B8%A8yoyapai.com",
+    "remarks": "FR法國丨yoyapai.com",
+    "country": "FR",
+    "delay": 86
   },
   {
-    "server": "8.209.196.11",
-    "server_port": 5555,
-    "password": "123456",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2072966359",
-    "country": "JP"
+    "uri": "vless://407ecce0-dc85-465f-89f5-e520e9378baf@162.159.43.131:443?encryption=none&security=tls&sni=ld.223350.xyz&fp=chrome&insecure=0&allowInsecure=0&ech=cloudflare-ech.com%2Bhttps%3A%2F%2Fdns.alidns.com%2Fdns-query&type=ws&host=ld.223350.xyz&path=%2F#FR%E6%B3%95%E5%9C%8B%E4%B8%A8yoyapai.com",
+    "remarks": "FR法國丨yoyapai.com",
+    "country": "FR",
+    "delay": 86
   },
   {
-    "server": "158.173.18.209",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2169848534",
-    "country": "AU"
+    "uri": "vless://ef413bb6-c1f1-4eb9-8b1e-d112ac195a1d@8.39.125.162:2053?security=tls&type=ws&path=%2F&host=1-5l3.pages.dev&packetEncoding=xudp&sni=1-5l3.pages.dev&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8US_1247%7C2.0MB%2Fs%7CM003-260806%20%5B1eceaf1f0d76%5D",
+    "remarks": "🇺🇸US_1247|2.0MB/s|M003-260806 [1eceaf1f0d76]",
+    "country": "US",
+    "delay": 91
   },
   {
-    "server": "178.93.212.162",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2175423710",
-    "country": "CA"
+    "uri": "vless://eeb6823c-b926-4ea2-866a-5542edd26e59@cf.877774.xyz:443?encryption=none&security=tls&sni=t1s1.rittbo.kdns.fr&fp=chrome&insecure=0&allowInsecure=0&ech=cloudflare-ech.com%2Bhttps%3A%2F%2Fdns.alidns.com%2Fdns-query&type=ws&host=t1s1.rittbo.kdns.fr&path=%2F#FR%E6%B3%95%E5%9C%8B%E4%B8%A8yoyapai.com",
+    "remarks": "FR法國丨yoyapai.com",
+    "country": "FR",
+    "delay": 88
   },
   {
-    "server": "155.117.141.9",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2189698443",
-    "country": "SG"
+    "uri": "vless://eeb6823c-b926-4ea2-866a-5542edd26e59@store.ubi.com:443?encryption=none&security=tls&sni=t1s1.rittbo.kdns.fr&fp=chrome&insecure=0&allowInsecure=0&ech=cloudflare-ech.com%2Bhttps%3A%2F%2Fdns.alidns.com%2Fdns-query&type=ws&host=t1s1.rittbo.kdns.fr&path=%2F#FR%E6%B3%95%E5%9C%8B%E4%B8%A8yoyapai.com",
+    "remarks": "FR法國丨yoyapai.com",
+    "country": "FR",
+    "delay": 88
   },
   {
-    "server": "149.88.106.74",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-1959048525",
-    "country": "SG"
+    "uri": "vless://eeb6823c-b926-4ea2-866a-5542edd26e59@162.159.8.42:443?encryption=none&security=tls&sni=t1s1.rittbo.kdns.fr&fp=chrome&insecure=0&allowInsecure=0&ech=cloudflare-ech.com%2Bhttps%3A%2F%2Fdns.alidns.com%2Fdns-query&type=ws&host=t1s1.rittbo.kdns.fr&path=%2F#CA%E5%8A%A0%E6%8B%BF%E5%A4%A7%E4%B8%A8yoyapai.com",
+    "remarks": "CA加拿大丨yoyapai.com",
+    "country": "CA",
+    "delay": 79
   },
   {
-    "server": "158.173.142.9",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2174909790",
-    "country": "SG"
+    "uri": "anytls://2902c46c8493@rtifgjdr.df6h451rh.xin:443?security=tls&sni=docs.microsoft.com&insecure=1#%F0%9F%87%B9%F0%9F%87%BC_TW_%E5%8F%B0%E6%B9%BE_IPV4%20(2)",
+    "remarks": "🇹🇼_TW_台湾_IPV4 (2)",
+    "country": "TW",
+    "delay": 159
   },
   {
-    "server": "178.93.212.117",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2186688386",
-    "country": "CA"
+    "uri": "vless://bf20cf5a-30c1-4022-9bcb-ba798ad51531@ip13.shabkhosh.sbs:443?encryption=none&security=tls&sni=wallweb7.pages.dev&type=ws&path=%2F#HK%E9%A6%99%E6%B8%AF%28mibei77.com%20%E7%B1%B3%E8%B4%9D%E8%8A%82%E7%82%B9%E5%88%86%E4%BA%AB%29",
+    "remarks": "HK香港(mibei77.com 米贝节点分享)",
+    "country": "HK",
+    "delay": 176
   },
   {
-    "server": "87.229.48.9",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2189698477",
-    "country": "SG"
+    "uri": "vless://5744e593-1cc8-48fa-b8ca-57cd494fe35b@172.64.150.43:2052?security=none&type=ws&path=%2Frain1226&host=eu02.123450908.xyz&packetEncoding=xudp#%F0%9F%87%A9%F0%9F%87%AADE_275%7C259KB%2Fs%7CB004-260618%20%5B6c16d1f416bd%5D",
+    "remarks": "🇩🇪DE_275|259KB/s|B004-260618 [6c16d1f416bd]",
+    "country": "DE",
+    "delay": 85
   },
   {
-    "server": "178.93.212.189",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2174437878",
-    "country": "CA"
+    "uri": "vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.18.30.133:8080?security=none&type=ws&path=%2F&host=free.nadun.store&packetEncoding=xudp&sni=free.nadun.store#%F0%9F%87%B8%F0%9F%87%ACSG_92%7C279KB%2Fs%7CM003-260806%20%5B133b2a45db3f%5D",
+    "remarks": "🇸🇬SG_92|279KB/s|M003-260806 [133b2a45db3f]",
+    "country": "SG",
+    "delay": 148
   },
   {
-    "server": "164.37.216.9",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2175252705",
-    "country": "SG"
+    "uri": "vless://62b94836-6a13-433f-958c-f40362e9c272@66.151.43.131:443?encryption=none&security=tls&sni=xinlove.pages.dev&type=ws&path=%2F#HK%E9%A6%99%E6%B8%AF%28mibei77.com%20%E7%B1%B3%E8%B4%9D%E8%8A%82%E7%82%B9%E5%88%86%E4%BA%AB%29",
+    "remarks": "HK香港(mibei77.com 米贝节点分享)",
+    "country": "HK",
+    "delay": 198
   },
   {
-    "server": "149.88.107.42",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2196593235",
-    "country": "SG"
+    "uri": "vless://3fa19440-0e1f-468d-ba4b-fcc5f08d4573@216.167.115.108:443?encryption=none&security=tls&sni=tt.hysenvedio.top&type=tcp&headerType=none#HK%E9%A6%99%E6%B8%AF%28mibei77.com%20%E7%B1%B3%E8%B4%9D%E8%8A%82%E7%82%B9%E5%88%86%E4%BA%AB%29",
+    "remarks": "HK香港(mibei77.com 米贝节点分享)",
+    "country": "HK",
+    "delay": 201
   },
   {
-    "server": "151.247.44.9",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2170448619",
-    "country": "HK"
+    "uri": "vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.16.6.70:8080?security=none&type=ws&path=%2F&host=free.nadun.store&packetEncoding=xudp#%F0%9F%87%B8%F0%9F%87%ACSG_62%7C402KB%2Fs%7CM003-260806%20%5B3090eb4e8e1b%5D",
+    "remarks": "🇸🇬SG_62|402KB/s|M003-260806 [3090eb4e8e1b]",
+    "country": "SG",
+    "delay": 165
   },
   {
-    "server": "158.173.142.209",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2174909885",
-    "country": "SG"
+    "uri": "vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.16.118.43:8080?security=none&type=ws&path=%2F&host=free.nadun.store&packetEncoding=xudp#%F0%9F%87%B8%F0%9F%87%ACSG_49%7C394KB%2Fs%7CM003-260806%20%5Bff997ce3c038%5D",
+    "remarks": "🇸🇬SG_49|394KB/s|M003-260806 [ff997ce3c038]",
+    "country": "SG",
+    "delay": 169
   },
   {
-    "server": "68.183.235.240",
-    "server_port": 8080,
-    "password": "14fFPrbezE3HDZzsMOr6",
-    "method": "rc4-md5",
-    "remarks": "shadowsocks-1870576189",
-    "country": "SG"
+    "uri": "vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.19.229.21:8080?security=none&type=ws&path=%2F&host=free.nadun.store&packetEncoding=xudp#%F0%9F%87%B8%F0%9F%87%ACSG_65%7C334KB%2Fs%7CM003-260806%20%5B0317b5b2d4d0%5D",
+    "remarks": "🇸🇬SG_65|334KB/s|M003-260806 [0317b5b2d4d0]",
+    "country": "SG",
+    "delay": 173
   },
   {
-    "server": "149.88.106.73",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-1959069402",
-    "country": "SG"
+    "uri": "vless://81d55675-8570-4b40-9a77-3125339a0f86@104.17.144.29:8880?encryption=none&security=none&type=ws&host=spring-sound-8d8e.36-9ff.workers.dev&path=%2Fpyip%3DProxyIP.KR.CMLiussss.net#%F0%9F%87%B0%F0%9F%87%B7KR%E9%9F%A9%E5%9C%8B%E4%B8%A8yoyapai.com",
+    "remarks": "🇰🇷KR韩國丨yoyapai.com",
+    "country": "KR",
+    "delay": 165
   },
   {
-    "server": "163.8.44.9",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2170321900",
-    "country": "JP"
+    "uri": "vless://72c2b7cc-fcd9-494f-8a2e-21dcd062ff11@45.40.150.4:80?encryption=none&security=none&type=ws&host=holy-breeze-0bac.47-dec.workers.dev&path=%2Fpyip%3DTelegram%F0%9F%87%A8%F0%9F%87%B3%2B%2B#%E2%9D%93%E5%85%8D%E8%B2%BB%E7%AF%80%E9%BB%9E%E4%B8%A8yoyapai.com",
+    "remarks": "❓免費節點丨yoyapai.com",
+    "country": "",
+    "delay": 156
   },
   {
-    "server": "8.216.17.189",
-    "server_port": 5555,
-    "password": "123456",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2072887552",
-    "country": "JP"
+    "uri": "vless://a7b22989-6c1f-4b59-b0f3-0605401813c4@45.131.4.115:80?encryption=none&security=none&type=ws&host=worker3.gigak25604.workers.dev&path=%2FeyJqdW5rIjoiQXoydFJwaWM0WSIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0%3D#%F0%9F%87%AE%F0%9F%87%B7%20IR%E4%BC%8A%E6%9C%97%E4%B8%A8yoyapai.com",
+    "remarks": "🇮🇷 IR伊朗丨yoyapai.com",
+    "country": "",
+    "delay": 162
   },
   {
-    "server": "158.247.233.85",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2175252771",
-    "country": "KR"
+    "uri": "vless://8be20011-59b1-4118-91ed-83e8e6b662cd@202.166.187.132:443?encryption=none&security=tls&type=ws&host=f.yoptybla.ru&path=%2F&sni=f.yoptybla.ru&fp=chrome#%F0%9F%87%A6%F0%9F%87%BA_AU_%E6%BE%B3%E5%A4%A7%E5%88%A9%E4%BA%9A-%3E%F0%9F%87%AB%F0%9F%87%AE_FI_%E8%8A%AC%E5%85%B0",
+    "remarks": "🇦🇺_AU_澳大利亚->🇫🇮_FI_芬兰",
+    "country": "AU",
+    "delay": 163
   },
   {
-    "server": "141.164.54.56",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2205943007",
-    "country": "KR"
+    "uri": "trojan://humanity@104.18.152.108:443?security=tls&sni=www.ignitelimit.com&insecure=0&allowInsecure=0&type=ws&path=%2Fassignment#%E2%9D%93%E6%9C%AA%E7%9F%A5%E4%B8%A8yoyapai.com",
+    "remarks": "❓未知丨yoyapai.com",
+    "country": "",
+    "delay": 165
   },
   {
-    "server": "8.209.253.213",
-    "server_port": 5555,
-    "password": "123456",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2072887494",
-    "country": "JP"
+    "uri": "trojan://humanity@104.16.174.36:443?security=tls&sni=www.ignitelimit.com&insecure=0&allowInsecure=0&type=ws&host=www.ignitelimit.com&path=%2Fassignment#FR%E6%B3%95%E5%9B%BD%E4%B8%A8yoyapai.com",
+    "remarks": "FR法国丨yoyapai.com",
+    "country": "FR",
+    "delay": 167
   },
   {
-    "server": "178.93.212.99",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2175423688",
-    "country": "CA"
+    "uri": "trojan://humanity@104.18.152.140:443?security=tls&sni=www.ignitelimit.com&insecure=0&allowInsecure=0&type=ws&host=www.ignitelimit.com&path=%2Fassignment#%F0%9F%87%A8%F0%9F%87%A6CA%E5%8A%A0%E6%8B%BF%E5%A4%A7%E4%B8%A8yoyapai.com",
+    "remarks": "🇨🇦CA加拿大丨yoyapai.com",
+    "country": "CA",
+    "delay": 158
   },
   {
-    "server": "155.117.141.18",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2175252719",
-    "country": "SG"
+    "uri": "vless://8d2cbffd-43d0-458d-906b-7c54b7b51f38@199.232.78.120:443?encryption=none&security=tls&sni=cdn.akamai.steamstatic.com&insecure=0&allowInsecure=0&pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&type=ws&host=fraboijji.global.ssl.fastly.net.&path=%2F#%E2%9D%93%E6%9C%AA%E7%9F%A5%E4%B8%A8yoyapai.com",
+    "remarks": "❓未知丨yoyapai.com",
+    "country": "",
+    "delay": 169
   },
   {
-    "server": "158.173.18.9",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2182187236",
-    "country": "AU"
+    "uri": "trojan://humanity@86.38.214.205:443?security=tls&sni=www.ignitelimit.com&fp=chrome&insecure=0&allowInsecure=0&type=ws&path=%2Fassignment#%F0%9F%87%B9%F0%9F%87%B7TR%E5%9C%9F%E8%80%B3%E5%85%B6%E4%B8%A8yoyapai.com",
+    "remarks": "🇹🇷TR土耳其丨yoyapai.com",
+    "country": "TR",
+    "delay": 170
   },
   {
-    "server": "155.117.215.18",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2174909742",
-    "country": "AU"
+    "uri": "vless://f3ac6161-3592-43ed-82f2-daf9c97806aa@199.232.239.2:443?encryption=none&security=tls&sni=accounts.fastly.com&fp=chrome&alpn=h3&insecure=0&allowInsecure=0&type=xhttp&host=oh4.global.ssl.fastly.net&path=%2F&mode=packet-up#%F0%9F%87%AB%F0%9F%87%B7%20%E6%B3%95%E5%9B%BD%E4%B8%A8yoyapai.com",
+    "remarks": "🇫🇷 法国丨yoyapai.com",
+    "country": "FR",
+    "delay": 171
   },
   {
-    "server": "151.247.44.18",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2179486683",
-    "country": "HK"
+    "uri": "trojan://humanity@www.ignitelimit.com:443?security=tls&insecure=0&allowInsecure=0&type=ws&path=%2Fassignment#%E7%BE%8E%E5%9C%8B%E4%B8%A8yoyapai.com",
+    "remarks": "美國丨yoyapai.com",
+    "country": "",
+    "delay": 175
   },
   {
-    "server": "68.183.235.122",
-    "server_port": 8080,
-    "password": "14fFPrbezE3HDZzsMOr6",
-    "method": "rc4-md5",
-    "remarks": "shadowsocks-1828226862",
-    "country": "SG"
+    "uri": "vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@188.114.96.6:8080?security=none&type=ws&path=%2F&host=free.nadun.store&packetEncoding=xudp&encryption=none#%F0%9F%87%B8%F0%9F%87%ACSG_57%7C384KB%2Fs%7CM003-260806%20%5B3fa33e241448%5D",
+    "remarks": "🇸🇬SG_57|384KB/s|M003-260806 [3fa33e241448]",
+    "country": "SG",
+    "delay": 212
   },
   {
-    "server": "151.244.14.18",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2212706041",
-    "country": "MY"
+    "uri": "trojan://humanity@104.16.174.44:443?security=tls&sni=www.ignitelimit.com&insecure=0&allowInsecure=0&type=ws&host=www.ignitelimit.com&path=%2Fassignment#%F0%9F%87%A8%F0%9F%87%A6CA%E5%8A%A0%E6%8B%BF%E5%A4%A7%E4%B8%A8yoyapai.com",
+    "remarks": "🇨🇦CA加拿大丨yoyapai.com",
+    "country": "CA",
+    "delay": 168
   },
   {
-    "server": "leviko-ee6815.shopingggg.ir",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2201563374",
-    "country": "DE"
+    "uri": "trojan://humanity@104.18.152.204:443?security=tls&sni=www.ignitelimit.com&fp=chrome&insecure=0&allowInsecure=0&type=ws&path=%2Fassignment#%F0%9F%87%A8%F0%9F%87%A6CA%E5%8A%A0%E6%8B%BF%E5%A4%A7%E4%B8%A8yoyapai.com",
+    "remarks": "🇨🇦CA加拿大丨yoyapai.com",
+    "country": "CA",
+    "delay": 168
   },
   {
-    "server": "151.242.20.18",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2186688403",
-    "country": "MX"
+    "uri": "vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.24.196.20:8080?security=none&type=ws&path=%2F&host=free.nadun.store&packetEncoding=xudp#%F0%9F%87%B8%F0%9F%87%ACSG_60%7C373KB%2Fs%7CA004-260618%20%5B6229142f5b7f%5D",
+    "remarks": "🇸🇬SG_60|373KB/s|A004-260618 [6229142f5b7f]",
+    "country": "SG",
+    "delay": 213
   },
   {
-    "server": "136.176.200.18",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2174909785",
-    "country": "JP"
+    "uri": "vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@188.114.98.0:8080?security=none&type=ws&path=%2F&host=free.nadun.store&packetEncoding=xudp#%F0%9F%87%B8%F0%9F%87%ACSG_58%7C360KB%2Fs%7CM003-260806%20%5Bad99f64fd9c3%5D",
+    "remarks": "🇸🇬SG_58|360KB/s|M003-260806 [ad99f64fd9c3]",
+    "country": "SG",
+    "delay": 213
   },
   {
-    "server": "141.164.37.134",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2175252826",
-    "country": "KR"
-  },
-  {
-    "server": "149.50.214.4",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2175252743",
-    "country": "CH"
-  },
-  {
-    "server": "79.127.184.90",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2175252788",
-    "country": "CH"
-  },
-  {
-    "server": "151.242.20.9",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2206938446",
-    "country": "MX"
-  },
-  {
-    "server": "136.176.200.9",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2169787297",
-    "country": "JP"
-  },
-  {
-    "server": "147.136.86.9",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2202376708",
-    "country": "SG"
-  },
-  {
-    "server": "68.183.227.45",
-    "server_port": 8080,
-    "password": "14fFPrbezE3HDZzsMOr6",
-    "method": "rc4-md5",
-    "remarks": "shadowsocks-1828227303",
-    "country": "SG"
-  },
-  {
-    "server": "178.93.212.45",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2178649096",
-    "country": "CA"
-  },
-  {
-    "server": "8.216.15.30",
-    "server_port": 5555,
-    "password": "123456",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2072887499",
-    "country": "JP"
-  },
-  {
-    "server": "151.242.31.108",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2211064499",
-    "country": "DE"
-  },
-  {
-    "server": "178.93.212.27",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2181578554",
-    "country": "CA"
-  },
-  {
-    "server": "128.199.172.224",
-    "server_port": 8080,
-    "password": "14fFPrbezE3HDZzsMOr6",
-    "method": "rc4-md5",
-    "remarks": "shadowsocks-1827963019",
-    "country": "SG"
-  },
-  {
-    "server": "95.134.118.18",
-    "server_port": 19999,
-    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-    "method": "aes-256-gcm",
-    "remarks": "shadowsocks-2206938448",
-    "country": "SG"
+    "uri": "vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.26.13.31:8080?security=none&type=ws&path=%2F&host=free.nadun.store&packetEncoding=xudp#%F0%9F%87%B8%F0%9F%87%ACSG_52%7C407KB%2Fs%7CM003-260806%20%5B865ab8dd9e8f%5D",
+    "remarks": "🇸🇬SG_52|407KB/s|M003-260806 [865ab8dd9e8f]",
+    "country": "SG",
+    "delay": 214
+  },
+  {
+    "uri": "vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@188.114.99.0:8080?security=none&type=ws&path=%2F&host=free.nadun.store&packetEncoding=xudp#%F0%9F%87%B8%F0%9F%87%ACSG_152%7C384KB%2Fs%7CM003-260806%20%5B33306f673d71%5D",
+    "remarks": "🇸🇬SG_152|384KB/s|M003-260806 [33306f673d71]",
+    "country": "SG",
+    "delay": 215
+  },
+  {
+    "uri": "vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.26.12.54:8080?security=none&type=ws&path=%2F&host=free.nadun.store&packetEncoding=xudp#%F0%9F%87%B8%F0%9F%87%ACSG_67%7C406KB%2Fs%7CM003-260806%20%5B6b63d1b4228e%5D",
+    "remarks": "🇸🇬SG_67|406KB/s|M003-260806 [6b63d1b4228e]",
+    "country": "SG",
+    "delay": 215
+  },
+  {
+    "uri": "vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.26.13.54:8080?security=none&type=ws&path=%2F&host=free.nadun.store&packetEncoding=xudp#%F0%9F%87%B8%F0%9F%87%ACSG_68%7C383KB%2Fs%7CM003-260806%20%5B768f1447b60c%5D",
+    "remarks": "🇸🇬SG_68|383KB/s|M003-260806 [768f1447b60c]",
+    "country": "SG",
+    "delay": 215
+  },
+  {
+    "uri": "trojan://humanity@104.18.152.50:443?security=tls&sni=www.ignitelimit.com&fp=chrome&insecure=0&allowInsecure=0&type=ws&path=%2Fassignment#%F0%9F%87%AB%F0%9F%87%B7FR%E6%B3%95%E5%9C%8B%E4%B8%A8yoyapai.com",
+    "remarks": "🇫🇷FR法國丨yoyapai.com",
+    "country": "FR",
+    "delay": 183
+  },
+  {
+    "uri": "trojan://humanity@www.speedtest.org:443?security=tls&sni=www.ignitelimit.com&fp=chrome&insecure=0&allowInsecure=0&type=ws&path=%2Fassignment#%F0%9F%87%AB%F0%9F%87%B7FR%E6%B3%95%E5%9C%8B%E4%B8%A8yoyapai.com",
+    "remarks": "🇫🇷FR法國丨yoyapai.com",
+    "country": "FR",
+    "delay": 183
+  },
+  {
+    "uri": "vless://f5f0babe-aea2-4f07-a1fc-3c9820253f49@104.21.28.176:443?encryption=none&security=tls&fp=chrome&insecure=0&allowInsecure=0&type=ws&host=sg.lovehk.xyz&path=%2FSingapore1#%F0%9F%87%B8%F0%9F%87%ACSG%E6%96%B0%E5%8A%A0%E5%9D%A1%E4%B8%A8yoyapai.com",
+    "remarks": "🇸🇬SG新加坡丨yoyapai.com",
+    "country": "SG",
+    "delay": 218
+  },
+  {
+    "uri": "vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.20.5.134:8080?security=none&type=ws&path=%2F&host=free.nadun.store&packetEncoding=xudp&encryption=none#%F0%9F%87%B8%F0%9F%87%ACSG_66%7C393KB%2Fs%7CM003-260806%20%5B06f6bddf4a42%5D",
+    "remarks": "🇸🇬SG_66|393KB/s|M003-260806 [06f6bddf4a42]",
+    "country": "SG",
+    "delay": 218
+  },
+  {
+    "uri": "vless://f3d6c244-772a-428f-b8fe-e2d632cd76e4@104.17.121.110:8880?encryption=none&security=none&type=httpupgrade&host=svn-panel-team.lorqino.ir&path=%2Fmmd#%F0%9F%87%A8%F0%9F%87%A6%E5%8A%A0%E6%8B%BF%E5%A4%A7%E4%B8%A8yoyapai.com",
+    "remarks": "🇨🇦加拿大丨yoyapai.com",
+    "country": "CA",
+    "delay": 175
+  },
+  {
+    "uri": "trojan://humanity@104.18.152.152:443?security=tls&sni=www.ignitelimit.com&fp=chrome&insecure=0&allowInsecure=0&type=ws&path=%2Fassignment#%F0%9F%87%AB%F0%9F%87%B7FR%E6%B3%95%E5%9B%BD%E4%B8%A8yoyapai.com",
+    "remarks": "🇫🇷FR法国丨yoyapai.com",
+    "country": "FR",
+    "delay": 188
+  },
+  {
+    "uri": "vless://258ca28a-d982-4a40-b620-7c1c81108060@104.17.147.208:443?encryption=none&security=tls&sni=b.rack.sxsc.dpdns.org&fp=chrome&alpn=h3&insecure=0&allowInsecure=0&ech=cloudflare-ech.com%2Bhttps%3A%2F%2F223.5.5.5%2Fdns-query&type=ws&host=b.rack.sxsc.dpdns.org&path=%2F%3Fed%3D2048#%F0%9F%87%A8%F0%9F%87%A6CA%E5%8A%A0%E6%8B%BF%E5%A4%A7%E4%B8%A8yoyapai.com",
+    "remarks": "🇨🇦CA加拿大丨yoyapai.com",
+    "country": "CA",
+    "delay": 180
+  },
+  {
+    "uri": "vless://5744e593-1cc8-48fa-b8ca-57cd494fe35b@104.19.45.205:2052?security=none&type=ws&path=%2Frain1226&host=eu02.123450908.xyz&packetEncoding=xudp#%F0%9F%87%A9%F0%9F%87%AADE_200%7C353KB%2Fs%7CM003-260806%20%5B2e590a84e2be%5D",
+    "remarks": "🇩🇪DE_200|353KB/s|M003-260806 [2e590a84e2be]",
+    "country": "DE",
+    "delay": 169
+  },
+  {
+    "uri": "vless://5744e593-1cc8-48fa-b8ca-57cd494fe35b@104.19.9.47:2052?security=none&type=ws&path=%2Frain1226&host=eu02.123450908.xyz&packetEncoding=xudp&sni=104.19.9.47#%F0%9F%87%A9%F0%9F%87%AADE_332%7C389KB%2Fs%7CM003-260806%20%5Bd0a1ca5c3a50%5D",
+    "remarks": "🇩🇪DE_332|389KB/s|M003-260806 [d0a1ca5c3a50]",
+    "country": "DE",
+    "delay": 169
+  },
+  {
+    "uri": "trojan://humanity@104.18.152.208:443?security=tls&sni=www.ignitelimit.com&fp=chrome&insecure=0&allowInsecure=0&type=ws&path=%2Fassignment#%F0%9F%87%A8%F0%9F%87%A6CA%E5%8A%A0%E6%8B%BF%E5%A4%A7%E4%B8%A8yoyapai.com",
+    "remarks": "🇨🇦CA加拿大丨yoyapai.com",
+    "country": "CA",
+    "delay": 186
+  },
+  {
+    "uri": "trojan://humanity@104.18.152.225:443?security=tls&sni=www.ignitelimit.com&insecure=0&allowInsecure=0&type=ws&host=www.ignitelimit.com&path=%2Fassignment#%F0%9F%87%A8%F0%9F%87%A6CA%E5%8A%A0%E6%8B%BF%E5%A4%A7%E4%B8%A8yoyapai.com",
+    "remarks": "🇨🇦CA加拿大丨yoyapai.com",
+    "country": "CA",
+    "delay": 187
+  },
+  {
+    "uri": "vless://0dfd64b9-3592-40dd-a73a-194a5686cdc2@vpnosiris-id-1.avngshop.ir:443?security=tls&type=xhttp&path=%2F&host=bernard.global.ssl.fastly.net&packetEncoding=xudp&alpn=h2&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&sni=office.net&fp=firefox&mode=auto&encryption=mlkem768x25519plus.random.0rtt.GdOIY4aWLxkAK8IFF4mpehETCloYQkfBBkEFKuetTKyo41qDNiygh7CUFNc50doXUJu4hIyK-oWG-MgjMrQZRzkJBKqmGdK_QxiDSERyYYak8_usliZfy1Bs7nYYcaUgBPB2HoE_FXxjKmOdPHMSESh4XLcj49S5-3yCDIwn7wJQTxNixPPEsIGRlRVlayyeO2ebRXwCynSXmCCCAA2QN1cTN-tb7SKlVuexDDI_bHsgmjJkyOXCRrV6uQqtkgAFdPYn88IVnOU7xXqmu7V7U1ckw9uu9Zc3p7tgIYiRr6JF4napPskDVLlNIPrL-yMzmJjDlzgphHJTJaACGhF_fEKgzky5ipgavFsik3ynPjfMFjtwmIkPYlqN6qRPZmulaKkVjrOUFMK6hzQAI2l06NUec2Q8YixRUBopc-Vc5SCkakPCzCQg9ygkSfyV2IwQI6Gc-iZLw1sk7mRZyRhHVbFu0nyZgFiM8ZWujoR1SgYVQQJX_2VCtJjGG3C77YBx8KAcr-KAN9q-fEMiHSrOfJsG6mDN-bHOwOhpESA3-jhshQQW-GKGnecMQGibh0iE-qC3z9ugpdE3KeFpzYHH4lJ2zYelDntS53Wd9JI44RtptnOlHruC8YZ9bxKfSQqBwyoF9ve1EKJsuzaCydOVhKpm88lEyXdf4uC9hpRswwxCBCc87xqVAgdcB5SqSmSfUAwcbRCmeyq8oNYF8WaV9NEqisgbijlYrBOekpxIxdADf7E-m5ZMbRu8GMBWnkiWGQdOtpMlHpUnv8c8x3qlMDkspvY5TleN9bmHphOssxYDJgYfJ1EW5RLAWmYVXokPl1WuSahRxgyENyMFewPMl3m5slBZnXaY4Sa05QZbf5mMZxiSxPtYSmEJxOJE7tFCkoF_tXFMXkc3tTuzF1Ohs9QA6qjN5Rms_3dPd3V_OiEkhqIQoFW0PgZWy-VuxHt_jVI9q5muXjIxU8lJAzgBnhZlIjILqnNSRnETY3dY2Fol1cwtLht-r5CzFqw9FWcYJBvPA1ib_7pxYNRq9-yMM8XB0eeStxdvB-GMqOxGXQuvrKWamdcmCwSbo4dYxXiBAzqV6uwTIoSp44w2kpSMkQdiVoI6AoVLsHNf2Da-n6OiePG7fkJi8IVUR6S-r7lRtuVn-wpBNSJVPHtv1iSAWsNEeEwPRLcT71yv3gsBF9MQWbx_zDtP0FNajlQEPJGt-SsZqstxoJjOgXKxitUmHyDDegK7x_sB0Lw_AgUaD8Y102Cr4nulwIuPO4mxa2gI_ze-IxJ8JegG3vd__YK11merHfaBo-tfNvpmu2Mr6WArIaWxp2lJHwq74RyWJJOs1-o9IVWhdLYUgIclUZGC9gwxjDtzUiw7hfAK-BW0F0k7qlAYIDlRa5A9WVDNQfl7LqNGiSGrMGE-i7q7EuW5Vtc7YGy2MUoTbpiqc5McuWulFBsM_RIKyyZ1zSe10mC1xhAbc6I095IePfwhHdawsgS34ceCqzHOb9y066JYqFu6VbpccSAQlTkLcvMWxFud2ouHbw35PpciJEIdisdS8foRDTeBGUGRbhOnhcqZ0J4#%F0%9F%87%A9%F0%9F%87%AADE_392%7C480KB%2Fs%7CM003-260806%20%5B318f5f5b4f6d%5D",
+    "remarks": "🇩🇪DE_392|480KB/s|M003-260806 [318f5f5b4f6d]",
+    "country": "DE",
+    "delay": 173
+  },
+  {
+    "uri": "vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@104.16.117.43:2083?security=tls&type=ws&path=%2F&host=site.check-looks.space&packetEncoding=xudp&sni=site.check-looks.space&fp=chrome&encryption=none#%F0%9F%87%A9%F0%9F%87%AADE_95%7C266KB%2Fs%7CB007-260618%20%5B56ab73528471%5D",
+    "remarks": "🇩🇪DE_95|266KB/s|B007-260618 [56ab73528471]",
+    "country": "DE",
+    "delay": 173
+  },
+  {
+    "uri": "vless://89c3b66f-c849-4602-a5a8-84b6f06af478@www.true.th:80?encryption=none&security=none&sni=d2pwbkmfr5lxa4.cloudfront.net&type=ws&host=d2pwbkmfr5lxa4.cloudfront.net&path=%2F#%E7%BE%8E%E5%9C%8B%E7%AF%80%E9%BB%9E%E4%B8%A8yoyapai.com",
+    "remarks": "美國節點丨yoyapai.com",
+    "country": "",
+    "delay": 199
+  },
+  {
+    "uri": "vless://5744e593-1cc8-48fa-b8ca-57cd494fe35b@172.64.229.129:2052?security=none&type=ws&path=%2Frain1226&host=eu02.123450908.xyz&packetEncoding=xudp#%F0%9F%87%A9%F0%9F%87%AADE_288%7C436KB%2Fs%7CM003-260806%20%5B6df77aabee93%5D",
+    "remarks": "🇩🇪DE_288|436KB/s|M003-260806 [6df77aabee93]",
+    "country": "DE",
+    "delay": 174
+  },
+  {
+    "uri": "vless://50414e45-4c5f-5a45-5553-e3ef93c2a017@188.114.99.0:443?security=tls&type=ws&path=%2Fstream%2FPANEL_ZEUS%2Fe3ef93c2a017&host=hkzjvkegufss.raigit.workers.dev&packetEncoding=xudp&sni=hkzjvkegufss.raigit.workers.dev&fp=unsafe&encryption=none#%F0%9F%87%AB%F0%9F%87%B7FR_53%7C431KB%2Fs%7CB007-260618%20%5Be9ef84f98a2f%5D",
+    "remarks": "🇫🇷FR_53|431KB/s|B007-260618 [e9ef84f98a2f]",
+    "country": "FR",
+    "delay": 199
+  },
+  {
+    "uri": "vless://afcc2147-1350-4155-9ec0-95c4ba4be847@104.18.12.149:443?encryption=none&security=tls&sni=fran.sarzamiiinahang.ir&fp=chrome&alpn=h2&insecure=0&allowInsecure=0&type=xhttp&host=fran.sarzamiiinahang.ir&path=%2FMeh%3Fdi%3D443&mode=auto#%F0%9F%87%A9%F0%9F%87%AA%E5%BE%B7%E5%9B%BD%E4%B8%A8yoyapai.com",
+    "remarks": "🇩🇪德国丨yoyapai.com",
+    "country": "DE",
+    "delay": 176
+  },
+  {
+    "uri": "trojan://humanity@104.18.152.133:443?security=tls&sni=www.ignitelimit.com&fp=chrome&insecure=0&allowInsecure=0&type=ws&path=%2Fassignment#%F0%9F%87%A8%F0%9F%87%A6CA%E5%8A%A0%E6%8B%BF%E5%A4%A7%E4%B8%A8yoyapai.com",
+    "remarks": "🇨🇦CA加拿大丨yoyapai.com",
+    "country": "CA",
+    "delay": 193
+  },
+  {
+    "uri": "vless://9be9e1e4-d1fc-4423-b22d-cd07a4381acb@104.26.14.111:443?encryption=none&security=tls&sni=cj1-e06.pages.dev&fp=chrome&type=ws&host=cj1-e06.pages.dev&path=%2Ffp%3Dchrome#JP%E6%97%A5%E6%9C%AC%28mibei77.com%20%E7%B1%B3%E8%B4%9D%E8%8A%82%E7%82%B9%E5%88%86%E4%BA%AB%29",
+    "remarks": "JP日本(mibei77.com 米贝节点分享)",
+    "country": "JP",
+    "delay": 253
+  },
+  {
+    "uri": "vless://353774ef-73b7-4081-8376-5547e4ef14d6@146.75.57.46:443?security=tls&type=xhttp&path=%2F&host=bernard.global.ssl.fastly.net&packetEncoding=xudp&alpn=h2&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&sni=community.fastly.steamstatic.com&fp=chrome&mode=auto&encryption=mlkem768x25519plus.random.0rtt.GdOIY4aWLxkAK8IFF4mpehETCloYQkfBBkEFKuetTKyo41qDNiygh7CUFNc50doXUJu4hIyK-oWG-MgjMrQZRzkJBKqmGdK_QxiDSERyYYak8_usliZfy1Bs7nYYcaUgBPB2HoE_FXxjKmOdPHMSESh4XLcj49S5-3yCDIwn7wJQTxNixPPEsIGRlRVlayyeO2ebRXwCynSXmCCCAA2QN1cTN-tb7SKlVuexDDI_bHsgmjJkyOXCRrV6uQqtkgAFdPYn88IVnOU7xXqmu7V7U1ckw9uu9Zc3p7tgIYiRr6JF4napPskDVLlNIPrL-yMzmJjDlzgphHJTJaACGhF_fEKgzky5ipgavFsik3ynPjfMFjtwmIkPYlqN6qRPZmulaKkVjrOUFMK6hzQAI2l06NUec2Q8YixRUBopc-Vc5SCkakPCzCQg9ygkSfyV2IwQI6Gc-iZLw1sk7mRZyRhHVbFu0nyZgFiM8ZWujoR1SgYVQQJX_2VCtJjGG3C77YBx8KAcr-KAN9q-fEMiHSrOfJsG6mDN-bHOwOhpESA3-jhshQQW-GKGnecMQGibh0iE-qC3z9ugpdE3KeFpzYHH4lJ2zYelDntS53Wd9JI44RtptnOlHruC8YZ9bxKfSQqBwyoF9ve1EKJsuzaCydOVhKpm88lEyXdf4uC9hpRswwxCBCc87xqVAgdcB5SqSmSfUAwcbRCmeyq8oNYF8WaV9NEqisgbijlYrBOekpxIxdADf7E-m5ZMbRu8GMBWnkiWGQdOtpMlHpUnv8c8x3qlMDkspvY5TleN9bmHphOssxYDJgYfJ1EW5RLAWmYVXokPl1WuSahRxgyENyMFewPMl3m5slBZnXaY4Sa05QZbf5mMZxiSxPtYSmEJxOJE7tFCkoF_tXFMXkc3tTuzF1Ohs9QA6qjN5Rms_3dPd3V_OiEkhqIQoFW0PgZWy-VuxHt_jVI9q5muXjIxU8lJAzgBnhZlIjILqnNSRnETY3dY2Fol1cwtLht-r5CzFqw9FWcYJBvPA1ib_7pxYNRq9-yMM8XB0eeStxdvB-GMqOxGXQuvrKWamdcmCwSbo4dYxXiBAzqV6uwTIoSp44w2kpSMkQdiVoI6AoVLsHNf2Da-n6OiePG7fkJi8IVUR6S-r7lRtuVn-wpBNSJVPHtv1iSAWsNEeEwPRLcT71yv3gsBF9MQWbx_zDtP0FNajlQEPJGt-SsZqstxoJjOgXKxitUmHyDDegK7x_sB0Lw_AgUaD8Y102Cr4nulwIuPO4mxa2gI_ze-IxJ8JegG3vd__YK11merHfaBo-tfNvpmu2Mr6WArIaWxp2lJHwq74RyWJJOs1-o9IVWhdLYUgIclUZGC9gwxjDtzUiw7hfAK-BW0F0k7qlAYIDlRa5A9WVDNQfl7LqNGiSGrMGE-i7q7EuW5Vtc7YGy2MUoTbpiqc5McuWulFBsM_RIKyyZ1zSe10mC1xhAbc6I095IePfwhHdawsgS34ceCqzHOb9y066JYqFu6VbpccSAQlTkLcvMWxFud2ouHbw35PpciJEIdisdS8foRDTeBGUGRbhOnhcqZ0J4#%F0%9F%87%A9%F0%9F%87%AADE_422%7C484KB%2Fs%7CB007-260618%20%5B1641b67833c3%5D",
+    "remarks": "🇩🇪DE_422|484KB/s|B007-260618 [1641b67833c3]",
+    "country": "DE",
+    "delay": 180
+  },
+  {
+    "uri": "vless://5744e593-1cc8-48fa-b8ca-57cd494fe35b@104.17.3.81:2052?security=none&type=ws&path=%2Frain1226&host=eu02.123450908.xyz&packetEncoding=xudp#%F0%9F%87%A9%F0%9F%87%AADE_195%7C436KB%2Fs%7CB006-260618%20%5Bf7daf36bc66b%5D",
+    "remarks": "🇩🇪DE_195|436KB/s|B006-260618 [f7daf36bc66b]",
+    "country": "DE",
+    "delay": 180
+  },
+  {
+    "uri": "trojan://humanity@104.16.174.117:443?security=tls&sni=www.ignitelimit.com&insecure=0&allowInsecure=0&type=ws&host=www.ignitelimit.com&path=%2Fassignment#%F0%9F%87%A8%F0%9F%87%A6CA%E5%8A%A0%E6%8B%BF%E5%A4%A7%E4%B8%A8yoyapai.com",
+    "remarks": "🇨🇦CA加拿大丨yoyapai.com",
+    "country": "CA",
+    "delay": 196
+  },
+  {
+    "uri": "vless://0dfd64b9-3592-40dd-a73a-194a5686cdc2@vpnosiris-id-2.avngshop.ir:443?security=tls&type=xhttp&path=%2F&host=brad.global.ssl.fastly.net&packetEncoding=xudp&alpn=h2&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&sni=office.net&fp=chrome&mode=auto&encryption=mlkem768x25519plus.random.0rtt.GdOIY4aWLxkAK8IFF4mpehETCloYQkfBBkEFKuetTKyo41qDNiygh7CUFNc50doXUJu4hIyK-oWG-MgjMrQZRzkJBKqmGdK_QxiDSERyYYak8_usliZfy1Bs7nYYcaUgBPB2HoE_FXxjKmOdPHMSESh4XLcj49S5-3yCDIwn7wJQTxNixPPEsIGRlRVlayyeO2ebRXwCynSXmCCCAA2QN1cTN-tb7SKlVuexDDI_bHsgmjJkyOXCRrV6uQqtkgAFdPYn88IVnOU7xXqmu7V7U1ckw9uu9Zc3p7tgIYiRr6JF4napPskDVLlNIPrL-yMzmJjDlzgphHJTJaACGhF_fEKgzky5ipgavFsik3ynPjfMFjtwmIkPYlqN6qRPZmulaKkVjrOUFMK6hzQAI2l06NUec2Q8YixRUBopc-Vc5SCkakPCzCQg9ygkSfyV2IwQI6Gc-iZLw1sk7mRZyRhHVbFu0nyZgFiM8ZWujoR1SgYVQQJX_2VCtJjGG3C77YBx8KAcr-KAN9q-fEMiHSrOfJsG6mDN-bHOwOhpESA3-jhshQQW-GKGnecMQGibh0iE-qC3z9ugpdE3KeFpzYHH4lJ2zYelDntS53Wd9JI44RtptnOlHruC8YZ9bxKfSQqBwyoF9ve1EKJsuzaCydOVhKpm88lEyXdf4uC9hpRswwxCBCc87xqVAgdcB5SqSmSfUAwcbRCmeyq8oNYF8WaV9NEqisgbijlYrBOekpxIxdADf7E-m5ZMbRu8GMBWnkiWGQdOtpMlHpUnv8c8x3qlMDkspvY5TleN9bmHphOssxYDJgYfJ1EW5RLAWmYVXokPl1WuSahRxgyENyMFewPMl3m5slBZnXaY4Sa05QZbf5mMZxiSxPtYSmEJxOJE7tFCkoF_tXFMXkc3tTuzF1Ohs9QA6qjN5Rms_3dPd3V_OiEkhqIQoFW0PgZWy-VuxHt_jVI9q5muXjIxU8lJAzgBnhZlIjILqnNSRnETY3dY2Fol1cwtLht-r5CzFqw9FWcYJBvPA1ib_7pxYNRq9-yMM8XB0eeStxdvB-GMqOxGXQuvrKWamdcmCwSbo4dYxXiBAzqV6uwTIoSp44w2kpSMkQdiVoI6AoVLsHNf2Da-n6OiePG7fkJi8IVUR6S-r7lRtuVn-wpBNSJVPHtv1iSAWsNEeEwPRLcT71yv3gsBF9MQWbx_zDtP0FNajlQEPJGt-SsZqstxoJjOgXKxitUmHyDDegK7x_sB0Lw_AgUaD8Y102Cr4nulwIuPO4mxa2gI_ze-IxJ8JegG3vd__YK11merHfaBo-tfNvpmu2Mr6WArIaWxp2lJHwq74RyWJJOs1-o9IVWhdLYUgIclUZGC9gwxjDtzUiw7hfAK-BW0F0k7qlAYIDlRa5A9WVDNQfl7LqNGiSGrMGE-i7q7EuW5Vtc7YGy2MUoTbpiqc5McuWulFBsM_RIKyyZ1zSe10mC1xhAbc6I095IePfwhHdawsgS34ceCqzHOb9y066JYqFu6VbpccSAQlTkLcvMWxFud2ouHbw35PpciJEIdisdS8foRDTeBGUGRbhOnhcqZ0J4#%F0%9F%87%A9%F0%9F%87%AADE_363%7C514KB%2Fs%7CB007-260618%20%5B86df7ac445a2%5D",
+    "remarks": "🇩🇪DE_363|514KB/s|B007-260618 [86df7ac445a2]",
+    "country": "DE",
+    "delay": 182
+  },
+  {
+    "uri": "vless://ed41b50f-9269-433b-821f-8c76b73602d7@57.129.130.34:52014?security=tls&type=ws&path=%2F%40Marisa_kristifp%3Dchrome&host=ruu2rx-oycdrnsrzc.9uokolpk04vmg2ecqb8oys7.workers.dev&packetEncoding=xudp&sni=ruu2rx-oycdrnsrzc.9uokolpk04vmg2ecqb8oys7.workers.dev&fp=chrome#%F0%9F%87%AC%F0%9F%87%A7GB_56%7C295KB%2Fs%7CB004-260618%20%5B0d93145d7cdb%5D",
+    "remarks": "🇬🇧GB_56|295KB/s|B004-260618 [0d93145d7cdb]",
+    "country": "GB",
+    "delay": 208
+  },
+  {
+    "uri": "socks5://Tek2x6av:DJy1T0dt@144.225.47.8:42000#MX%20-%20zhuhai.uk",
+    "remarks": "MX - zhuhai.uk",
+    "country": "MX",
+    "delay": 211
+  },
+  {
+    "uri": "vless://7ce54bb3-d612-4aa7-be08-089d3c461d53@www.true.th:443?encryption=none&security=tls&sni=d1yxsk0zprgivr.cloudfront.net&fp=chrome&insecure=0&allowInsecure=0&type=ws&host=d1yxsk0zprgivr.cloudfront.net&path=%2F#%F0%9F%87%B9%F0%9F%87%ADTH%E6%B3%B0%E5%9C%8B%E4%B8%A8yoyapai.com",
+    "remarks": "🇹🇭TH泰國丨yoyapai.com",
+    "country": "TH",
+    "delay": 211
+  },
+  {
+    "uri": "vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.238:8443?security=tls&type=tcp&packetEncoding=xudp&sni=6b128932-v4.cervantes.org.uk&fp=chrome&flow=xtls-rprx-vision#%F0%9F%87%AA%F0%9F%87%AAEE_10%7C393KB%2Fs%7CB004-260618%20%5B7a561e49b9ab%5D",
+    "remarks": "🇪🇪EE_10|393KB/s|B004-260618 [7a561e49b9ab]",
+    "country": "",
+    "delay": 212
+  },
+  {
+    "uri": "vless://c18b978e-1c4e-415c-8bea-07942b563a64@152.114.195.163:8443?encryption=none&security=tls&type=ws&host=shuma.ccwu.cc&path=%2F&sni=shuma.ccwu.cc&fp=chrome#%F0%9F%87%AA%F0%9F%87%B8_ES_%E8%A5%BF%E7%8F%AD%E7%89%99",
+    "remarks": "🇪🇸_ES_西班牙",
+    "country": "ES",
+    "delay": 213
+  },
+  {
+    "uri": "vless://24916ad0-847d-4522-9e17-f4347dee57fd@43.174.195.1:443?encryption=none&security=tls&sni=kv.074167.xyz&type=ws&host=kv.074167.xyz&path=%2F#SG%E6%96%B0%E5%8A%A0%E5%9D%A1%28mibei77.com%20%E7%B1%B3%E8%B4%9D%E8%8A%82%E7%82%B9%E5%88%86%E4%BA%AB%29",
+    "remarks": "SG新加坡(mibei77.com 米贝节点分享)",
+    "country": "SG",
+    "delay": 248
+  },
+  {
+    "uri": "vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@104.17.139.193:2083?security=tls&type=ws&path=%2F&host=site.check-looks.space&packetEncoding=xudp&sni=site.check-looks.space&fp=chrome&encryption=none#%F0%9F%87%A9%F0%9F%87%AADE_184%7C311KB%2Fs%7CM003-260806%20%5Bc12a895794d6%5D",
+    "remarks": "🇩🇪DE_184|311KB/s|M003-260806 [c12a895794d6]",
+    "country": "DE",
+    "delay": 188
+  },
+  {
+    "uri": "vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.20.6.134:8080?security=none&type=ws&path=%2F&host=free.nadun.store&packetEncoding=xudp#%F0%9F%87%B8%F0%9F%87%ACSG_51%7C383KB%2Fs%7CM003-260806%20%5Bea84a2b93506%5D",
+    "remarks": "🇸🇬SG_51|383KB/s|M003-260806 [ea84a2b93506]",
+    "country": "SG",
+    "delay": 249
+  },
+  {
+    "uri": "vless://25b55b5a-e100-4b46-a77d-7ce4af6fb721@187.55.160.9:443?security=tls&type=grpc&mode=gun&serviceName=lqf494l6wg00q71y&packetEncoding=xudp&sni=alder-fen.cdn.cachefleet.com&fp=qq&encryption=none#%F0%9F%87%B3%F0%9F%87%B1NL_130%7C520KB%2Fs%7CM003-260806%20%5B0cdfe418b045%5D",
+    "remarks": "🇳🇱NL_130|520KB/s|M003-260806 [0cdfe418b045]",
+    "country": "NL",
+    "delay": 217
+  },
+  {
+    "uri": "socks://REp5MVQwZHQ6c1puRDhHVHo%3D@144.225.47.68:42000#%F0%9F%87%B2%F0%9F%87%BDMX_6%7C736KB%2Fs%7CK001-260618%20%5B8d3a41203416%5D",
+    "remarks": "🇲🇽MX_6|736KB/s|K001-260618 [8d3a41203416]",
+    "country": "MX",
+    "delay": 219
+  },
+  {
+    "uri": "vless://30e52776-55ac-3cb4-8d36-e2910f07e2c3@104.27.0.121:443?encryption=none&security=tls&sni=b33ec4a1s226.fuhuovps.xyz&fp=ios&alpn=h2%2Chttp%2F1.1&insecure=0&allowInsecure=0&type=xhttp&host=b33ec4a1s226.fuhuovps.xyz&path=e0d9cd6ea04ecda957b4ca0869e038af#%F0%9F%87%BB%F0%9F%87%B3VN%E8%B6%8A%E5%8D%97%E4%B8%A8yoyapai.com",
+    "remarks": "🇻🇳VN越南丨yoyapai.com",
+    "country": "VN",
+    "delay": 222
+  },
+  {
+    "uri": "socks5://Tek2x6av:DJy1T0dt@144.225.47.82:42000#MX%20-%20zhuhai.uk%2002",
+    "remarks": "MX - zhuhai.uk 02",
+    "country": "MX",
+    "delay": 223
+  },
+  {
+    "uri": "hysteria2://dongtaiwang.com@[2001:bc8:32d7:17b::5]:22000?security=tls&sni=www.microsoft.com&insecure=1#%F0%9F%87%AB%F0%9F%87%B7_FR_%E6%B3%95%E5%9B%BD_IPV6%20(2)",
+    "remarks": "🇫🇷_FR_法国_IPV6 (2)",
+    "country": "FR",
+    "delay": 224
+  },
+  {
+    "uri": "vless://bf14dc50-e9f2-49fd-8642-620446edeafb@185.175.58.196:443?security=tls&type=ws&path=%2F&host=v5-4b5.pages.dev&packetEncoding=xudp&sni=v5-4b5.pages.dev&fp=chrome#%F0%9F%87%A6%F0%9F%87%B9AT_6%7C323KB%2Fs%7CM003-260806%20%5B63475a47898f%5D",
+    "remarks": "🇦🇹AT_6|323KB/s|M003-260806 [63475a47898f]",
+    "country": "AT",
+    "delay": 224
+  },
+  {
+    "uri": "vless://2a30e0a3-ec32-4524-b928-5a0d44da3b1e@pl1.efv.me:443?encryption=none&security=tls&sni=pl1.efv.me&fp=firefox&type=xhttp&path=%2Fapi%2Fv2%2Fupload%2F498aee2dc35eba90cf437ae8&mode=stream-one#RU%E4%BF%84%E7%BD%97%E6%96%AF%28mibei77.com%20%E7%B1%B3%E8%B4%9D%E8%8A%82%E7%82%B9%E5%88%86%E4%BA%AB%29",
+    "remarks": "RU俄罗斯(mibei77.com 米贝节点分享)",
+    "country": "RU",
+    "delay": 225
+  },
+  {
+    "uri": "socks://VUJYaWNoMEs6VnZVQUZpMkU%3D@72.57.228.30:62000#%F0%9F%87%B2%F0%9F%87%BDMX_2%7C753KB%2Fs%7CK001-260618%20%5B2a8655b3a148%5D",
+    "remarks": "🇲🇽MX_2|753KB/s|K001-260618 [2a8655b3a148]",
+    "country": "MX",
+    "delay": 225
+  },
+  {
+    "uri": "vless://92e8d9dc-8e3b-4f81-a278-d18c6bf1b962@147.90.14.132:443?encryption=none&security=tls&sni=app-base-njw3ky.pages.dev&fp=chrome&alpn=http%2F1.1&type=ws&host=app-base-njw3ky.pages.dev&path=%2Fws%3Fip%3D147.90.14.132%3A443#%E5%BE%B7%E5%9B%BD%28yudou99.com%20%E7%8E%89%E8%B1%86%E5%88%86%E4%BA%AB%29",
+    "remarks": "德国(yudou99.com 玉豆分享)",
+    "country": "",
+    "delay": 225
+  },
+  {
+    "uri": "socks://c29ja3M6cExCZ1oybU9XRG9wdlRJNkNVV3U1WmtJ@2.26.204.46:31003#%F0%9F%87%AD%F0%9F%87%B0HK_79%7C378KB%2Fs%7CK001-260618%20%5Bcb9e8c4be39e%5D",
+    "remarks": "🇭🇰HK_79|378KB/s|K001-260618 [cb9e8c4be39e]",
+    "country": "HK",
+    "delay": 306
+  },
+  {
+    "uri": "vless://08c66d85-3958-48f7-9292-b09585e21774@5.178.109.69:443?security=reality&type=tcp&packetEncoding=xudp&sni=www.tetrapak.com&fp=firefox&flow=xtls-rprx-vision&sid=af6daddea82034a1&pbk=6AIyGxXjBSWg9T4VTfneMZWgZjQrPVY6u9SdAHyouUw#%F0%9F%87%B8%F0%9F%87%AASE_8%7C445KB%2Fs%7CM003-260806%20%5B6b4e2168b9b8%5D",
+    "remarks": "🇸🇪SE_8|445KB/s|M003-260806 [6b4e2168b9b8]",
+    "country": "SE",
+    "delay": 227
+  },
+  {
+    "uri": "vless://453ef2b3-5348-4214-8aed-4d684635b1fc@82.24.145.158:443?security=reality&type=xhttp&path=%2Fc2ebbdd6f634&packetEncoding=xudp&sni=ad70fbx.nl4.garnetvale.icu&fp=firefox&sid=eaf16e75feabc584&pbk=_nAced6S7uyPz0sjigvwEmN7CsYvJMOsumtBnqldEC8&mode=auto#%F0%9F%87%B3%F0%9F%87%B1NL_238%7C362KB%2Fs%7CM003-260806%20%5B5fdf2254d9f7%5D",
+    "remarks": "🇳🇱NL_238|362KB/s|M003-260806 [5fdf2254d9f7]",
+    "country": "NL",
+    "delay": 230
+  },
+  {
+    "uri": "vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@104.17.138.33:2083?security=tls&type=ws&path=%2F&host=site.check-looks.space&packetEncoding=xudp&sni=site.check-looks.space&fp=chrome&encryption=none#%F0%9F%87%A9%F0%9F%87%AADE_97%7C265KB%2Fs%7CM003-260806%20%5B9253278e7bf1%5D",
+    "remarks": "🇩🇪DE_97|265KB/s|M003-260806 [9253278e7bf1]",
+    "country": "DE",
+    "delay": 206
+  },
+  {
+    "uri": "socks://dXNlckxSZ0s6S3NQQXhaR24%3D@94.194.166.52:42000#%F0%9F%87%B2%F0%9F%87%BDMX_1%7C646KB%2Fs%7CB007-260618%20%5B028d81cde1eb%5D",
+    "remarks": "🇲🇽MX_1|646KB/s|B007-260618 [028d81cde1eb]",
+    "country": "MX",
+    "delay": 233
+  },
+  {
+    "uri": "vless://5744e593-1cc8-48fa-b8ca-57cd494fe35b@172.67.156.116:2052?security=none&type=ws&path=%2Frain1226&host=eu02.123450908.xyz&packetEncoding=xudp#%F0%9F%87%A9%F0%9F%87%AADE_142%7C369KB%2Fs%7CB004-260618%20%5B0e29cdeef321%5D",
+    "remarks": "🇩🇪DE_142|369KB/s|B004-260618 [0e29cdeef321]",
+    "country": "DE",
+    "delay": 212
+  },
+  {
+    "uri": "vless://5d7b401c-78fa-4254-872e-6d42bf7e75ec@38.213.228.141:443?security=tls&type=ws&path=%2F%252Fgo.php%252Fproducts&host=v1n3.11676767.xyz&packetEncoding=xudp&sni=v1n3.11676767.xyz&fp=chrome#%F0%9F%87%B2%F0%9F%87%BDMX_3%7C767KB%2Fs%7CM003-260806%20%5B155581a14d29%5D",
+    "remarks": "🇲🇽MX_3|767KB/s|M003-260806 [155581a14d29]",
+    "country": "MX",
+    "delay": 238
+  },
+  {
+    "uri": "socks://REp5MVQwZHQ6c1puRDhHVHo%3D@144.225.47.158:42000#%F0%9F%87%B2%F0%9F%87%BDMX_4%7C832KB%2Fs%7CK001-260618%20%5B937bcf980c2e%5D",
+    "remarks": "🇲🇽MX_4|832KB/s|K001-260618 [937bcf980c2e]",
+    "country": "MX",
+    "delay": 239
+  },
+  {
+    "uri": "vless://fda89998-7e9a-4494-857a-cd0d00661b58@91.196.163.185:443?encryption=none&security=tls&sni=uk1.connectsuite.org&fp=firefox&type=ws&host=uk1.connectsuite.org&path=%2Fcdn-cgi%2Fws&insecure=0#%F0%9F%87%BA%F0%9F%87%A6_UA_%E4%B9%8C%E5%85%8B%E5%85%B0_IPV4",
+    "remarks": "🇺🇦_UA_乌克兰_IPV4",
+    "country": "UA",
+    "delay": 241
+  },
+  {
+    "uri": "vless://d38d200c-aad4-40f9-87b1-dac1c373d593@5.75.195.83:56879?security=tls&type=ws&path=%2F%40Marisa_kristi&host=3tmj2egtm-fno.49bnithzk8vphybv36d1z1xkzfvogt2m6.workers.dev&packetEncoding=xudp&sni=3tmj2egtm-fno.49bnithzk8vphybv36d1z1xkzfvogt2m6.workers.dev&fp=chrome#%F0%9F%87%AB%F0%9F%87%B7FR_95%7C366KB%2Fs%7CM003-260806%20%5B130cdabb5015%5D",
+    "remarks": "🇫🇷FR_95|366KB/s|M003-260806 [130cdabb5015]",
+    "country": "FR",
+    "delay": 241
+  },
+  {
+    "uri": "anytls://66a215f0-173b-4d85-9951-fad8140f3c5c@tw.85s.me:443?security=tls&type=tcp&packetEncoding=none&allowInsecure=1&sni=127.0.0.1&insecure=1&udp=1&username=66a215f0-173b-4d85-9951-fad8140f3c5c&disable_sni=true#%F0%9F%87%AD%F0%9F%87%B0HK_7%7C550KB%2Fs%20%5B1f8ae1aeba33%5D",
+    "remarks": "🇭🇰HK_7|550KB/s [1f8ae1aeba33]",
+    "country": "HK",
+    "delay": 322
+  },
+  {
+    "uri": "vless://711b6476-63fc-4f01-b4e0-d44e17d79383@80.240.18.227:10051?security=tls&type=ws&path=%2F%40Marisa_kristi&host=o-85ley6knn8ut.6nvkygqh144t7xtdyvh0y3o4gzo3ujhnk8n.workers.dev&packetEncoding=xudp&sni=o-85ley6knn8ut.6nvkygqh144t7xtdyvh0y3o4gzo3ujhnk8n.workers.dev&fp=ios#%F0%9F%87%A9%F0%9F%87%AADE_10%7C374KB%2Fs%7CM003-260806%20%5B29555eafeb25%5D",
+    "remarks": "🇩🇪DE_10|374KB/s|M003-260806 [29555eafeb25]",
+    "country": "DE",
+    "delay": 217
+  },
+  {
+    "uri": "vless://7c74b0e4-f132-5583-4692-622a7d6b71a4@88.218.44.4:993?encryption=none&flow=xtls-rprx-vision&security=reality&sni=dl.google.com&fp=chrome&pbk=Rt2wltCWOxIroFggNWMudZDBJXls8DsF4icaWqxKDk8&type=tcp&headerType=none&host=dl.google.com#%F0%9F%87%AC%F0%9F%87%B7%20%E5%B8%8C%E8%85%8A%E4%B8%A8yoyapai.com",
+    "remarks": "🇬🇷 希腊丨yoyapai.com",
+    "country": "",
+    "delay": 243
+  },
+  {
+    "uri": "socks://VUJYaWNoMEs6VnZVQUZpMkU%3D@72.57.228.87:62000#%F0%9F%87%B2%F0%9F%87%BDMX_4%7C813KB%2Fs%7CK001-260618%20%5B0f25484d5764%5D",
+    "remarks": "🇲🇽MX_4|813KB/s|K001-260618 [0f25484d5764]",
+    "country": "MX",
+    "delay": 246
+  },
+  {
+    "uri": "vless://51a0af77-a60c-4d9b-81a4-f50e1b38d90b@195.123.210.147:443?security=tls&type=ws&path=%2F&host=vf3uymn6bu20313tqlfvws58mnqrhxxi.pages.dev&packetEncoding=xudp&sni=vf3uymn6bu20313tqlfvws58mnqrhxxi.pages.dev&fp=chrome#%F0%9F%87%A6%F0%9F%87%B9AT_31%7C327KB%2Fs%7CM003-260806%20%5Be760ab2f4c66%5D",
+    "remarks": "🇦🇹AT_31|327KB/s|M003-260806 [e760ab2f4c66]",
+    "country": "AT",
+    "delay": 246
+  },
+  {
+    "uri": "vless://7ce54bb3-d612-4aa7-be08-089d3c461d53@3.170.185.91:443?encryption=none&security=tls&sni=d1yxsk0zprgivr.cloudfront.net&fp=chrome&insecure=0&allowInsecure=0&type=ws&host=d1yxsk0zprgivr.cloudfront.net&path=%2F#%F0%9F%87%B9%F0%9F%87%AD%E6%B3%B0%E5%9B%BD%E4%B8%A8yoyapai.com",
+    "remarks": "🇹🇭泰国丨yoyapai.com",
+    "country": "TH",
+    "delay": 247
+  },
+  {
+    "uri": "anytls://66a215f0-173b-4d85-9951-fad8140f3c5c@hkat.85s.me:443?security=tls&type=tcp&packetEncoding=none&sni=127.0.0.1&udp=1&username=66a215f0-173b-4d85-9951-fad8140f3c5c&disable_sni=true#%F0%9F%87%AD%F0%9F%87%B0HK_8%7C525KB%2Fs%20%5B8871b626db47%5D",
+    "remarks": "🇭🇰HK_8|525KB/s [8871b626db47]",
+    "country": "HK",
+    "delay": 327
+  },
+  {
+    "uri": "vless://5744e593-1cc8-48fa-b8ca-57cd494fe35b@104.21.0.1:2052?security=none&type=ws&path=%2Frain1226&host=eu02.123450908.xyz&packetEncoding=xudp&sni=eu02.123450908.xyz#%F0%9F%87%A9%F0%9F%87%AADE_273%7C437KB%2Fs%7CB004-260618%20%5B4227c13a6a40%5D",
+    "remarks": "🇩🇪DE_273|437KB/s|B004-260618 [4227c13a6a40]",
+    "country": "DE",
+    "delay": 222
+  },
+  {
+    "uri": "vless://f4e6476f-40d0-40cb-841f-cc2f6909ff20@104.21.23.72:8880?encryption=none&security=none&type=ws&host=calm-haze-d105.21-7cd.workers.dev&path=%2Fpyip%3DProxyIP.SG.CMLiussss.net#%F0%9F%87%A8%F0%9F%87%A6CA%E5%8A%A0%E6%8B%BF%E5%A4%A7%E4%B8%A8yoyapai.com",
+    "remarks": "🇨🇦CA加拿大丨yoyapai.com",
+    "country": "CA",
+    "delay": 238
+  },
+  {
+    "uri": "vless://da46ec1f-84ad-4470-866f-010b58357b19@188.34.142.174:444?security=tls&type=ws&path=%2F%40Marisa_kristi&host=9-7u3b6e.wzkija0v0du4yhk6jfyfafml3nh22kne.workers.dev&packetEncoding=xudp&sni=9-7u3b6e.wzkija0v0du4yhk6jfyfafml3nh22kne.workers.dev&fp=chrome#%F0%9F%87%A9%F0%9F%87%AADE_61%7C373KB%2Fs%7CM003-260806%20%5Bb33251b8f1ed%5D",
+    "remarks": "🇩🇪DE_61|373KB/s|M003-260806 [b33251b8f1ed]",
+    "country": "DE",
+    "delay": 223
+  },
+  {
+    "uri": "https://198.44.157.27:9443?allowInsecure=1#CA%20-%20zhuhai.uk",
+    "remarks": "CA - zhuhai.uk",
+    "country": "CA",
+    "delay": 239
+  },
+  {
+    "uri": "vless://4d10c997-4781-4cd9-82c3-15453523e12c@104.26.2.173:443?encryption=none&security=tls&sni=support.zoom.us.yxls.eu.cc&fp=chrome&insecure=0&allowInsecure=0&type=ws&host=support.zoom.us.yxls.eu.cc&path=%2Fsg-melbi#%F0%9F%87%A8%F0%9F%87%A6CA%E5%8A%A0%E6%8B%BF%E5%A4%A7%E4%B8%A8yoyapai.com",
+    "remarks": "🇨🇦CA加拿大丨yoyapai.com",
+    "country": "CA",
+    "delay": 239
+  },
+  {
+    "uri": "vless://5d7b401c-78fa-4254-872e-6d42bf7e75ec@209.97.163.209:443?security=tls&type=ws&path=%2F%252Fpicture%252Flessons&host=v1n3.11676767.xyz&packetEncoding=xudp&sni=v1n3.11676767.xyz&fp=chrome#%F0%9F%87%B8%F0%9F%87%ACSG_167%7C256KB%2Fs%7CM003-260806%20%5B350686fcd0c9%5D",
+    "remarks": "🇸🇬SG_167|256KB/s|M003-260806 [350686fcd0c9]",
+    "country": "SG",
+    "delay": 284
+  },
+  {
+    "uri": "vless://5744e593-1cc8-48fa-b8ca-57cd494fe35b@eu02.123450908.xyz:2052?security=none&type=ws&path=%2Frain1226&host=eu02.123450908.xyz&packetEncoding=xudp&sni=eu02.123450908.xyz#%F0%9F%87%A9%F0%9F%87%AADE_438%7C270KB%2Fs%7CM003-260806%20%5Be0576a8fa8ed%5D",
+    "remarks": "🇩🇪DE_438|270KB/s|M003-260806 [e0576a8fa8ed]",
+    "country": "DE",
+    "delay": 226
+  },
+  {
+    "uri": "socks://S1VzNHhSWGQ6NDgwdzBZeTQ%3D@221.133.22.195:62000#%F0%9F%87%BB%F0%9F%87%B3VN_3%7C294KB%2Fs%7CR002-260618%20%5Bfb27bdde263e%5D",
+    "remarks": "🇻🇳VN_3|294KB/s|R002-260618 [fb27bdde263e]",
+    "country": "VN",
+    "delay": 252
+  },
+  {
+    "uri": "vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@104.26.14.111:2083?security=tls&type=ws&path=%2F&host=site.check-looks.space&packetEncoding=xudp&sni=site.check-looks.space&fp=chrome#%F0%9F%87%A9%F0%9F%87%AADE_143%7C313KB%2Fs%7CB004-260618%20%5B5d54204fa762%5D",
+    "remarks": "🇩🇪DE_143|313KB/s|B004-260618 [5d54204fa762]",
+    "country": "DE",
+    "delay": 228
+  },
+  {
+    "uri": "vless://5744e593-1cc8-48fa-b8ca-57cd494fe35b@172.67.146.84:2052?security=none&type=ws&path=%2Frain1226&host=eu02.123450908.xyz&packetEncoding=xudp&encryption=none#%F0%9F%87%A9%F0%9F%87%AADE_362%7C408KB%2Fs%7CB004-260618%20%5Bd5a11ca1d3a0%5D",
+    "remarks": "🇩🇪DE_362|408KB/s|B004-260618 [d5a11ca1d3a0]",
+    "country": "DE",
+    "delay": 229
+  },
+  {
+    "uri": "vless://13a35482-25e7-4939-831f-4fb3b70c493a@159.195.248.130:443?encryption=none&security=tls&sni=tvvtvtv.pages.dev&fp=chrome&type=ws&host=tvvtvtv.pages.dev&path=%2F#%E5%BE%B7%E5%9B%BD%28yudou99.com%20%E7%8E%89%E8%B1%86%E5%88%86%E4%BA%AB%29",
+    "remarks": "德国(yudou99.com 玉豆分享)",
+    "country": "",
+    "delay": 254
+  },
+  {
+    "uri": "hysteria2://dongtaiwang.com@[2001:bc8:32d7:17b::4]:22000?security=tls&sni=www.microsoft.com&insecure=1#%F0%9F%87%AB%F0%9F%87%B7_FR_%E6%B3%95%E5%9B%BD_IPV6%20(5)",
+    "remarks": "🇫🇷_FR_法国_IPV6 (5)",
+    "country": "FR",
+    "delay": 256
+  },
+  {
+    "uri": "vless://4859c235-2530-4062-9a0b-ea859cbbf861@193.180.211.92:8443?encryption=none&security=tls&sni=1.proxy2.us.ci.&fp=ios&alpn=h3%2Ch2%2Chttp%2F1.1&type=ws&host=1.proxy2.us.ci.&path=%2F%3Fed%3D2560#%E7%91%9E%E5%85%B8%28mibei77.com%20%E7%B1%B3%E8%B4%9D%E8%8A%82%E7%82%B9%E5%88%86%E4%BA%AB%29",
+    "remarks": "瑞典(mibei77.com 米贝节点分享)",
+    "country": "",
+    "delay": 258
+  },
+  {
+    "uri": "vless://5744e593-1cc8-48fa-b8ca-57cd494fe35b@104.24.0.1:2052?security=none&type=ws&path=%2Frain1226&host=eu02.123450908.xyz&packetEncoding=xudp#%F0%9F%87%A9%F0%9F%87%AADE_276%7C409KB%2Fs%7CB004-260618%20%5B71359d689379%5D",
+    "remarks": "🇩🇪DE_276|409KB/s|B004-260618 [71359d689379]",
+    "country": "DE",
+    "delay": 234
+  },
+  {
+    "uri": "vless://667016ca-f02e-4b5f-bfc3-3d8ed81e9bec@base.hosamobenl.co.uk:443?encryption=none&security=tls&sni=base.hosamobenl.co.uk&fp=chrome&alpn=http%2F1.1&insecure=0&allowInsecure=0&type=tcp&headerType=none#%F0%9F%87%A9%F0%9F%87%AADE%E5%BE%B7%E5%9B%BD%E4%B8%A8yoyapai.com",
+    "remarks": "🇩🇪DE德国丨yoyapai.com",
+    "country": "DE",
+    "delay": 235
+  },
+  {
+    "uri": "vless://7c74b0e4-f132-5583-4692-622a7d6b71a4@88.218.44.4:443?encryption=none&security=reality&sni=dl.google.com&fp=chrome&pbk=Rt2wltCWOxIroFggNWMudZDBJXls8DsF4icaWqxKDk8&type=xhttp&path=%2F&mode=auto#%F0%9F%87%A9%F0%9F%87%AA%E5%BE%B7%E5%9C%8B%E4%B8%A8yoyapai.com",
+    "remarks": "🇩🇪德國丨yoyapai.com",
+    "country": "DE",
+    "delay": 238
+  },
+  {
+    "uri": "vless://43875cea-4940-4e9c-8362-b3858171968f@143.246.202.102:8010?security=tls&type=xhttp&path=%2Fxh&host=ch2.skskks.top&packetEncoding=xudp&alpn=h2&sni=ch2.skskks.top&fp=chrome&mode=auto&encryption=none#%F0%9F%87%A8%F0%9F%87%ADCH_16%7C415KB%2Fs%7CB007-260618%20%5B1c39339f6ab6%5D",
+    "remarks": "🇨🇭CH_16|415KB/s|B007-260618 [1c39339f6ab6]",
+    "country": "CH",
+    "delay": 263
+  },
+  {
+    "uri": "vless://50414e45-4c5f-5a45-5553-02f655f579ee@104.24.181.93:8443?security=tls&type=ws&path=%2Fstream%2FPANEL_ZEUS%2F02f655f579ee&host=swzwi9e2ucjs.ofkqzf-g24wjgkhd31.workers.dev&packetEncoding=xudp&sni=swzwi9e2ucjs.ofkqzf-g24wjgkhd31.workers.dev&fp=ios#%F0%9F%87%A9%F0%9F%87%AADE_65%7C466KB%2Fs%7CM003-260806%20%5Ba33c6aca16e0%5D",
+    "remarks": "🇩🇪DE_65|466KB/s|M003-260806 [a33c6aca16e0]",
+    "country": "DE",
+    "delay": 238
+  },
+  {
+    "uri": "socks://REp5MVQwZHQ6c1puRDhHVHo%3D@144.225.47.106:42000#%F0%9F%87%B2%F0%9F%87%BDMX_3%7C512KB%2Fs%7CK001-260618%20%5B17e6735e2dc7%5D",
+    "remarks": "🇲🇽MX_3|512KB/s|K001-260618 [17e6735e2dc7]",
+    "country": "MX",
+    "delay": 264
+  },
+  {
+    "uri": "socks://a3M4NzgzMjM2YzU5NzotRDNzMEdSZmhZY2Q5WjR2YUJ5MDRpbmE%3D@87.83.236.186:62000#%F0%9F%87%B9%F0%9F%87%ADTH_10%7C270KB%2Fs%7CR002-260618%20%5B1db323e5be95%5D",
+    "remarks": "🇹🇭TH_10|270KB/s|R002-260618 [1db323e5be95]",
+    "country": "TH",
+    "delay": 264
+  },
+  {
+    "uri": "vless://81e09a82-fe8d-4393-aefb-747322b20795@104.21.88.174:2052?encryption=none&security=none&type=httpupgrade&host=nexo.xelviro.ir&path=%2Fwss#%F0%9F%87%A8%F0%9F%87%A6%E5%8A%A0%E6%8B%BF%E5%A4%A7%E4%B8%A8yoyapai.com",
+    "remarks": "🇨🇦加拿大丨yoyapai.com",
+    "country": "CA",
+    "delay": 255
+  },
+  {
+    "uri": "vless://96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50@196.240.7.2:443?security=tls&type=xhttp&packetEncoding=xudp&alpn=h2&sni=96c7d0b7.ferrin.uk&fp=chrome#%F0%9F%87%B3%F0%9F%87%B1NL_256%7C445KB%2Fs%7CB004-260618%20%5B1fe7835eb4a8%5D",
+    "remarks": "🇳🇱NL_256|445KB/s|B004-260618 [1fe7835eb4a8]",
+    "country": "NL",
+    "delay": 265
+  },
+  {
+    "uri": "socks5://ks878449260d:YlRoWvE0dL_cUqS94wPeKnA4@87.84.49.206:62000#TH%20-%20zhuhai.uk",
+    "remarks": "TH - zhuhai.uk",
+    "country": "TH",
+    "delay": 266
+  },
+  {
+    "uri": "socks://a3M4Nzg0NDkyNjBkOllsUm9XdkUwZExfY1VxUzk0d1BlS25BNA@87.84.49.140:62000#SG%E6%96%B0%E5%8A%A0%E5%9D%A1%28mibei77.com%20%E7%B1%B3%E8%B4%9D%E8%8A%82%E7%82%B9%E5%88%86%E4%BA%AB%29",
+    "remarks": "SG新加坡(mibei77.com 米贝节点分享)",
+    "country": "SG",
+    "delay": 302
+  },
+  {
+    "uri": "vless://a44e64bc-72fb-41e6-97ac-54ab1b97d7b9@es1.efv.me:443?security=tls&type=xhttp&path=%2Fapi%2Fv2%2Fupload%2F3fbb8f8682ada65ff65a0ae3&host=es1.efv.me&packetEncoding=xudp&sni=es1.efv.me&fp=chrome&mode=stream-one&encryption=none#%F0%9F%87%AA%F0%9F%87%B8ES_9%7C524KB%2Fs%7CM003-260806%20%5B44897de644e3%5D",
+    "remarks": "🇪🇸ES_9|524KB/s|M003-260806 [44897de644e3]",
+    "country": "ES",
+    "delay": 267
+  },
+  {
+    "uri": "vless://1921f41b-3860-4a73-93c1-2d89e7b44b0b@164.5.225.144:443?security=reality&type=tcp&packetEncoding=none&sni=55661dt.nl9.hopnode.icu&fp=chrome&sid=e1fe01eaac657173&pbk=9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY#NL%20-%20zhuhai.uk%2002",
+    "remarks": "NL - zhuhai.uk 02",
+    "country": "NL",
+    "delay": 268
+  },
+  {
+    "uri": "vless://a5bb02b7-0a54-44dc-af05-dc2633d5abd4@frfx.pafaktalaei.ir:443?encryption=none&security=tls&sni=frfx.pafaktalaei.ir&fp=ios&alpn=h2&insecure=0&allowInsecure=0&type=xhttp&host=frfx.pafaktalaei.ir&path=%2Fconnect-v1&mode=auto&extra=%7B%22scMaxEachPostBytes%22%3A%2B1000000%2C%2B%22scMaxConcurrentPosts%22%3A%2B100%2C%2B%22scMinPostsIntervalMs%22%3A%2B30%2C%2B%22xPaddingBytes%22%3A%2B%22100-1000%22%2C%2B%22noGRPCHeader%22%3A%2Bfalse%7D#%F0%9F%87%AB%F0%9F%87%AEFI%E8%8A%AC%E5%85%B0%E4%B8%A8yoyapai.com",
+    "remarks": "🇫🇮FI芬兰丨yoyapai.com",
+    "country": "FI",
+    "delay": 271
+  },
+  {
+    "uri": "vless://5744e593-1cc8-48fa-b8ca-57cd494fe35b@172.67.118.45:2052?security=none&type=ws&path=%2Frain1226&host=eu02.123450908.xyz&packetEncoding=xudp#%F0%9F%87%A9%F0%9F%87%AADE_176%7C356KB%2Fs%7CM003-260806%20%5B0f7b1527d329%5D",
+    "remarks": "🇩🇪DE_176|356KB/s|M003-260806 [0f7b1527d329]",
+    "country": "DE",
+    "delay": 247
+  },
+  {
+    "uri": "vless://0aee6f21-b9cc-47e4-a447-c83d0976d57c@167.17.33.127:49448?security=reality&type=tcp&headerType=http&path=%2F&host=technolife.com&packetEncoding=xudp&sni=www.cloudflare.com&fp=chrome&sid=896ca4&pbk=NfFW9fJiDRgE8y9wzlkW1YiSu8zc-cG6h04o6UBdUkY#%F0%9F%87%B3%F0%9F%87%B1NL_106%7C390KB%2Fs%7CM003-260806%20%5Bcf4c46d5bcba%5D",
+    "remarks": "🇳🇱NL_106|390KB/s|M003-260806 [cf4c46d5bcba]",
+    "country": "NL",
+    "delay": 273
+  },
+  {
+    "uri": "vless://2f35965a-9a9b-45fd-ba32-987296dfb6be@89.35.14.34:443?encryption=none&security=reality&sni=md5.univesalsrv.com&fp=firefox&pbk=99MRki6b93wC-hhDHe9yq3IXE3KtPGw4RkFAnpI-8gg&sid=aa9884f2982b7d3c&type=grpc&authority=&serviceName=app.v1.PushService&mode=gun#%F0%9F%87%B2%F0%9F%87%A9MD%E6%91%A9%E5%B0%94%E5%A4%9A%E7%93%A6%E4%B8%A8yoyapai.com",
+    "remarks": "🇲🇩MD摩尔多瓦丨yoyapai.com",
+    "country": "",
+    "delay": 275
+  },
+  {
+    "uri": "vless://c5694dc5-39fd-4a92-8430-3837baa522a3@45.95.96.236:443?encryption=none&security=tls&type=tcp&sni=gesmankos.sadiepinki.com&flow=xtls-rprx-vision&fp=firefox&pbk=rCkSHJ7goy7ZvSlau4LfXF-QLloOJMNeMxpeeQtwtVs&sid=4fa44664f6a566d3#%F0%9F%87%A9%F0%9F%87%AA_DE_%E5%BE%B7%E5%9B%BD",
+    "remarks": "🇩🇪_DE_德国",
+    "country": "DE",
+    "delay": 251
+  },
+  {
+    "uri": "vless://5c192fd7-ef98-4112-a20c-129108fcd7e9@217.60.193.1:443?encryption=none&security=tls&sni=ddc-akn.astralweb.tech&fp=firefox&insecure=0&allowInsecure=0&type=tcp&headerType=none#%F0%9F%87%AE%F0%9F%87%B7_IR%E4%BC%8A%E6%9C%97%E4%B8%A8yoyapai.com",
+    "remarks": "🇮🇷_IR伊朗丨yoyapai.com",
+    "country": "",
+    "delay": 278
+  },
+  {
+    "uri": "vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.244:8443?security=tls&type=tcp&packetEncoding=xudp&sni=6b128932-v4.cervantes.org.uk&fp=chrome&flow=xtls-rprx-vision&encryption=none#%F0%9F%87%AA%F0%9F%87%AAEE_7%7C415KB%2Fs%7CB004-260618%20%5B0f9aef44c9cc%5D",
+    "remarks": "🇪🇪EE_7|415KB/s|B004-260618 [0f9aef44c9cc]",
+    "country": "",
+    "delay": 278
+  },
+  {
+    "uri": "anytls://66a215f0-173b-4d85-9951-fad8140f3c5c@hkat2.85s.me:443?security=tls&type=tcp&packetEncoding=none&allowInsecure=1&sni=127.0.0.1&insecure=1&udp=1&username=66a215f0-173b-4d85-9951-fad8140f3c5c&disable_sni=true#%F0%9F%87%AD%F0%9F%87%B0HK_6%7C522KB%2Fs%20%5B1460208ebf61%5D",
+    "remarks": "🇭🇰HK_6|522KB/s [1460208ebf61]",
+    "country": "HK",
+    "delay": 359
+  },
+  {
+    "uri": "vless://110bbb92-bdb1-4970-8989-7b2c6e5a1762@159.194.229.179:443?security=reality&type=tcp&packetEncoding=xudp&sni=static.rutube.ru&fp=firefox&flow=xtls-rprx-vision&sid=00000000&pbk=zTH3m7h5RrVagZ5WnwEEoJIpFhHFW0bcKKf68h7eMno#%F0%9F%87%B7%F0%9F%87%BARU_1%7C345KB%2Fs%7CA004-260618%20%5B366e70a94cef%5D",
+    "remarks": "🇷🇺RU_1|345KB/s|A004-260618 [366e70a94cef]",
+    "country": "RU",
+    "delay": 280
+  },
+  {
+    "uri": "https://null:null@158.173.154.5:9002?sni=158.173.154.5&allowInsecure=1#DE%20-%20zhuhai.uk%2004",
+    "remarks": "DE - zhuhai.uk 04",
+    "country": "DE",
+    "delay": 256
+  },
+  {
+    "uri": "anytls://0324fbc29561@5641sdds.df6h451rh.xin:443?insecure=1&sni=images.ctfassets.net&fp=chrome&security=tls#%F0%9F%87%AD%F0%9F%87%B0_HK_%E9%A6%99%E6%B8%AF_IPV4",
+    "remarks": "🇭🇰_HK_香港_IPV4",
+    "country": "HK",
+    "delay": 361
+  },
+  {
+    "uri": "vless://9be9e1e4-d1fc-4423-b22d-cd07a4381acb@45.147.250.39:443?encryption=none&security=tls&sni=cj1-e06.pages.dev&fp=chrome&type=ws&host=cj1-e06.pages.dev&path=%2F%3Fed%3D2560fp%3Drandom#KR%E9%9F%A9%E5%9B%BD%28mibei77.com%20%E7%B1%B3%E8%B4%9D%E8%8A%82%E7%82%B9%E5%88%86%E4%BA%AB%29",
+    "remarks": "KR韩国(mibei77.com 米贝节点分享)",
+    "country": "KR",
+    "delay": 301
+  },
+  {
+    "uri": "socks://eTJzdFRRbmY6d2oyc052RHU@45.201.36.125:62000#%E4%B9%8C%E5%85%8B%E5%85%B0%28mibei77.com%20%E7%B1%B3%E8%B4%9D%E8%8A%82%E7%82%B9%E5%88%86%E4%BA%AB%29",
+    "remarks": "乌克兰(mibei77.com 米贝节点分享)",
+    "country": "",
+    "delay": 283
+  },
+  {
+    "uri": "socks://a3M4NzgzMjM2YzU5NzotRDNzMEdSZmhZY2Q5WjR2YUJ5MDRpbmE%3D@87.83.236.160:62000#%F0%9F%87%B9%F0%9F%87%ADTH_14%7C285KB%2Fs%7CR002-260618%20%5B7f8036484009%5D",
+    "remarks": "🇹🇭TH_14|285KB/s|R002-260618 [7f8036484009]",
+    "country": "TH",
+    "delay": 286
+  },
+  {
+    "uri": "vless://a1de0630-5786-48a0-84f6-dc6f2de10d6d@213.111.177.107:443?security=tls&type=ws&path=%2Ffp%3Dchrome&host=vlso5.1d.mom&packetEncoding=xudp&sni=vlso5.1d.mom&fp=chrome#%F0%9F%87%A8%F0%9F%87%BECY_1%7C288KB%2Fs%7CM003-260806%20%5B57a8eab52faa%5D",
+    "remarks": "🇨🇾CY_1|288KB/s|M003-260806 [57a8eab52faa]",
+    "country": "",
+    "delay": 287
+  },
+  {
+    "uri": "vless://c5694dc5-39fd-4a92-8430-3837baa522a3@gesmankos.sadiepinki.com:443?encryption=none&security=tls&type=tcp&sni=gesmankos.sadiepinki.com&flow=xtls-rprx-vision&fp=firefox&pbk=rCkSHJ7goy7ZvSlau4LfXF-QLloOJMNeMxpeeQtwtVs&sid=4fa44664f6a566d3#%F0%9F%87%A9%F0%9F%87%AA_DE_%E5%BE%B7%E5%9B%BD",
+    "remarks": "🇩🇪_DE_德国",
+    "country": "DE",
+    "delay": 263
+  },
+  {
+    "uri": "vless://51a0af77-a60c-4d9b-81a4-f50e1b38d90b@165.227.237.209:443?security=tls&type=ws&path=%2F&host=vf3uymn6bu20313tqlfvws58mnqrhxxi.pages.dev&packetEncoding=xudp&sni=vf3uymn6bu20313tqlfvws58mnqrhxxi.pages.dev&fp=chrome#%F0%9F%87%AC%F0%9F%87%A7GB_86%7C442KB%2Fs%7CM003-260806%20%5B81a32ec86cb5%5D",
+    "remarks": "🇬🇧GB_86|442KB/s|M003-260806 [81a32ec86cb5]",
+    "country": "GB",
+    "delay": 289
+  },
+  {
+    "uri": "vless://bf14dc50-e9f2-49fd-8642-620446edeafb@46.101.220.197:8443?security=tls&type=ws&path=%2F&host=v6-95o.pages.dev&packetEncoding=xudp&sni=v6-95o.pages.dev&fp=chrome&encryption=none#%F0%9F%87%A9%F0%9F%87%AADE_59%7C366KB%2Fs%7CB004-260618%20%5B670c94d7f75b%5D",
+    "remarks": "🇩🇪DE_59|366KB/s|B004-260618 [670c94d7f75b]",
+    "country": "DE",
+    "delay": 268
+  },
+  {
+    "uri": "vless://5dc56757-458e-4df2-9e71-2a14ce47e8af@217.60.193.4:443?encryption=none&security=tls&sni=ddc-akn.astralweb.tech&fp=chrome&insecure=0&allowInsecure=0&type=tcp&headerType=none#%F0%9F%87%A6%F0%9F%87%AA_%E9%98%BF%E6%8B%89%E4%BC%AF%E8%81%94%E5%90%88%E9%85%8B%E9%95%BF%E5%9B%BD%E4%B8%A8yoyapai.com",
+    "remarks": "🇦🇪_阿拉伯联合酋长国丨yoyapai.com",
+    "country": "AE",
+    "delay": 299
+  },
+  {
+    "uri": "vless://7d1a74fd-8a38-4a29-863f-5da53a9e557e@api.ferrin.uk:443?encryption=none&security=tls&sni=7d1a74fd.ferrin.uk&fp=chrome&insecure=0&allowInsecure=0&type=xhttp&path=%2Fes&mode=stream-one#%E2%9D%93%E6%9C%AA%E7%9F%A5%E4%B8%A8yoyapai.com",
+    "remarks": "❓未知丨yoyapai.com",
+    "country": "",
+    "delay": 299
+  },
+  {
+    "uri": "vless://9e5ca0ff-2d8d-139b-9e4f-c3a82231cfc2@144.31.7.224:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=fin5.starmy.store&fp=edge&pbk=R71YG8y0w8n6AjvageZ8rALhLsHqYsfWvIWZgjKgGQg&sid=4ea7e74904da4c0f&type=tcp&headerType=none#FI%E8%8A%AC%E5%85%B0%28mibei77.com%20%E7%B1%B3%E8%B4%9D%E8%8A%82%E7%82%B9%E5%88%86%E4%BA%AB%29",
+    "remarks": "FI芬兰(mibei77.com 米贝节点分享)",
+    "country": "FI",
+    "delay": 302
+  },
+  {
+    "uri": "socks://cm91dGUxNjRKSWEyQ0JQeGZ5OlZBd3lKUVgwaUtNSml5Q3c1VVZLOXdHSA%3D%3D@103.14.164.30:42000#%F0%9F%87%B9%F0%9F%87%ADTH_16%7C292KB%2Fs%7CB007-260618%20%5Bcf582bfdd600%5D",
+    "remarks": "🇹🇭TH_16|292KB/s|B007-260618 [cf582bfdd600]",
+    "country": "TH",
+    "delay": 305
+  },
+  {
+    "uri": "vless://89573ddc-bc74-49d3-a1bf-96c293d07cea@ide.vipvirtualnet.eu:9990?encryption=none&security=tls&sni=ide.vipvirtualnet.eu&fp=chrome&alpn=h2%2Chttp%2F1.1%2Ch3&insecure=0&allowInsecure=0&type=grpc&authority=%2FOx-Secure&serviceName=Aparat-stream&mode=gun#%F0%9F%87%A6%F0%9F%87%AAAE%E9%98%BF%E8%81%94%E9%85%8B%E4%B8%A8yoyapai.com",
+    "remarks": "🇦🇪AE阿联酋丨yoyapai.com",
+    "country": "AE",
+    "delay": 307
+  },
+  {
+    "uri": "vless://e9a26cdb-9557-4575-971b-49ce16f905ac@170.62.194.103:443?security=reality&type=tcp&sni=anytype.io&fp=chrome&flow=xtls-rprx-vision&sid=eb3f70d5c2adb308&pbk=1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A&encryption=none#DE%20-%20zhuhai.uk%2002",
+    "remarks": "DE - zhuhai.uk 02",
+    "country": "DE",
+    "delay": 292
+  },
+  {
+    "uri": "vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@43.170.8.95:443?encryption=none&security=tls&sni=jp3.yohototo.top&fp=unsafe&fm=%7B%22tcp%22%3A%5B%7B%22type%22%3A%22fragment%22%2C%22settings%22%3A%7B%22packets%22%3A%22tlshello%22%2C%22lengths%22%3A%5B%220%22%2C%22104%22%2C%221%22%5D%2C%22delays%22%3A%5B%220%22%5D%2C%22maxSplit%22%3A%220%22%7D%7D%2C%7B%22type%22%3A%22fragment%22%2C%22settings%22%3A%7B%22packets%22%3A%221-1%22%2C%22lengths%22%3A%5B%22114%22%2C%221%22%5D%2C%22delays%22%3A%5B%221%22%5D%2C%22maxSplit%22%3A%2211%22%7D%7D%5D%7D&type=ws&host=jp3.yohototo.top&path=%2Ftyxyws#SG%E6%96%B0%E5%8A%A0%E5%9D%A1%28mibei77.com%20%E7%B1%B3%E8%B4%9D%E8%8A%82%E7%82%B9%E5%88%86%E4%BA%AB%29",
+    "remarks": "SG新加坡(mibei77.com 米贝节点分享)",
+    "country": "SG",
+    "delay": 353
+  },
+  {
+    "uri": "https://null:null@62.90.77.30:443?sni=62.90.77.30&allowInsecure=1#IL%20-%20zhuhai.uk",
+    "remarks": "IL - zhuhai.uk",
+    "country": "IL",
+    "delay": 331
+  },
+  {
+    "uri": "socks://Z2ViSFRMRjY6QVBKN1JtWTk%3D@202.155.99.119:62000#%F0%9F%87%AE%F0%9F%87%A9ID_4%7C300KB%2Fs%7CR002-260618%20%5B26adb6fbb739%5D",
+    "remarks": "🇮🇩ID_4|300KB/s|R002-260618 [26adb6fbb739]",
+    "country": "ID",
+    "delay": 344
+  },
+  {
+    "uri": "socks://OXRjakxwMlc6UlJXdFg2WFA%3D@203.84.138.59:62000#%F0%9F%87%AE%F0%9F%87%A9ID_1%7C308KB%2Fs%7CK001-260618%20%5Bcded8bb31215%5D",
+    "remarks": "🇮🇩ID_1|308KB/s|K001-260618 [cded8bb31215]",
+    "country": "ID",
+    "delay": 346
+  },
+  {
+    "uri": "vless://45e66283-51ea-4184-8104-bef27b73b989@6eceedt.tr2.safetunn.shop:443?security=reality&type=tcp&packetEncoding=none&sni=6eceedt.tr2.safetunn.shop&fp=firefox&flow=xtls-rprx-vision&sid=35743ad235e9b7aa&pbk=oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY#%F0%9F%87%B9%F0%9F%87%B7TR_2%7C318KB%2Fs%7CR002-260618%20%5B7460a561d517%5D",
+    "remarks": "🇹🇷TR_2|318KB/s|R002-260618 [7460a561d517]",
+    "country": "TR",
+    "delay": 353
+  },
+  {
+    "uri": "socks5://JPjarpW3:ao3W5ZML@168.222.8.66:42000#TH%20-%20zhuhai.uk%2002",
+    "remarks": "TH - zhuhai.uk 02",
+    "country": "TH",
+    "delay": 358
+  },
+  {
+    "uri": "socks://Z2ViSFRMRjY6QVBKN1JtWTk%3D@202.155.99.222:62000#%F0%9F%87%AE%F0%9F%87%A9ID_3%7C296KB%2Fs%7CK001-260618%20%5B4ca534e1dfaf%5D",
+    "remarks": "🇮🇩ID_3|296KB/s|K001-260618 [4ca534e1dfaf]",
+    "country": "ID",
+    "delay": 359
+  },
+  {
+    "uri": "socks://QktFNnVpY3Q6aVBDZndPdXc%3D@109.66.135.179:62000#%F0%9F%87%B9%F0%9F%87%ADTH_31%7C284KB%2Fs%7CR002-260618%20%5B4331108f9d85%5D",
+    "remarks": "🇹🇭TH_31|284KB/s|R002-260618 [4331108f9d85]",
+    "country": "TH",
+    "delay": 374
+  },
+  {
+    "uri": "socks://dXNlcjkzNTM6S3NJSmRWMlU%3D@87.81.71.89:42000#%F0%9F%87%B9%F0%9F%87%ADTH_30%7C279KB%2Fs%7CR002-260618%20%5B57305182a87d%5D",
+    "remarks": "🇹🇭TH_30|279KB/s|R002-260618 [57305182a87d]",
+    "country": "TH",
+    "delay": 374
+  },
+  {
+    "uri": "https://103.86.117.202:443?sni=103.86.117.202&allowInsecure=1#ID%20-%20zhuhai.uk",
+    "remarks": "ID - zhuhai.uk",
+    "country": "ID",
+    "delay": 376
+  },
+  {
+    "uri": "socks://aDg3NTI3ako6ZkFnRTJqcUs%3D@151.246.108.20:42000#%F0%9F%87%B9%F0%9F%87%ADTH_20%7C274KB%2Fs%7CR002-260618%20%5Bc19f40d579b2%5D",
+    "remarks": "🇹🇭TH_20|274KB/s|R002-260618 [c19f40d579b2]",
+    "country": "TH",
+    "delay": 380
+  },
+  {
+    "uri": "socks://cm50Mkw0WE86S1Q1aGlVOG8%3D@104.234.70.121:42000#%F0%9F%87%B9%F0%9F%87%ADTH_22%7C279KB%2Fs%7CR002-260618%20%5B75a14693ee2c%5D",
+    "remarks": "🇹🇭TH_22|279KB/s|R002-260618 [75a14693ee2c]",
+    "country": "TH",
+    "delay": 382
+  },
+  {
+    "uri": "trojan://cEfvn-AQ3hGp2sM1-9pj6qpn-VX8qgj5@31.76.102.62:443?security=reality&sni=static.anmbl.com&fp=chrome&pbk=yAJlHrab9FWfz9f6Ya4xsBaBjnPytEQFqpVgs1aPHB0&sid=43dcff53849b81e6&type=tcp&headerType=none#DE%E5%BE%B7%E5%9B%BD%28mibei77.com%20%E7%B1%B3%E8%B4%9D%E8%8A%82%E7%82%B9%E5%88%86%E4%BA%AB%29",
+    "remarks": "DE德国(mibei77.com 米贝节点分享)",
+    "country": "DE",
+    "delay": 358
+  },
+  {
+    "uri": "socks://S1VzNHhSWGQ6NDgwdzBZeTQ%3D@221.133.22.51:62000#%F0%9F%87%BB%F0%9F%87%B3VN_4%7C308KB%2Fs%7CR002-260618%20%5B166a8b5fe289%5D",
+    "remarks": "🇻🇳VN_4|308KB/s|R002-260618 [166a8b5fe289]",
+    "country": "VN",
+    "delay": 388
+  },
+  {
+    "uri": "socks://NnltRmhMZ0I6d0pFRGRyMDg%3D@102.129.139.224:42000#%F0%9F%87%B9%F0%9F%87%ADTH_4%7C278KB%2Fs%7CR002-260618%20%5Be0e79d4ab6cb%5D",
+    "remarks": "🇹🇭TH_4|278KB/s|R002-260618 [e0e79d4ab6cb]",
+    "country": "TH",
+    "delay": 393
+  },
+  {
+    "uri": "socks://SlBqYXJwVzM6YW8zVzVaTUw%3D@168.222.8.4:42000#%F0%9F%87%B9%F0%9F%87%ADTH_7%7C270KB%2Fs%7CK001-260618%20%5B2a8cde4f01d5%5D",
+    "remarks": "🇹🇭TH_7|270KB/s|K001-260618 [2a8cde4f01d5]",
+    "country": "TH",
+    "delay": 394
+  },
+  {
+    "uri": "socks://dXNlcmNkN2I6N2IyOTU4@103.13.213.185:42000#%F0%9F%87%B9%F0%9F%87%ADTH_5%7C274KB%2Fs%7CR002-260618%20%5B3c4ae817d9d6%5D",
+    "remarks": "🇹🇭TH_5|274KB/s|R002-260618 [3c4ae817d9d6]",
+    "country": "TH",
+    "delay": 395
+  },
+  {
+    "uri": "socks://cm91dGUxNjRKSWEyQ0JQeGZ5OlZBd3lKUVgwaUtNSml5Q3c1VVZLOXdHSA%3D%3D@103.14.164.202:42000#%F0%9F%87%B9%F0%9F%87%ADTH_2%7C284KB%2Fs%7CK001-260618%20%5B9167543437c6%5D",
+    "remarks": "🇹🇭TH_2|284KB/s|K001-260618 [9167543437c6]",
+    "country": "TH",
+    "delay": 399
+  },
+  {
+    "uri": "socks://UTdyTjRkMlM6S3pMODJXM0U%3D@198.87.102.86:62000#%F0%9F%87%AE%F0%9F%87%A9ID_2%7C280KB%2Fs%7CR002-260618%20%5B163214ed69db%5D",
+    "remarks": "🇮🇩ID_2|280KB/s|R002-260618 [163214ed69db]",
+    "country": "ID",
+    "delay": 401
+  },
+  {
+    "uri": "socks://dXNlcjI1MjM6S3NuZXJ2dzI%3D@87.81.70.239:42000#%F0%9F%87%B9%F0%9F%87%ADTH_24%7C282KB%2Fs%7CR002-260618%20%5B8978ddc7c45e%5D",
+    "remarks": "🇹🇭TH_24|282KB/s|R002-260618 [8978ddc7c45e]",
+    "country": "TH",
+    "delay": 469
+  },
+  {
+    "uri": "anytls://0324fbc29561@a54ge.df6h451rh.xin:443?security=tls&sni=docs.microsoft.com&fp=chrome&insecure=1&allowInsecure=1&type=tcp#%F0%9F%87%B9%F0%9F%87%BCTW%E5%8F%B0%E6%B9%BE%E4%B8%A8yoyapai.com",
+    "remarks": "🇹🇼TW台湾丨yoyapai.com",
+    "country": "TW",
+    "delay": 588
+  },
+  {
+    "uri": "vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@support.zoom.us:8080?security=none&type=ws&path=%2F&host=free.nadun.store&packetEncoding=xudp#%F0%9F%87%B8%F0%9F%87%ACSG_144%7C406KB%2Fs%7CA004-260618%20%5B616fe3a37bbd%5D",
+    "remarks": "🇸🇬SG_144|406KB/s|A004-260618 [616fe3a37bbd]",
+    "country": "SG",
+    "delay": 666
+  },
+  {
+    "uri": "vless://fcdb24e3-5e66-4c45-b89e-ac9441f4dcda@support.zoom.us:80?encryption=none&security=none&type=ws&host=free.sahanwickramasinghe.me&path=%2F#%F0%9F%87%B1%F0%9F%87%B0LK%E6%96%AF%E9%87%8C%E5%85%B0%E5%8D%A1%E4%B8%A8yoyapai.com",
+    "remarks": "🇱🇰LK斯里兰卡丨yoyapai.com",
+    "country": "LK",
+    "delay": 674
+  },
+  {
+    "uri": "vless://ac070cea-12f5-418b-8f13-c373835f83f0@rsvnor.oi6nyeiv51.h1cloud.lol:443?security=tls&type=xhttp&path=%2Fapi%2Fv1%2Fbs188248%2Fsync%2F&host=rsvnor.oi6nyeiv51.h1cloud.lol&packetEncoding=xudp&alpn=h2%2Chttp%2F1.1&sni=rsvnor.oi6nyeiv51.h1cloud.lol&fp=firefox&mode=packet-up&extra=%7B%22xPaddingBytes%22%3A%2296-1040%22%2C%22xPaddingObfsMode%22%3Atrue%2C%22xPaddingKey%22%3A%22_t%22%2C%22xPaddingHeader%22%3A%22X-Media-Token%22%2C%22xPaddingPlacement%22%3A%22queryInHeader%22%2C%22xPaddingMethod%22%3A%22tokenish%22%2C%22uplinkHTTPMethod%22%3A%22GET%22%2C%22uplinkDataPlacement%22%3A%22header%22%2C%22uplinkDataKey%22%3A%22X-Media-Chunk%22%2C%22uplinkChunkSize%22%3A4096%2C%22scMaxEachPostBytes%22%3A32768%2C%22scMinPostsIntervalMs%22%3A15%2C%22xmux%22%3A%7B%22maxConnections%22%3A%228%22%2C%22maxConcurrency%22%3A%220%22%2C%22cMaxReuseTimes%22%3A%2236-96%22%2C%22hMaxRequestTimes%22%3A%22320-640%22%2C%22hMaxReusableSecs%22%3A%22720-1800%22%2C%22hKeepAlivePeriod%22%3A15%7D%7D&encryption=none#%F0%9F%87%A9%F0%9F%87%AADE_264%7C364KB%2Fs%7CM003-260806%20%5B61d447049a10%5D",
+    "remarks": "🇩🇪DE_264|364KB/s|M003-260806 [61d447049a10]",
+    "country": "DE",
+    "delay": 790
+  },
+  {
+    "uri": "trojan://847a3355-7d5e-4dc7-a7e4-a0c5ab9b8aa1@gzcmtj.alibabaapi6.com:33028?sni=bing.com&allowInsecure=1&type=tcp&fp=chrome#%F0%9F%87%B2%F0%9F%87%B4MO_1%7C345KB%2Fs%7CM003-260806%20%5B2206c2228c0f%5D",
+    "remarks": "🇲🇴MO_1|345KB/s|M003-260806 [2206c2228c0f]",
+    "country": "",
+    "delay": 1098
+  },
+  {
+    "uri": "vless://5e610f80-fc6a-479d-8621-b672355b96a1@104.168.152.26:443?encryption=none&security=tls&sni=cf-1rm.pages.dev&type=ws&path=%2F#HK%E9%A6%99%E6%B8%AF%28mibei77.com%20%E7%B1%B3%E8%B4%9D%E8%8A%82%E7%82%B9%E5%88%86%E4%BA%AB%29",
+    "remarks": "HK香港(mibei77.com 米贝节点分享)",
+    "country": "HK",
+    "delay": 1203
+  },
+  {
+    "uri": "vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@8.6.112.4:8080?security=none&type=ws&path=%2F&host=free.nadun.store&packetEncoding=xudp#%F0%9F%87%B8%F0%9F%87%ACSG_75%7C391KB%2Fs%7CM003-260806%20%5B61895227b11c%5D",
+    "remarks": "🇸🇬SG_75|391KB/s|M003-260806 [61895227b11c]",
+    "country": "SG",
+    "delay": 1168
+  },
+  {
+    "uri": "vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@199.181.197.1:8080?security=none&type=ws&path=%2F&host=free.nadun.store&packetEncoding=xudp#%F0%9F%87%B8%F0%9F%87%ACSG_94%7C406KB%2Fs%7CM003-260806%20%5B61564dc6bdad%5D",
+    "remarks": "🇸🇬SG_94|406KB/s|M003-260806 [61564dc6bdad]",
+    "country": "SG",
+    "delay": 1185
+  },
+  {
+    "uri": "vless://50c8d28c-bf5b-4c25-ae75-27cd4b40a92c@172.67.232.109:443?encryption=none&security=tls&sni=cfapex-tvbs747.pages.dev&fp=chrome&type=ws&host=cfapex-tvbs747.pages.dev&path=%2F%3Fed%3D2048#JP%E6%97%A5%E6%9C%AC%28mibei77.com%20%E7%B1%B3%E8%B4%9D%E8%8A%82%E7%82%B9%E5%88%86%E4%BA%AB%29",
+    "remarks": "JP日本(mibei77.com 米贝节点分享)",
+    "country": "JP",
+    "delay": 1206
+  },
+  {
+    "uri": "vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.16.148.244:8080?security=none&type=ws&path=%2F&host=free.nadun.store&packetEncoding=xudp&sni=free.nadun.store#%F0%9F%87%B8%F0%9F%87%ACSG_61%7C275KB%2Fs%7CM003-260806%20%5B2e1a6d7beb7d%5D",
+    "remarks": "🇸🇬SG_61|275KB/s|M003-260806 [2e1a6d7beb7d]",
+    "country": "SG",
+    "delay": 1195
+  },
+  {
+    "uri": "trojan://humanity@104.18.152.77:443?security=tls&sni=www.ignitelimit.com&fp=chrome&insecure=0&allowInsecure=0&type=ws&path=%2Fassignment#%F0%9F%87%AB%F0%9F%87%B7FR%E6%B3%95%E5%9C%8B%E4%B8%A8yoyapai.com",
+    "remarks": "🇫🇷FR法國丨yoyapai.com",
+    "country": "FR",
+    "delay": 1175
+  },
+  {
+    "uri": "vless://94d2d711-76e5-4d82-a3c9-4f06fd5558c8@2.27.27.64:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=jp.musicwave.net&fp=chrome&pbk=qBtxq4RZxDLCJT8i48iaGMhacv8MOI0yhIFiuwYJm08&sid=825d392c67e4&type=tcp&headerType=none#%F0%9F%87%AF%F0%9F%87%B5JP%E6%97%A5%E6%9C%AC%E4%B8%A8yoyapai.com",
+    "remarks": "🇯🇵JP日本丨yoyapai.com",
+    "country": "JP",
+    "delay": 1228
+  },
+  {
+    "uri": "vless://5744e593-1cc8-48fa-b8ca-57cd494fe35b@104.16.0.1:2052?security=none&type=ws&path=%2Frain1226&host=eu02.123450908.xyz&packetEncoding=xudp&sni=eu02.123450908.xyz#%F0%9F%87%A9%F0%9F%87%AADE_173%7C344KB%2Fs%7CM003-260806%20%5B87fffb942bb0%5D",
+    "remarks": "🇩🇪DE_173|344KB/s|M003-260806 [87fffb942bb0]",
+    "country": "DE",
+    "delay": 1155
+  },
+  {
+    "uri": "vless://6202b230-417c-4d8e-b624-0f71afa9c75d@155.46.167.30:8880?encryption=none&security=none&type=ws&host=vms.lifetime50.workers.dev&path=%2F#%F0%9F%87%A8%F0%9F%87%A6CA%E5%8A%A0%E6%8B%BF%E5%A4%A7%E4%B8%A8yoyapai.com",
+    "remarks": "🇨🇦CA加拿大丨yoyapai.com",
+    "country": "CA",
+    "delay": 1172
+  },
+  {
+    "uri": "trojan://humanity@104.18.152.219:443?security=tls&sni=www.ignitelimit.com&fp=chrome&insecure=0&allowInsecure=0&type=ws&path=%2Fassignment#%F0%9F%87%A8%F0%9F%87%A6CA%E5%8A%A0%E6%8B%BF%E5%A4%A7%E4%B8%A8yoyapai.com",
+    "remarks": "🇨🇦CA加拿大丨yoyapai.com",
+    "country": "CA",
+    "delay": 1187
+  },
+  {
+    "uri": "socks://cGFaRk4zSkE6RUdKRHk1S2c%3D@103.248.150.50:42000#%F0%9F%87%AF%F0%9F%87%B5JP_52%7C542KB%2Fs%7CK001-260618%20%5Be9b4da35faa1%5D",
+    "remarks": "🇯🇵JP_52|542KB/s|K001-260618 [e9b4da35faa1]",
+    "country": "JP",
+    "delay": 1249
+  },
+  {
+    "uri": "vless://5744e593-1cc8-48fa-b8ca-57cd494fe35b@104.19.45.195:2052?security=none&type=ws&path=%2Frain1226&host=eu02.123450908.xyz&packetEncoding=xudp#%F0%9F%87%A9%F0%9F%87%AADE_175%7C288KB%2Fs%7CM003-260806%20%5B7fcd7acb606b%5D",
+    "remarks": "🇩🇪DE_175|288KB/s|M003-260806 [7fcd7acb606b]",
+    "country": "DE",
+    "delay": 1174
+  },
+  {
+    "uri": "vless://1921f41b-3860-4a73-93c1-2d89e7b44b0b@13.141.51.162:443?security=reality&type=tcp&sni=55661dt.nl9.hopnode.icu&fp=firefox&sid=e1fe01eaac657173&pbk=9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY&encryption=none#NL%20-%20zhuhai.uk%2004",
+    "remarks": "NL - zhuhai.uk 04",
+    "country": "NL",
+    "delay": 1204
+  },
+  {
+    "uri": "vless://4d2d8c67-74f2-4a7d-afeb-6f604b3fc00c@178.105.133.160:4443?security=tls&type=ws&path=%2F%40Marisa_kristi&host=5iv93opy8jus9z.bjo5si35c9i9ud4242fado49188obkoiermjuxj7zgxu.workers.dev&packetEncoding=xudp&sni=5iv93opy8jus9z.bjo5si35c9i9ud4242fado49188obkoiermjuxj7zgxu.workers.dev&fp=ios#%F0%9F%87%AB%F0%9F%87%B7FR_98%7C309KB%2Fs%7CB004-260618%20%5B16f4760f00e3%5D",
+    "remarks": "🇫🇷FR_98|309KB/s|B004-260618 [16f4760f00e3]",
+    "country": "FR",
+    "delay": 1219
+  },
+  {
+    "uri": "https://null:null@158.173.154.1:9002?sni=158.173.154.1&allowInsecure=1#DE%20-%20zhuhai.uk%2002",
+    "remarks": "DE - zhuhai.uk 02",
+    "country": "DE",
+    "delay": 1207
+  },
+  {
+    "uri": "vless://9d2a0f2e-f021-47da-b5ed-f64ad241c06f@ger5-web.onlineblog.ir:40018?security=none&type=tcp&headerType=http&path=%2F&host=api.tgju.org&packetEncoding=xudp&encryption=mlkem768x25519plus.native.0rtt.fY8z33cAh9Nb0X4JZQ0IK19FkjA-F_z2NeJNUGWAwBs#%F0%9F%87%A9%F0%9F%87%AADE_139%7C519KB%2Fs%7CB007-260618%20%5B3b14e14d26fb%5D",
+    "remarks": "🇩🇪DE_139|519KB/s|B007-260618 [3b14e14d26fb]",
+    "country": "DE",
+    "delay": 1209
+  },
+  {
+    "uri": "vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.229:8443?security=tls&type=tcp&packetEncoding=xudp&alpn=h2&sni=6b128932-v4.cervantes.org.uk&fp=edge&flow=xtls-rprx-vision#%F0%9F%87%AA%F0%9F%87%AAEE_11%7C389KB%2Fs%7CB004-260618%20%5Baa4746e8452f%5D",
+    "remarks": "🇪🇪EE_11|389KB/s|B004-260618 [aa4746e8452f]",
+    "country": "",
+    "delay": 1237
+  },
+  {
+    "uri": "trojan://humanity@104.26.15.137:443?security=tls&sni=www.ignitelimit.com&fp=chrome&insecure=0&allowInsecure=0&type=ws&path=%2Fassignment#%F0%9F%87%AB%F0%9F%87%B7FR%E6%B3%95%E5%9C%8B%E4%B8%A8yoyapai.com",
+    "remarks": "🇫🇷FR法國丨yoyapai.com",
+    "country": "FR",
+    "delay": 1239
+  },
+  {
+    "uri": "vless://538193f3-8f09-483f-9a0c-4ee2b2af9d0e@172.67.159.162:443?security=tls&type=ws&path=%2Fl33tLhx0SFASG4l9FERJ1g&host=abibas.nl.eu.org&packetEncoding=xudp&sni=abibas.nl.eu.org&fp=chrome#%F0%9F%87%A8%F0%9F%87%ADCH_76%7C309KB%2Fs%7CM003-260806%20%5B02288ea4b711%5D",
+    "remarks": "🇨🇭CH_76|309KB/s|M003-260806 [02288ea4b711]",
+    "country": "CH",
+    "delay": 1241
+  },
+  {
+    "uri": "vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.197:8443?security=tls&type=tcp&packetEncoding=xudp&sni=6b128932-v4.cervantes.org.uk&fp=chrome&flow=xtls-rprx-vision#%F0%9F%87%AB%F0%9F%87%AEFI_23%7C411KB%2Fs%7CB004-260618%20%5B20d73b8f40a0%5D",
+    "remarks": "🇫🇮FI_23|411KB/s|B004-260618 [20d73b8f40a0]",
+    "country": "FI",
+    "delay": 1276
+  },
+  {
+    "uri": "vless://96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50@196.240.4.23:443?security=tls&type=xhttp&path=%2F&packetEncoding=xudp&alpn=h2&sni=96c7d0b7.ferrin.uk&fp=chrome&mode=auto&encryption=none#%F0%9F%87%B3%F0%9F%87%B1NL_260%7C462KB%2Fs%7CM003-260806%20%5B9620a85db183%5D",
+    "remarks": "🇳🇱NL_260|462KB/s|M003-260806 [9620a85db183]",
+    "country": "NL",
+    "delay": 1278
+  },
+  {
+    "uri": "vless://61e05716-d2dd-47e0-914e-8d1eb6e7f952@151.241.173.122:443?security=reality&type=tcp&packetEncoding=xudp&sni=www.apple.com&fp=safari&flow=xtls-rprx-vision&sid=4fc5cca298754087&pbk=IkfL34MRRnevuuUTIL21FaLNPO5YycYiMlSykwu6_FA&encryption=none#%F0%9F%87%A9%F0%9F%87%AADE_47%7C271KB%2Fs%7CM003-260806%20%5Bb530beccbfd9%5D",
+    "remarks": "🇩🇪DE_47|271KB/s|M003-260806 [b530beccbfd9]",
+    "country": "DE",
+    "delay": 1254
+  },
+  {
+    "uri": "socks://cm91dGUxNjRKSWEyQ0JQeGZ5OlZBd3lKUVgwaUtNSml5Q3c1VVZLOXdHSA%3D%3D@103.14.164.126:42000#%F0%9F%87%B9%F0%9F%87%ADTH_18%7C297KB%2Fs%7CR002-260618%20%5Bf37a5d80c16a%5D",
+    "remarks": "🇹🇭TH_18|297KB/s|R002-260618 [f37a5d80c16a]",
+    "country": "TH",
+    "delay": 1279
+  },
+  {
+    "uri": "vless://50414e45-4c5f-5a45-5553-02f655f579ee@172.67.177.146:8443?security=tls&type=ws&path=%2Fstream%2FPANEL_ZEUS%2F02f655f579ee&host=swzwi9e2ucjs.ofkqzf-g24wjgkhd31.workers.dev&packetEncoding=xudp&sni=swzwi9e2ucjs.ofkqzf-g24wjgkhd31.workers.dev&fp=safari#%F0%9F%87%A9%F0%9F%87%AADE_8%7C401KB%2Fs%7CM003-260806%20%5B86e3a29e042c%5D",
+    "remarks": "🇩🇪DE_8|401KB/s|M003-260806 [86e3a29e042c]",
+    "country": "DE",
+    "delay": 1261
+  },
+  {
+    "uri": "vless://c325206e-0f0c-4472-9d76-43e9b9b2ef63@109.120.155.155:444?security=tls&type=ws&path=%2F%40Marisa_kristi&host=bapj1qapjk4.0sds0li1bwcz0i76it0gjxv1.workers.dev&packetEncoding=xudp&sni=bapj1qapjk4.0sds0li1bwcz0i76it0gjxv1.workers.dev&fp=chrome&encryption=none#%F0%9F%87%AA%F0%9F%87%AAEE_6%7C314KB%2Fs%7CM003-260806%20%5Ba8644a586b78%5D",
+    "remarks": "🇪🇪EE_6|314KB/s|M003-260806 [a8644a586b78]",
+    "country": "",
+    "delay": 1292
+  },
+  {
+    "uri": "vless://acc10ba5-a222-44b3-8a1a-4f247ffc6466@89.22.224.146:43788?security=tls&type=ws&path=%2F%40Marisa_kristi&host=c6dbx99g6stb418qeo.t3jmlj0r152zji4htdkm9.workers.dev&packetEncoding=xudp&sni=c6dbx99g6stb418qeo.t3jmlj0r152zji4htdkm9.workers.dev&fp=chrome&encryption=none#%F0%9F%87%AB%F0%9F%87%AEFI_19%7C286KB%2Fs%7CB004-260618%20%5B7397e81b03a4%5D",
+    "remarks": "🇫🇮FI_19|286KB/s|B004-260618 [7397e81b03a4]",
+    "country": "FI",
+    "delay": 1296
+  },
+  {
+    "uri": "socks://dXNlcmViN2Q6YzBhMzRh@66.80.2.252:62000#SG%E6%96%B0%E5%8A%A0%E5%9D%A1%28mibei77.com%20%E7%B1%B3%E8%B4%9D%E8%8A%82%E7%82%B9%E5%88%86%E4%BA%AB%29",
+    "remarks": "SG新加坡(mibei77.com 米贝节点分享)",
+    "country": "SG",
+    "delay": 1337
+  },
+  {
+    "uri": "socks://eTJzdFRRbmY6d2oyc052RHU@45.201.39.74:62000#%E4%B9%8C%E5%85%8B%E5%85%B0%28mibei77.com%20%E7%B1%B3%E8%B4%9D%E8%8A%82%E7%82%B9%E5%88%86%E4%BA%AB%29",
+    "remarks": "乌克兰(mibei77.com 米贝节点分享)",
+    "country": "",
+    "delay": 1302
+  },
+  {
+    "uri": "vless://e9a26cdb-9557-4575-971b-49ce16f905ac@170.62.194.102:443?type=tcp&security=reality&sni=anytype.io&flow=xtls-rprx-vision&pbk=1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A&sid=eb3f70d5c2adb308&fp=firefox&allowInsecure=1#DE%20-%20zhuhai.uk",
+    "remarks": "DE - zhuhai.uk",
+    "country": "DE",
+    "delay": 1282
+  },
+  {
+    "uri": "socks://eDBkTTFkVHc6WldDZEMzQzE%3D@103.248.150.166:42000#%F0%9F%87%AF%F0%9F%87%B5JP_15%7C474KB%2Fs%7CR002-260618%20%5B8a61af6b2be0%5D",
+    "remarks": "🇯🇵JP_15|474KB/s|R002-260618 [8a61af6b2be0]",
+    "country": "JP",
+    "delay": 1363
+  },
+  {
+    "uri": "socks://dEI0dk43cVA6SjVyTTJ4TDk%3D@103.248.150.238:42000#%F0%9F%87%AF%F0%9F%87%B5JP_13%7C453KB%2Fs%7CK001-260618%20%5Bf4e6c78cd3b0%5D",
+    "remarks": "🇯🇵JP_13|453KB/s|K001-260618 [f4e6c78cd3b0]",
+    "country": "JP",
+    "delay": 1389
+  },
+  {
+    "uri": "https://134.65.17.77:443?sni=134.65.17.77&allowInsecure=1#BR%20-%20zhuhai.uk",
+    "remarks": "BR - zhuhai.uk",
+    "country": "BR",
+    "delay": 1343
+  },
+  {
+    "uri": "https://64.31.39.228:443?allowInsecure=1#DE%20-%20zhuhai.uk%2003",
+    "remarks": "DE - zhuhai.uk 03",
+    "country": "DE",
+    "delay": 1333
+  },
+  {
+    "uri": "vless://3364ac60-8851-46df-875e-661191771461@91.215.41.72:443?security=tls&type=xhttp&path=%2Fapi%2Fv1%2F4x3hls9l%2Fsync%2F&host=5k7bjl.edge-assets.ru&packetEncoding=xudp&alpn=h2%2Chttp%2F1.1&sni=5k7bjl.edge-assets.ru&fp=edge&mode=packet-up&extra=%7B%22xPaddingBytes%22%3A%2296-1040%22%2C%22xPaddingObfsMode%22%3Atrue%2C%22xPaddingKey%22%3A%22_t%22%2C%22xPaddingHeader%22%3A%22X-Media-Token%22%2C%22xPaddingPlacement%22%3A%22queryInHeader%22%2C%22xPaddingMethod%22%3A%22tokenish%22%2C%22uplinkHTTPMethod%22%3A%22GET%22%2C%22uplinkDataPlacement%22%3A%22header%22%2C%22uplinkDataKey%22%3A%22X-Media-Chunk%22%2C%22scMaxEachPostBytes%22%3A16384%2C%22scMinPostsIntervalMs%22%3A15%2C%22xmux%22%3A%7B%22maxConnections%22%3A%228%22%2C%22maxConcurrency%22%3A%220%22%2C%22cMaxReuseTimes%22%3A%2236-96%22%2C%22hMaxRequestTimes%22%3A%22320-640%22%2C%22hMaxReusableSecs%22%3A%22720-1800%22%7D%7D#%F0%9F%87%AB%F0%9F%87%AEFI_15%7C380KB%2Fs%7CM003-260806%20%5B69e7554c35b3%5D",
+    "remarks": "🇫🇮FI_15|380KB/s|M003-260806 [69e7554c35b3]",
+    "country": "FI",
+    "delay": 1372
+  },
+  {
+    "uri": "socks://cTBMQjBqakY6emt1M1o3TEQ%3D@151.246.90.253:42000#%F0%9F%87%B9%F0%9F%87%ADTH_32%7C280KB%2Fs%7CR002-260618%20%5Be259b74ad263%5D",
+    "remarks": "🇹🇭TH_32|280KB/s|R002-260618 [e259b74ad263]",
+    "country": "TH",
+    "delay": 1397
+  },
+  {
+    "uri": "socks://dXNlckxqVkI6S3M0SWFiNDM%3D@82.47.152.44:42000#%F0%9F%87%B9%F0%9F%87%ADTH_23%7C284KB%2Fs%7CR002-260618%20%5Ba2a1f8b49bd6%5D",
+    "remarks": "🇹🇭TH_23|284KB/s|R002-260618 [a2a1f8b49bd6]",
+    "country": "TH",
+    "delay": 1478
+  },
+  {
+    "uri": "socks://dXNlckxqVkI6S3M0SWFiNDM%3D@82.47.152.174:42000#%F0%9F%87%B9%F0%9F%87%ADTH_12%7C270KB%2Fs%7CR002-260618%20%5Ba0e032211639%5D",
+    "remarks": "🇹🇭TH_12|270KB/s|R002-260618 [a0e032211639]",
+    "country": "TH",
+    "delay": 1493
+  },
+  {
+    "uri": "socks://dXNlck1HRWo6S3N5U3ZDQVA%3D@82.47.154.22:42000#%F0%9F%87%B9%F0%9F%87%ADTH_13%7C275KB%2Fs%7CR002-260618%20%5B75be6b3c6f1a%5D",
+    "remarks": "🇹🇭TH_13|275KB/s|R002-260618 [75be6b3c6f1a]",
+    "country": "TH",
+    "delay": 1503
+  },
+  {
+    "uri": "socks://dXNlcjI1MjM6S3NuZXJ2dzI%3D@87.81.70.250:42000#%F0%9F%87%B9%F0%9F%87%ADTH_11%7C292KB%2Fs%7CR002-260618%20%5B5ed8ed33dc0c%5D",
+    "remarks": "🇹🇭TH_11|292KB/s|R002-260618 [5ed8ed33dc0c]",
+    "country": "TH",
+    "delay": 1514
+  },
+  {
+    "uri": "vless://12a4595e-70f1-4bbe-8ae8-eae3363c4891@aisplay.ais.co.th:80?security=none&type=ws&path=%2Fggf&host=dz1wsoabehhmc.cloudfront.net&packetEncoding=xudp&sni=aisplay.ais.co.th#%F0%9F%87%B9%F0%9F%87%ADTH_25%7C339KB%2Fs%7CA004-260618%20%5B21b9612b9897%5D",
+    "remarks": "🇹🇭TH_25|339KB/s|A004-260618 [21b9612b9897]",
+    "country": "TH",
+    "delay": 1746
+  },
+  {
+    "uri": "vless://7b102311-43fd-4e8f-877e-8090623c101d@proxyip.jp.cmliussss.net:443?security=tls&type=ws&path=%2F&host=vp10.pages.dev&packetEncoding=xudp&sni=vp10.pages.dev&fp=firefox#%F0%9F%87%AF%F0%9F%87%B5JP_75%7C266KB%2Fs%7CM003-260806%20%5Bd94bda4f3532%5D",
+    "remarks": "🇯🇵JP_75|266KB/s|M003-260806 [d94bda4f3532]",
+    "country": "JP",
+    "delay": 1828
+  },
+  {
+    "uri": "vless://c18b978e-1c4e-415c-8bea-07942b563a64@103.143.81.178:443?encryption=none&security=tls&type=ws&host=shuma.ccwu.cc&path=%2F&sni=shuma.ccwu.cc&fp=chrome#%F0%9F%87%AD%F0%9F%87%B0_HK_%E4%B8%AD%E5%9B%BD%E9%A6%99%E6%B8%AF-%3E%F0%9F%87%B8%F0%9F%87%AC_SG_%E6%96%B0%E5%8A%A0%E5%9D%A1",
+    "remarks": "🇭🇰_HK_中国香港->🇸🇬_SG_新加坡",
+    "country": "HK",
+    "delay": 2135
+  },
+  {
+    "uri": "vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@170.114.45.239:8080?security=none&type=ws&path=%2F&host=free.nadun.store&packetEncoding=xudp#%F0%9F%87%B8%F0%9F%87%ACSG_74%7C384KB%2Fs%7CM003-260806%20%5Bc447d2f23808%5D",
+    "remarks": "🇸🇬SG_74|384KB/s|M003-260806 [c447d2f23808]",
+    "country": "SG",
+    "delay": 2175
+  },
+  {
+    "uri": "socks://VGVrMng2YXY6REp5MVQwZHQ%3D@144.225.47.161:42000#%F0%9F%87%B2%F0%9F%87%BDMX_5%7C658KB%2Fs%7CK001-260618%20%5B0a66e197ea46%5D",
+    "remarks": "🇲🇽MX_5|658KB/s|K001-260618 [0a66e197ea46]",
+    "country": "MX",
+    "delay": 2222
+  },
+  {
+    "uri": "vless://50414e45-4c5f-5a45-5553-3491f38fc8f6@172.67.209.246:443?security=tls&type=ws&path=%2Fstream%2FPANEL_ZEUS%2F3491f38fc8f6%2Floc-0&host=rezblheru5ds.8cznx9eeukls.workers.dev&packetEncoding=xudp&sni=rezblheru5ds.8cznx9eeukls.workers.dev&fp=chrome#%F0%9F%87%A8%F0%9F%87%A6CA_21%7C287KB%2Fs%7CM003-260806%20%5Bd4c5c442a369%5D",
+    "remarks": "🇨🇦CA_21|287KB/s|M003-260806 [d4c5c442a369]",
+    "country": "CA",
+    "delay": 2233
+  },
+  {
+    "uri": "vless://bf14dc50-e9f2-49fd-8642-620446edeafb@31.76.127.59:443?encryption=none&security=tls&sni=v9-eim.pages.dev&type=ws&path=%2F#GB%E8%8B%B1%E5%9B%BD%28mibei77.com%20%E7%B1%B3%E8%B4%9D%E8%8A%82%E7%82%B9%E5%88%86%E4%BA%AB%29",
+    "remarks": "GB英国(mibei77.com 米贝节点分享)",
+    "country": "GB",
+    "delay": 2263
+  },
+  {
+    "uri": "vless://53427844-5ef5-4030-abbf-ec359c61e81d@45.76.100.165:443?type=ws&security=reality&sni=itunes.apple.com&path=%2Fws&host=itunes.apple.com&pbk=GUZMbNjLmGwdtMOqcPguwv5ccpd-dHnEcvGFCmxjP1A&sid=9dde1fdb&fp=chrome#JP%20-%20zhuhai.uk",
+    "remarks": "JP - zhuhai.uk",
+    "country": "JP",
+    "delay": 2341
+  },
+  {
+    "uri": "socks://a3M4Nzg0NDkyNjBkOllsUm9XdkUwZExfY1VxUzk0d1BlS25BNA%3D%3D@87.84.49.245:62000#%F0%9F%87%B9%F0%9F%87%ADTH_28%7C293KB%2Fs%7CK001-260618%20%5B6bbe3d16a776%5D",
+    "remarks": "🇹🇭TH_28|293KB/s|K001-260618 [6bbe3d16a776]",
+    "country": "TH",
+    "delay": 2303
+  },
+  {
+    "uri": "vless://56786b9a-a2fd-45b8-99ff-d98bb0d39c83@htwonexusge.windowsmain.com.de:2443?security=tls&type=xhttp&path=%2Festabl&packetEncoding=xudp&alpn=h2%2Chttp%2F1.1%2Ch3&sni=htwonexusge.windowsmain.com.de&fp=chrome&mode=auto&encryption=none#%F0%9F%87%A9%F0%9F%87%AADE_172%7C454KB%2Fs%7CM003-260806%20%5Bab89a714d8ec%5D",
+    "remarks": "🇩🇪DE_172|454KB/s|M003-260806 [ab89a714d8ec]",
+    "country": "DE",
+    "delay": 2294
+  },
+  {
+    "uri": "socks://cm50Mkw0WE86S1Q1aGlVOG8@104.234.70.82:42000#SG%E6%96%B0%E5%8A%A0%E5%9D%A1%28mibei77.com%20%E7%B1%B3%E8%B4%9D%E8%8A%82%E7%82%B9%E5%88%86%E4%BA%AB%29",
+    "remarks": "SG新加坡(mibei77.com 米贝节点分享)",
+    "country": "SG",
+    "delay": 2380
+  },
+  {
+    "uri": "socks://dW0zdjh6a2w6anBtcXNjdGM@103.18.230.166:42000#PL%E6%B3%A2%E5%85%B0%28mibei77.com%20%E7%B1%B3%E8%B4%9D%E8%8A%82%E7%82%B9%E5%88%86%E4%BA%AB%29",
+    "remarks": "PL波兰(mibei77.com 米贝节点分享)",
+    "country": "PL",
+    "delay": 2362
   }
 ]
