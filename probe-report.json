@@ -1,0 +1,14 @@
+{
+  "time": "2026-12-23T14:56:16.349Z",
+  "passed": 0,
+  "supported": 1866,
+  "totalTcp": 1879,
+  "reasons": {
+    "xray port timeout": 1866
+  },
+  "samples": [
+    "xray port timeout: xray port timeout",
+    "xray port timeout: xray port timeout",
+    "xray port timeout: xray port timeout"
+  ]
+}
