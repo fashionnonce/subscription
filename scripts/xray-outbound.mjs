@@ -131,14 +131,12 @@ function buildVmess(uri) {
   return {
     protocol: "vmess",
     settings: {
-      vnext: [{
-        address: data.add,
-        port,
-        users: [{
-          id: data.id,
-          alterId: Number(data.aid || 0),
-          security: data.scy || "auto",
-        }],
+      address: data.add,
+      port,
+      users: [{
+        id: data.id,
+        alterId: Number(data.aid || 0),
+        security: data.scy || "auto",
       }],
     },
     streamSettings: buildStream(
@@ -173,14 +171,12 @@ export function uriToOutbound(uri) {
     return {
       protocol: "vless",
       settings: {
-        vnext: [{
-          address: host,
-          port,
-          users: [{
-            id,
-            encryption: query.encryption || "none",
-            flow: query.flow || "",
-          }],
+        address: host,
+        port,
+        users: [{
+          id,
+          encryption: query.encryption || "none",
+          flow: query.flow || "",
         }],
       },
       streamSettings: buildStream(query),
@@ -195,7 +191,7 @@ export function uriToOutbound(uri) {
     if (!q.sni) q.sni = q.host || "";
     return {
       protocol: "trojan",
-      settings: { servers: [{ address: host, port, password, level: 0 }] },
+      settings: { address: host, port, password, level: 0 },
       streamSettings: buildStream(q),
     };
   }
@@ -213,7 +209,7 @@ export function uriToOutbound(uri) {
     const password = credentials.slice(sep + 1);
     return {
       protocol: "shadowsocks",
-      settings: { servers: [{ address: host, port, method, password, level: 0 }] },
+      settings: { address: host, port, method, password, level: 0 },
       streamSettings: buildStream(query),
     };
   }
@@ -227,7 +223,7 @@ export function uriToOutbound(uri) {
     }
     const outbound = {
       protocol: scheme.startsWith("http") ? "http" : "socks",
-      settings: { servers: [{ address: host, port, users }] },
+      settings: { address: host, port, users },
     };
     if (scheme === "https") {
       outbound.streamSettings = { security: "tls", tlsSettings: { serverName: host } };

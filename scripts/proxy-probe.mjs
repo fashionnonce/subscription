@@ -65,8 +65,10 @@ async function testOne(outbound, port, configPath) {
   proc.once("exit", () => { exited = true; });
   const detail = () => `out=${output.slice(0, 200)} err=${stderr.slice(0, 200)} code=${proc.exitCode} signal=${proc.signalCode}`;
   try {
-    if (exited) return { delay: null, reason: `xray exited: ${detail()}` };
-    if (!(await waitForPort(port))) return { delay: null, reason: `xray port timeout (${detail()})` };
+    if (!(await waitForPort(port))) {
+      if (exited) return { delay: null, reason: `xray exited: ${detail()}` };
+      return { delay: null, reason: `xray port timeout (${detail()})` };
+    }
     if (exited) return { delay: null, reason: `xray exited: ${detail()}` };
     const { stdout } = await execFileAsync(
       "curl",
