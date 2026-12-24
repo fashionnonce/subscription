@@ -43,8 +43,8 @@ jobs:
 
       - name: Commit subscription if changed
         run: |
-          git add subscription.json probe-report.json
-          if git diff --cached --quiet -- subscription.json probe-report.json; then
+          git add subscription.json probe-report.json node-stability.json
+          if git diff --cached --quiet -- subscription.json probe-report.json node-stability.json; then
             echo "No changes."
             exit 0
           fi

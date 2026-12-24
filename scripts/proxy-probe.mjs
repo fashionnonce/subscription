@@ -13,7 +13,7 @@ const execFileAsync = promisify(execFile);
 const XRAY_BIN = process.env.XRAY_BIN || "/tmp/xray/xray";
 const TEST_URL = process.env.PROXY_TEST_URL || "https://www.gstatic.com/generate_204";
 const PROBE_CONCURRENCY = Number(process.env.PROXY_PROBE_CONCURRENCY || 8);
-const MAX_PROXY_PROBE_NODES = Number(process.env.MAX_PROXY_PROBE_NODES || 600);
+const MAX_PROXY_PROBE_NODES = Number(process.env.MAX_PROXY_PROBE_NODES || 900);
 const CURL_TIMEOUT_MS = 4_000;
 const PORT_BASE = 20_000;
 
@@ -133,29 +133,6 @@ export async function proxyProbe(nodes) {
     rmSync(tempDir, { recursive: true, force: true });
     throw new Error(`Xray startup self-test failed (${selfStderr.slice(0, 200) || "port timeout"})`);
   }
-  // 单独前台运行首个节点配置 2.5 秒，捕获 Xray 即时错误输出用于诊断
-  let sampleRun = null;
-  if (supported.length > 0) {
-    const sampleConfig = path.join(tempDir, "sample.json");
-    const { outbound } = supported[0];
-    writeFileSync(sampleConfig, JSON.stringify({
-      log: { loglevel: "warning" },
-      inbounds: [{ listen: "127.0.0.1", port: PORT_BASE, protocol: "socks", settings: { udp: false, auth: "noauth" } }],
-      outbounds: [outbound, { protocol: "freedom", tag: "direct" }],
-    }));
-    try {
-      const { stdout, stderr } = await execFileAsync(XRAY_BIN, ["run", "-c", sampleConfig], { timeout: 2_500 });
-      sampleRun = { stdout: stdout.slice(0, 300), stderr: stderr.slice(0, 300) };
-    } catch (error) {
-      sampleRun = {
-        stdout: String(error?.stdout || "").slice(0, 300),
-        stderr: String(error?.stderr || "").slice(0, 300),
-        killed: Boolean(error?.killed),
-        code: error?.code,
-      };
-    }
-  }
-
   const results = new Map();
   const reasons = new Map();
   const samples = [];
@@ -206,10 +183,6 @@ export async function proxyProbe(nodes) {
       supported: supported.length,
       totalTcp: nodes.length,
       reasons: Object.fromEntries(reasons),
-      samples,
-      firstConfig: supported[0]?.outbound,
-      sampleRun,
-      selfTestPort: PORT_BASE,
     }, null, 2) + "\n");
   } catch {}
   return results;

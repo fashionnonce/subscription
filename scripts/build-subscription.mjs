@@ -8,6 +8,11 @@ import net from "node:net";
 import { proxyProbe } from "./proxy-probe.mjs";
 
 const OUTPUT = "subscription.json";
+const STABILITY_FILE = "node-stability.json";
+const STABILITY_PENALTY_MS = 25;
+const MAX_STREAK_BONUS = 5;
+const STABILITY_TTL_MS = 7 * 24 * 60 * 60 * 1000;
+const PROXY_PROBE_LIMIT = 900;
 const FETCH_TIMEOUT_MS = 15_000;
 const MAX_SOURCE_CHARS = 2 * 1024 * 1024;
 const CONNECT_TIMEOUT_MS = 3_000;
@@ -285,6 +290,53 @@ async function probeEndpoints(endpoints) {
   return results;
 }
 
+async function loadStability() {
+  try {
+    const data = JSON.parse(await readFile(STABILITY_FILE, "utf8"));
+    const now = Date.now();
+    const clean = {};
+    for (const [uri, info] of Object.entries(data || {})) {
+      const streak = Number(info?.streak || 0);
+      const lastPass = Number(info?.lastPass || 0);
+      if (streak > 0 && now - lastPass <= STABILITY_TTL_MS) {
+        clean[uri] = { streak, lastPass, lastDelay: Number(info.lastDelay || 0) };
+      }
+    }
+    return clean;
+  } catch {
+    return {};
+  }
+}
+
+// 按大区轮询排列候选，保证真实代理探测名额不被单一区域占满
+function balancedForProbe(items) {
+  const groups = new Map();
+  for (const item of items) {
+    const region = regionOf(item.node.country);
+    if (!groups.has(region)) groups.set(region, []);
+    groups.get(region).push(item);
+  }
+  const regions = REGION_ORDER.filter((region) => groups.has(region))
+    .concat([...groups.keys()].filter((region) => !REGION_ORDER.includes(region)).sort());
+  for (const list of groups.values()) list.sort((a, b) => (a.delay || 0) - (b.delay || 0));
+  const cursors = new Map(regions.map((region) => [region, 0]));
+  const result = [];
+  let more = true;
+  while (more) {
+    more = false;
+    for (const region of regions) {
+      const list = groups.get(region);
+      const index = cursors.get(region);
+      if (index < list.length) {
+        result.push(list[index]);
+        cursors.set(region, index + 1);
+        more = true;
+      }
+    }
+  }
+  return result;
+}
+
 function toOutput(node, delay, region) {
   const out = {
     uri: node.uri,
@@ -358,9 +410,11 @@ async function main() {
   report(`TCP 可达端点去重后 ${tcpUnique.length} 个节点`);
 
   let proxyDelays = null;
+  let probeNodes = [];
   if (process.env.SKIP_PROXY_PROBE !== "1") {
     try {
-      proxyDelays = await proxyProbe(tcpUnique.map((item) => item.node));
+      probeNodes = balancedForProbe(tcpUnique).map((item) => item.node);
+      proxyDelays = await proxyProbe(probeNodes);
     } catch (error) {
       report(`真实代理探测不可用（${error.message}），回退到 TCP 初筛结果`);
     }
@@ -385,11 +439,34 @@ async function main() {
     return true;
   });
 
+  // 更新节点稳定性记录：连续通过的节点在排序中获得适度奖励，失败或过期的被移除
+  const stability = await loadStability();
+  const nextStability = { ...stability };
+  const proxyPassedUris = new Set(proxyDelays ? proxyDelays.keys() : []);
+  if (proxyDelays) {
+    for (const item of uniqueAlive) {
+      const prev = stability[item.node.uri];
+      nextStability[item.node.uri] = {
+        streak: prev ? Math.min(prev.streak + 1, 99) : 1,
+        lastPass: Date.now(),
+        lastDelay: item.delay,
+      };
+    }
+    for (const node of probeNodes.slice(0, PROXY_PROBE_LIMIT)) {
+      if (!proxyPassedUris.has(node.uri)) delete nextStability[node.uri];
+    }
+    await writeFile(STABILITY_FILE, `${JSON.stringify(nextStability, null, 2)}\n`);
+  }
+  const stabilityScore = (item) => {
+    const streak = nextStability[item.node.uri]?.streak || 0;
+    return item.delay - Math.min(streak, MAX_STREAK_BONUS) * STABILITY_PENALTY_MS;
+  };
+
   const groups = new Map(REGION_ORDER.map((region) => [region, []]));
   for (const item of uniqueAlive) {
     groups.get(regionOf(item.node.country)).push(item);
   }
-  for (const list of groups.values()) list.sort((a, b) => a.delay - b.delay);
+  for (const list of groups.values()) list.sort((a, b) => stabilityScore(a) - stabilityScore(b));
 
   const published = [];
   const perCountry = new Map();
@@ -417,6 +494,23 @@ async function main() {
     return acc;
   }, {});
   report(`发布 ${published.length} 个节点: ${JSON.stringify(distribution)}`);
+  if (published.length < 30 || (distribution.APAC || 0) < 2) {
+    console.log(`::warning::可用节点偏少或 APAC 覆盖不足: total=${published.length}, APAC=${distribution.APAC || 0}`);
+  }
+  try {
+    const existingReport = JSON.parse(await readFile("probe-report.json", "utf8"));
+    await writeFile(
+      "probe-report.json",
+      `${JSON.stringify({
+        ...existingReport,
+        published: published.length,
+        regions: distribution,
+        stabilityEntries: Object.keys(nextStability).length,
+      }, null, 2)}\n`,
+    );
+  } catch {
+    // probe-report.json may not exist when proxy probe is skipped
+  }
 
   const next = `${JSON.stringify(published, null, 2)}\n`;
   let previous = "";
