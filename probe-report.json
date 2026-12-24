@@ -1,39 +1,18 @@
 {
-  "time": "2026-12-23T23:03:15.854Z",
-  "passed": 264,
-  "supported": 594,
-  "totalTcp": 1877,
+  "time": "2026-12-24T01:40:12.353Z",
+  "passed": 383,
+  "supported": 890,
+  "totalTcp": 1886,
   "reasons": {
-    "Command failed": 60,
-    "xray exited": 270
+    "xray exited": 448,
+    "Command failed": 59
   },
-  "samples": [
-    "Command failed: Command failed: curl -sS -o /dev/null -w %{http_code} %{time_total} --max-time 4",
-    "Command failed: Command failed: curl -sS -o /dev/null -w %{http_code} %{time_total} --max-time 4",
-    "Command failed: Command failed: curl -sS -o /dev/null -w %{http_code} %{time_total} --max-time 4"
-  ],
-  "firstConfig": {
-    "protocol": "http",
-    "settings": {
-      "address": "fan.571589.xyz",
-      "port": 443,
-      "users": [
-        {
-          "user": "null",
-          "pass": "null"
-        }
-      ]
-    },
-    "streamSettings": {
-      "security": "tls",
-      "tlsSettings": {
-        "serverName": "fan.571589.xyz"
-      }
-    }
+  "published": 246,
+  "regions": {
+    "APAC": 29,
+    "EUROPE": 179,
+    "AMERICAS": 30,
+    "OTHER": 8
   },
-  "sampleRun": {
-    "stdout": "Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64)\nA unified platform for anti-censorship.\n2026/12/23 22:58:09.795030 [Info] infra/conf/serial: Reading config: &{Name:/tmp/svpn-proxy-probe-oNDA8U/sample.json Format:json}\n2026/12/23 22:58:09.795994 [Warning] core: Xray 26.12.",
-    "stderr": ""
-  },
-  "selfTestPort": 20000
+  "stabilityEntries": 383
 }
