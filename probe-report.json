@@ -1,18 +1,18 @@
 {
-  "time": "2026-12-25T03:17:29.573Z",
-  "passed": 381,
+  "time": "2026-12-25T10:44:07.781Z",
+  "passed": 373,
   "supported": 889,
-  "totalTcp": 2362,
+  "totalTcp": 2346,
   "reasons": {
-    "Command failed": 45,
-    "xray exited": 463
+    "Command failed": 62,
+    "xray exited": 454
   },
-  "published": 232,
+  "published": 225,
   "regions": {
-    "APAC": 42,
-    "EUROPE": 149,
+    "APAC": 34,
+    "EUROPE": 152,
     "AMERICAS": 30,
-    "OTHER": 11
+    "OTHER": 9
   },
   "stabilityEntries": 672
 }
